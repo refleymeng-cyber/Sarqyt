@@ -987,7 +987,7 @@ body{background:#fff!important;color:#3c3c3c;font-family:'Nunito',system-ui,sans
  .du-prof{flex-direction:column;text-align:center}.du-banner .du-shopowl{width:120px!important;height:120px!important}}
 
 /* кіріспе фоны */
-.dl-fi{display:flex;justify-content:center;align-items:center;height:96px;font-size:48px}.dl-fi img{width:96px;height:96px;object-fit:contain}
+.dl-fi{display:flex;justify-content:center;align-items:center;height:96px;font-size:48px}.dl-fi img{width:96px;height:96px;object-fit:cover;border-radius:22px;box-shadow:0 6px 14px rgba(0,0,0,.18)}
 .du-land{max-width:none!important;padding:0!important;background:#fff}
 .dl-sky{position:relative;overflow:hidden;min-height:640px;background:url('img/land-bg.jpg') center bottom/cover no-repeat,radial-gradient(900px 500px at 28% 58%,rgba(255,200,60,.35),transparent 60%),linear-gradient(180deg,#0a1a4f 0%,#16348f 45%,#2a6fd6 80%,#5fb7ff 100%)}
 .dl-stars{position:absolute;inset:0;background-image:radial-gradient(3px 3px at 47% 18%,#fff,transparent),radial-gradient(2.5px 2.5px at 30% 6%,#fff,transparent),radial-gradient(3px 3px at 78% 34%,#ffe9a8,transparent),radial-gradient(2px 2px at 8% 14%,#fff,transparent),radial-gradient(1.5px 1.5px at 22% 30%,#fff,transparent),radial-gradient(2px 2px at 38% 9%,#ffe9a8,transparent),radial-gradient(1.5px 1.5px at 55% 22%,#fff,transparent),radial-gradient(2px 2px at 70% 12%,#fff,transparent),radial-gradient(1.5px 1.5px at 84% 28%,#ffe9a8,transparent),radial-gradient(2px 2px at 93% 8%,#fff,transparent),radial-gradient(1.5px 1.5px at 63% 40%,#fff,transparent),radial-gradient(1.5px 1.5px at 14% 46%,#fff,transparent);animation:dlTw 4s ease-in-out infinite alternate}
@@ -1046,6 +1046,24 @@ body{background:#fff!important;color:#3c3c3c;font-family:'Nunito',system-ui,sans
 .lp-end b{font-size:20px;color:#3c3c3c}.lp-end p{margin:0}
 .lp-fin{width:110px;height:110px;font-size:64px;display:flex;align-items:center;justify-content:center}.lp-fin img{width:100%;height:100%;object-fit:contain}
 @media (max-width:900px){.lp-uh button{font-size:0!important;padding:8px 10px!important}.lp-uh button::first-letter{font-size:20px}.lp-uh h2{font-size:18px!important}.lp-top{top:58px}.lp-uh{top:128px}.lp-u{border-radius:22px;padding:10px 8px 30px}.lp .du-nw{transform:none!important}.lp-nodes .du-nw:nth-child(4n+2){transform:translateX(-46px)!important}.lp-nodes .du-nw:nth-child(4n){transform:translateX(46px)!important}}
+
+/* суреттер келді */
+.lp-hills,.lp-u::before{display:none!important}
+.lp-u{background-color:var(--s1)}
+.lp-bg{background-position:center top!important;background-size:cover!important}
+.lp-bg::after{background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,0) 30%,rgba(0,0,0,.05))!important}
+.lp-u .du-arti{display:none}
+.lp-road path:first-child{stroke:rgba(255,255,255,.85)}
+.lp-lbl{background:rgba(255,255,255,.95)!important;box-shadow:0 3px 8px rgba(0,0,0,.15)!important}
+.lp-end{background:#fff url('img/land-bg.jpg') center/cover!important;color:#fff;border:none!important;min-height:260px;justify-content:flex-end!important;padding-bottom:28px!important}
+.lp-end b{color:#fff!important;font-size:24px!important;text-shadow:0 2px 6px rgba(0,0,0,.4)}.lp-end p{color:#e8f1ff!important;font-weight:800;text-shadow:0 2px 6px rgba(0,0,0,.4)}
+.lp-fin{width:150px!important;height:150px!important;filter:drop-shadow(0 10px 20px rgba(0,0,0,.35))}
+.dl-sky{background:#0b1d55 url('img/land-bg.jpg') center bottom/cover no-repeat!important}
+.dl-sky::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,15,50,.0) 0%,rgba(5,15,50,.15) 45%,rgba(5,15,50,.45) 100%);pointer-events:none}
+.dl-hills,.dl-stars{display:none!important}
+.dl-let{color:rgba(255,214,90,.12)!important}
+.dl-in{padding-bottom:60px!important}
+.lp-ue{background:#fff!important;padding:0!important;border:3px solid rgba(255,255,255,.9)}
 </style>
 </head>
 <body>
@@ -3135,7 +3153,7 @@ function duLanding(){const L='ӘҒҚҢӨҰҮҺІ'.split('');
  <svg class="dl-hills" viewBox="0 0 1440 220" preserveAspectRatio="none"><path d="M0 120 C200 60 380 150 600 100 C820 50 1000 140 1200 90 C1320 60 1400 80 1440 70 V220 H0Z" fill="#2fa84f"/><path d="M0 160 C240 110 420 190 700 150 C960 115 1150 190 1440 140 V220 H0Z" fill="#58cc02"/></svg>
  <div class="dl-in"><header><span class="du-logo">${LOGO}<b>САРҚЫТ</b></span><button class="du-lng" onclick="openLogin()">ПРОФИЛЬГЕ КІРУ</button></header>
  <main><div class="du-lowl" id="landOwl"></div><div class="du-lt"><h1>Қазақ тілін <em>ойнап</em> үйрен — тегін, қызықты, тиімді!</h1><p>«Ата-бабадан қалған асыл сөз – ұрпаққа берілген сарқыт»</p><button class="bg1 du-big" onclick="openLogin('student')">БАСТАУ</button><button class="bg2 du-big" onclick="openLogin()">МЕНДЕ ПРОФИЛЬ БАР</button><button class="du-tl" onclick="openLogin('teacher')">🧑‍🏫 Мұғалім ретінде кіру</button></div></main></div></div>
- <section class="du-feats">${[['🎮','Ойын арқылы','Әр сабақ — қысқа ойын: жүрек, серия, жұлдыз.','#58cc02','f-game'],['💎','Ұлттық қазына','Сөз, мақал, тіркес, шешендік, салт-дәстүр.','#1cb0f6','f-qazyna'],['🏇','3D ойындар','Асық, тоғызқұмалақ, бәйге, садақ ату, домбыра.','#ff9600','f-3d'],['📊','Мұғалім кабинеті','Сынып нәтижесі мен даму динамикасы.','#ce82ff','f-teacher']].map(f=>`<div style="--fc:${f[3]}"><span class="dl-fi">${pic(f[4]+'.png',f[0])}</span><b>${f[1]}</b><p>${f[2]}</p></div>`).join('')}</section></div>`}
+ <section class="du-feats">${[['🎮','Ойын арқылы','Әр сабақ — қысқа ойын: жүрек, серия, жұлдыз.','#58cc02','unit-u4-icon'],['💎','Ұлттық қазына','Сөз, мақал, тіркес, шешендік, салт-дәстүр.','#1cb0f6','unit-u1-icon'],['🏇','3D ойындар','Асық, тоғызқұмалақ, бәйге, садақ ату, домбыра.','#ff9600','unit-u9-icon'],['📊','Мұғалім кабинеті','Сынып нәтижесі мен даму динамикасы.','#ce82ff','unit-u6-icon']].map(f=>`<div style="--fc:${f[3]}"><span class="dl-fi">${pic(f[4]+'.png',f[0])}</span><b>${f[1]}</b><p>${f[2]}</p></div>`).join('')}</section></div>`}
 
 /* --- қабық --- */
 const DUNAV=[['home','🏠','ОҚУ'],['emle','🔤','ЕМЛЕ'],['games','🎮','ОЙЫНДАР'],['leaders','🛡️','ЛИГА'],['quests','🎯','ТАПСЫРМАЛАР'],['shop','🛍️','ДҮКЕН'],['me','🦉','ПРОФИЛЬ'],['more','⋯','ТАҒЫ']];
