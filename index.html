@@ -1177,6 +1177,9 @@ body{background:#fff!important;color:#3c3c3c;font-family:'Nunito',system-ui,sans
 
 .gh-t{max-width:58%}.gh h1,.gh p{text-shadow:0 2px 8px rgba(0,0,0,.55)}
 @media (max-width:900px){.gh-t{max-width:none}.gh{justify-content:flex-start!important;padding-top:120px!important}}
+
+.gdb.gud{background:linear-gradient(90deg,rgba(70,12,14,.9) 0%,rgba(70,12,14,.55) 55%,rgba(70,12,14,.1)),url('img/unit-u5.jpg') center 60%/cover,linear-gradient(120deg,#7a1d1a,#c0562a)!important;box-shadow:0 6px 0 #4a0d0f!important}
+.gdb{background:linear-gradient(90deg,rgba(40,14,2,.92) 0%,rgba(40,14,2,.55) 45%,rgba(40,14,2,0) 70%),url('img/g3d-dombyra.jpg') right center/cover,linear-gradient(120deg,#5a2a0c,#b5651d)}
 </style>
 </head>
 <body>
@@ -3330,6 +3333,16 @@ VIEWS.games=()=>{const u=U();const st=u.mgStars||{};const totS=Object.values(st)
  <h2 class="du-h2">Тіл жаттығулары</h2>
  <div class="glg">${[['lg-path.png','🗺️','Оқу жолы','10 тарау, сабақ сайын жұлдыз','go(\'home\')','#58cc02'],['lg-speed.png','⏱','Жылдам жауап','60 секундта қанша сұрақ?','startLesson(\'speed\')','#ff9600'],['lg-review.png','🔁','Қайталау',`${u.mistakes.length} қате күтіп тұр`,'startLesson(\'review\')','#1cb0f6'],['lg-sort.png','🧺','Сұрыптау ойыны','Бірге, бөлек, дефис','secState.emle=\'sort\';go(\'emle\')','#ce82ff']].map(x=>`<div class="glc" style="--c:${x[5]}" onclick="${x[4]}">${pic(x[0],x[1],'glc-p')}<div><b>${x[2]}</b><small>${x[3]}</small></div><span>›</span></div>`).join('')}</div>`};
 AFTER.games=()=>{};
+
+/* ==== Ұлы дала мұрасы (3D сабақ) ==== */
+SECART.ulydala=['unit-u5-icon.png','🏕️','#a3262a'];
+VIEWS.ulydala=()=>`<div style="--uc:#a3262a;--ud:#6e1518">`+shero('ulydala','Ұлы дала мұрасы','XVIII ғасырдағы қазақтардың материалдық мәдениеті: киіз үй, мал шаруашылығы, қолөнер, ою-өрнек — бәрі 3D-де.',[['3D','киіз үй'],['6','жәдігер'],['8','сұрақ тест']],'Бабалар аманаты · 3D сабақ')+
+ `<div class="dfeat">${[['🏕️','Киіз үй 3D'],['🐎','Мал шаруашылығы'],['🏺','3D мұражай'],['🔨','Қолөнер'],['🌀','Ою жаса'],['🧱','Үйді құрастыр'],['✅','Тест']].map(x=>`<span>${x[0]} ${x[1]}</span>`).join('')}</div>`+
+ qframe('uly-dala.html','Ұлы дала мұрасы — 3D сабақ','🏕️').replace('class="qwrap"','class="qwrap dom"')+'</div>';
+{const u5=DU.find(d=>d.id==='u5');if(u5&&!u5.steps.some(s=>s.k==='page-ulydala')){u5.steps.splice(u5.steps.length-1,0,{k:'page-ulydala',t:'page',page:'ulydala',n:'Ұлы дала мұрасы 3D',e:'🏕️'});PATHK.length=0;DU.forEach(u=>u.steps.forEach(s=>PATHK.push(s.k)))}}
+{const _g=VIEWS.games;VIEWS.games=()=>_g().replace('<h2 class="du-h2">Бөлім ойындары','<div class="gdb gud" onclick="go(\'ulydala\')"><div><span class="gh-k">БАБАЛАР АМАНАТЫ · 3D САБАҚ</span><h2>Ұлы дала мұрасы</h2><p>Киіз үйді құрастыр, 3D мұражайды аралап, өз оюыңды жаса.</p><button class="bg1">АШУ ▶</button></div></div><h2 class="du-h2">Бөлім ойындары')}
+{const _m=VIEWS.more;VIEWS.more=()=>_m().replace('<a href="#games" class="du-mi">','<a href="#ulydala" class="du-mi"><span>🏕️</span><div><b>Ұлы дала мұрасы</b><small>Материалдық мәдениет · 3D</small></div></a><a href="#games" class="du-mi">')}
+{const _a=VIEWS.amanat;if(_a)VIEWS.amanat=r=>{const h=_a(r);const k=h.indexOf('</section>');const b='<div class="gdb gud" style="margin:16px 0" onclick="go(\'ulydala\')"><div><span class="gh-k">3D САБАҚ</span><h2>Ұлы дала мұрасы</h2><p>XVIII ғ. қазақтардың материалдық мәдениеті — киіз үй, қолөнер, ою-өрнек 3D-де.</p><button class="bg1">АШУ ▶</button></div></div>';return k>0?h.slice(0,k+10)+b+h.slice(k+10):b+h}}
 
 render();
 </script>
