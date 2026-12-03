@@ -772,6 +772,52 @@ h1,h2,h3{font-family:'Nunito',sans-serif;font-weight:900}
 .mgl:hover{transform:translateY(-2px)}.mgl>span{font-size:32px}.mgl div{flex:1}.mgl b{display:block;color:var(--navy)}.mgl small{color:#8a7650;font-weight:700}.mgl em{font-style:normal;font-weight:900;color:#a8730f}
 @media (max-width:760px){.mgcover{grid-template-columns:1fr;text-align:center}.mgcover .mgi{font-size:80px}.mgmeta{justify-content:center}.mem{grid-template-columns:repeat(3,minmax(0,1fr))}.dqo,.whoo,.whoc{grid-template-columns:1fr}.erg{grid-template-columns:repeat(3,minmax(0,1fr))}.wh,.lad{grid-template-columns:1fr}.dice{grid-template-columns:1fr}.lsh{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
+/* ===== Ойындарды күшейту ===== */
+.mgcover{grid-template-columns:220px minmax(0,1fr) 230px}
+.mgcover .mgi{animation:mgb 2.4s ease-in-out infinite}.mgcover .mgi .mgimg{height:190px}.mgcover .mgi .mgimg.nf::after{font-size:110px}
+.mgstars{display:flex;align-items:center;gap:4px;margin-bottom:10px}.mgstars span{font-size:28px;color:rgba(255,255,255,.22)}.mgstars span.on{color:#f7d88a;text-shadow:0 0 12px rgba(247,216,138,.8)}.mgstars small{margin-left:8px;font-weight:700;opacity:.85}
+.mglv{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.mglv button{border:1.5px solid rgba(247,216,138,.5);background:rgba(255,255,255,.07);color:#fff;border-radius:14px;padding:8px 14px;font-weight:900;cursor:pointer;font-family:inherit;font-size:14px;line-height:1.15}
+.mglv button small{display:block;font-size:11px;font-weight:700;opacity:.8}
+.mglv button.on{background:linear-gradient(180deg,#fbe1a0,#dca23b);color:#1d1503;border-color:#fff3cf}.mglv button:disabled{opacity:.45;cursor:not-allowed}
+.mgsnd{border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);border-radius:12px;font-size:18px;cursor:pointer;padding:4px 10px}
+.mgtop{background:rgba(0,0,0,.18);border:1px solid rgba(247,216,138,.3);border-radius:18px;padding:12px;align-self:stretch}
+.mgtop>b{display:block;color:#f7d88a;margin-bottom:8px}
+.mgr{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:10px;font-weight:700;font-size:14px}.mgr i{font-style:normal;width:24px;text-align:center}.mgr span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mgr b{color:#f7d88a}.mgr.me{background:rgba(247,216,138,.18)}
+.mgr0{opacity:.8;font-weight:700;font-size:14px;margin:0}
+.mg{position:relative}
+.mgcd{position:absolute;inset:0;z-index:20;display:grid;place-items:center;background:rgba(10,27,66,.72);backdrop-filter:blur(3px)}
+.mgcd b{font-family:'PT Serif',serif;font-size:140px;color:#f7d88a;text-shadow:0 8px 30px rgba(0,0,0,.5);animation:cdn .65s ease-out}
+@keyframes cdn{from{transform:scale(2.2);opacity:0}to{transform:scale(1);opacity:1}}
+.mgbar>b small{font-weight:700;opacity:.75;color:#fff}
+.mgcombo{font-weight:900;color:#ff9b3d;opacity:0;transition:opacity .2s}.mgcombo.on{opacity:1;animation:cmb .5s}
+@keyframes cmb{50%{transform:scale(1.25)}}
+.mgshake{animation:mgsh .35s}@keyframes mgsh{20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+.fxf{position:fixed;z-index:360;pointer-events:none;font-weight:900;font-size:26px;transform:translate(-50%,-50%);text-shadow:0 2px 6px rgba(0,0,0,.35);animation:fxf .9s ease-out forwards;font-family:Nunito,sans-serif}
+@keyframes fxf{to{margin-top:-60px;opacity:0}}
+.mgend-st{display:flex;justify-content:center;gap:10px}.mgend-st span{font-size:70px;color:#e6d5ad;transform:scale(0)}.mgend-st span.on{color:#f2c230;text-shadow:0 0 24px rgba(242,194,48,.8)}
+.mgend-st span{animation:stp .5s forwards}@keyframes stp{to{transform:scale(1)}}
+.mgrank{font-weight:900;color:#a8730f;font-size:18px;margin:-6px 0 12px}
+.mgnew{font-weight:900;color:#2f7a12;font-size:17px;margin:12px 0 0}
+/* бүркітші */
+.eg{position:relative;border-radius:18px;overflow:hidden;border:2px solid #e2a93b;touch-action:none}
+.eg canvas{display:block;width:100%;cursor:none}
+.egq{position:absolute;left:12px;right:12px;top:10px;background:rgba(255,251,242,.95);border:2px solid #e2a93b;border-radius:14px;padding:9px 14px;color:var(--navy);font-weight:700;text-align:center;font-size:15px}
+.eglv{position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);font-family:'PT Serif',serif;font-size:34px;font-weight:700;color:#fff;text-shadow:0 4px 16px rgba(0,0,0,.6);opacity:0;pointer-events:none;white-space:nowrap}
+.eglv.on{animation:egl 1.6s ease-out}@keyframes egl{0%{opacity:0;transform:translate(-50%,-50%) scale(.6)}20%{opacity:1;transform:translate(-50%,-50%) scale(1.05)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-80%)}}
+/* айтыс оғы */
+.duel .fx{position:relative}
+.fa .fai{height:80px}.fa .fai.nf::after{font-size:50px}
+.bolt{position:absolute;top:30%;font-size:40px;z-index:3;pointer-events:none}
+.bolt.r{left:20%;animation:bR .6s ease-in forwards}.bolt.l{right:20%;animation:bL .6s ease-in forwards}
+@keyframes bR{to{left:75%;transform:scale(1.6) rotate(20deg);opacity:.2}}@keyframes bL{to{right:75%;transform:scale(1.6);opacity:.2}}
+/* алтын сөз */
+.hole.gold .mole{background:radial-gradient(circle at 35% 30%,#fff6d6,#f2c46a);border-color:#a8730f;box-shadow:0 0 18px rgba(247,216,138,.9)}
+.hole.gold .mole::before{content:"★ ";color:#a8730f}
+.wk{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ctext y='32' font-size='30'%3E%F0%9F%94%A8%3C/text%3E%3C/svg%3E") 8 30,pointer}
+@media (max-width:1000px){.mgcover{grid-template-columns:180px minmax(0,1fr)}.mgtop{grid-column:1/-1}}
+@media (max-width:760px){.mgcover{grid-template-columns:1fr}.mglv,.mgstars{justify-content:center}}
+
 </style>
 </head>
 <body>
@@ -2454,7 +2500,7 @@ MG.catch={title:'Сөз аулау',icon:'🌠',reward:'әр 2 ұпай — 1 Д
  let score=0,lives=3,target,items=[],speed=55,last=performance.now(),since=0;
  const newT=()=>{target=sample(W,1)[0];q.innerHTML=`Мағынасы: <b>${esc(target.d.length>70?target.d.slice(0,68)+'…':target.d)}</b>`;since=0};
  const hud=()=>a.status(`⭐ <b>${score}</b> · ${mgHearts(lives)}`);
- const lose=()=>{lives--;hud();beep(false);sky.classList.add('hit');setTimeout(()=>sky.classList.remove('hit'),250);if(lives<=0)a.end(score,score>=10?'Сөз мергені!':'Ойын аяқталды')};
+ const lose=()=>{lives--;hud();beep(false);sky.classList.add('hit');setTimeout(()=>sky.classList.remove('hit'),250);if(lives<=0)a.end(score,'Ойын аяқталды')};
  const spawn=()=>{const isT=!items.some(i=>i.w===target)&&(since>=2||Math.random()<.35);const w=isT?target:sample(W.filter(x=>x!==target),1)[0];if(!isT)since++;else since=0;
   const el=document.createElement('button');el.className='star';el.textContent=w.w;const x=6+Math.random()*78;el.style.left=x+'%';sky.appendChild(el);const it={el,w,y:62};items.push(it);
   el.onclick=()=>{if(!a.alive())return;el.remove();items=items.filter(i=>i!==it);if(w===target){score++;speed=Math.min(140,speed+4);beep(true);const p=document.createElement('div');p.className='pop';p.textContent='+1';p.style.left=x+'%';p.style.top=it.y+'px';sky.appendChild(p);setTimeout(()=>p.remove(),700);if(U().role==='student')U().learned[w.w]=U().learned[w.w]||today();newT();hud()}else lose()}};
@@ -2463,7 +2509,7 @@ MG.catch={title:'Сөз аулау',icon:'🌠',reward:'әр 2 ұпай — 1 Д
 
 /* 2. Шашылған мақал */
 MG.puzzle={title:'Шашылған мақал',icon:'🧩',reward:'ұпайдың жартысы Ділдә',k:.5,rules:'Мақалдың сөздері шашылып кетті! Сөздерді дұрыс ретпен басып, мақалды құрастыр. 90 секунд ішінде неғұрлым көп мақал жина. Тез құрасаң — бонус!',play(a){
- let score=0,time=90,solved=0,p,pick=[],t0;const P=shuffle(DATA.proverbs);let k=0;
+ let score=0,time=a.T(90),solved=0,p,pick=[],t0;const P=shuffle(DATA.proverbs);let k=0;
  const hud=()=>a.status(`⭐ <b>${score}</b> · ${mgTime(time)} · ✅ ${solved}`);
  const next=()=>{p=P[k++%P.length];pick=[];t0=Date.now();draw()};
  const draw=()=>{const words=(p.a+' '+p.b).replace(/[.,–—!?]/g,' ').split(/\s+/).filter(Boolean);if(!p._s)p._s=shuffle(words.map((w,i)=>({w,i})));
@@ -2474,28 +2520,28 @@ MG.puzzle={title:'Шашылған мақал',icon:'🧩',reward:'ұпайды�
 
 /* 3. Жұбын тап */
 MG.memory={title:'Жұбын тап',icon:'🃏',reward:'ұпайдың жартысы Ділдә',k:.5,rules:'Карталарды аударып, тұрақты тіркесті оның мағынасымен жұптастыр. Аз жүріспен, тез тапсаң — ұпай көп!',play(a){
- const I=sample(DATA.idioms,6);let cards=shuffle(I.flatMap((x,i)=>[{t:x.p,i,k:'p'},{t:x.m,i,k:'m'}]));let open=[],done=0,moves=0,sec=0,lock=false;
- const hud=()=>a.status(`🔄 Жүріс: <b>${moves}</b> · ${mgTime(sec)} · ✅ ${done}/6`);
+ const I=sample(DATA.idioms,[0,4,6,8][a.lv]);let cards=shuffle(I.flatMap((x,i)=>[{t:x.p,i,k:'p'},{t:x.m,i,k:'m'}]));let open=[],done=0,moves=0,sec=0,lock=false;
+ const hud=()=>a.status(`🔄 Жүріс: <b>${moves}</b> · ${mgTime(sec)} · ✅ ${done}/${I.length}`);
  a.body.innerHTML=`<div class="mem">${cards.map((c,j)=>`<div class="mc" data-j="${j}"><div class="mci"><div class="mcf">❖</div><div class="mcb ${c.k}">${esc(c.t)}</div></div></div>`).join('')}</div>`;
  a.body.querySelectorAll('.mc').forEach(el=>el.onclick=()=>{if(lock||el.classList.contains('on'))return;el.classList.add('on');open.push(el);if(open.length===2){moves++;hud();const [x,y]=open.map(e=>cards[+e.dataset.j]);
-  if(x.i===y.i&&x.k!==y.k){open.forEach(e=>e.classList.add('ok'));open=[];done++;beep(true);hud();if(done===6)a.after(()=>a.end(Math.max(10,60+30-moves*2-Math.floor(sec/3)),`Барлық жұпты ${moves} жүріспен таптың!`),600)}
+  if(x.i===y.i&&x.k!==y.k){open.forEach(e=>e.classList.add('ok'));open=[];done++;beep(true);hud();if(done===I.length)a.after(()=>a.end(Math.max(10,60+30-moves*2-Math.floor(sec/3)),`Барлық жұпты ${moves} жүріспен таптың!`),600)}
   else{lock=true;beep(false);a.after(()=>{open.forEach(e=>e.classList.remove('on'));open=[];lock=false},900)}}});
  hud();a.every(()=>{sec++;hud()},1000)}};
 
 /* 4. Билер айтысы */
 MG.duel={title:'Билер айтысы',icon:'⚖️',reward:'ұпайдың жартысы Ділдә',k:.5,rules:'Сен Жиренше шешенмен айтысасың! Әр сұраққа 10 секунд. Дұрыс әрі тез жауап — қарсыласқа соққы, қате не кешігу — саған соққы. Кімнің «абыройы» бірінші таусылады?',play(a){
- const pool=shuffle([...oratoryLesson(1),...oratoryLesson(2),...proverbLesson(2),...idiomLesson(1)].filter(q=>q.type==='choice'));let me=100,ai=100,score=0,qi=0,left=10,lock=false,q;
- const draw=()=>{q=pool[qi++%pool.length];left=10;lock=false;a.body.innerHTML=`<div class="duel"><div class="fx"><div class="fs me"><div class="fa">🧑‍🎓</div><b>Сен</b><div class="hp"><i style="width:${me}%"></i></div></div><div class="vs">VS</div><div class="fs ai"><div class="fa">🧔🏻</div><b>Жиренше шешен</b><div class="hp"><i style="width:${ai}%"></i></div></div></div><div class="dq"><div class="tbar"><i id="tb"></i></div><div class="dqq">${esc(q.prompt)}</div><div class="dqo">${q.options.map((o,j)=>`<button data-j="${j}">${esc(o)}</button>`).join('')}</div><div class="dmsg" id="dmsg"></div></div></div>`;
+ const pool=shuffle([...oratoryLesson(1),...oratoryLesson(2),...proverbLesson(2),...idiomLesson(1)].filter(q=>q.type==='choice'));let me=100,ai=100,score=0,qi=0,left=a.T(10),lock=false,q;
+ const draw=()=>{q=pool[qi++%pool.length];left=a.T(10);lock=false;a.body.innerHTML=`<div class="duel"><div class="fx"><div class="fs me"><div class="fa">${pic('mg-duel-me.png','🧑‍🎓','fai')}</div><b>Сен</b><div class="hp"><i style="width:${me}%"></i></div></div><div class="vs">VS</div><div class="fs ai"><div class="fa">${pic('mg-duel-ai.png','🧔🏻','fai')}</div><b>Жиренше шешен</b><div class="hp"><i style="width:${ai}%"></i></div></div></div><div class="dq"><div class="tbar"><i id="tb"></i></div><div class="dqq">${esc(q.prompt)}</div><div class="dqo">${q.options.map((o,j)=>`<button data-j="${j}">${esc(o)}</button>`).join('')}</div><div class="dmsg" id="dmsg"></div></div></div>`;
   a.body.querySelectorAll('.dqo button').forEach(b=>b.onclick=()=>ans(q.options[+b.dataset.j]===q.answer,b))};
  const ans=(ok,b)=>{if(lock)return;lock=true;a.body.querySelectorAll('.dqo button').forEach(x=>{if(q.options[+x.dataset.j]===q.answer)x.classList.add('good')});if(b&&!ok)b.classList.add('bad');beep(ok);
-  const msg=a.body.querySelector('#dmsg');if(ok){const dmg=left>=6?25:20;ai-=dmg;score+=dmg;msg.textContent=left>=6?'⚡ Шешен жауап! Қарсылас тосылды (−25)':'Дұрыс! (−20)';a.body.querySelector('.ai').classList.add('shake')}else{me-=20;msg.textContent=b?'Қате... Жиренше күліп жіберді (−20)':'Уақыт бітті! (−20)';a.body.querySelector('.me').classList.add('shake')}
+  const msg=a.body.querySelector('#dmsg');if(ok){const dmg=left>=6?25:20;ai-=dmg;score+=dmg;msg.textContent=left>=6?'⚡ Шешен жауап! Қарсылас тосылды (−25)':'Дұрыс! (−20)';a.body.querySelector('.ai').classList.add('shake');duelBolt(a.body,1)}else{me-=20;msg.textContent=b?'Қате... Жиренше күліп жіберді (−20)':'Уақыт бітті! (−20)';a.body.querySelector('.me').classList.add('shake');duelBolt(a.body,0)}
   a.body.querySelector('.me .hp i').style.width=Math.max(0,me)+'%';a.body.querySelector('.ai .hp i').style.width=Math.max(0,ai)+'%';
   a.after(()=>{if(ai<=0)a.end(score+me,'Айтыста жеңдің! Сен — нағыз шешенсің!');else if(me<=0)a.end(score,'Жиренше бұл жолы жеңді. Тағы сынас!');else draw()},1300)};
- a.status('🎙️ Айтыс басталды');draw();a.every(()=>{if(lock)return;left-=.1;const tb=a.body.querySelector('#tb');if(tb)tb.style.width=(left*10)+'%';if(left<=0)ans(false,null)},100)}};
+ a.status('🎙️ Айтыс басталды');draw();a.every(()=>{if(lock)return;left-=.1;const tb=a.body.querySelector('#tb');if(tb)tb.style.width=(left*100/a.T(10))+'%';if(left<=0)ans(false,null)},100)}};
 
 /* 5. Шын ба, жалған ба? */
 MG.swipe={title:'Шын ба, жалған ба?',icon:'🃏',reward:'ұпайдың жартысы Ділдә',k:.5,rules:'Салт-дәстүр, ырым-тыйым, ұлттық киім мен тағам туралы тұжырым шығады. Шын болса — оңға (✔), жалған болса — солға (✖). Пернетақтадағы ← → да жұмыс істейді. 60 секунд!',play(a){
- const A=[...DATA.salt,...DATA.adet,...DATA.yrym,...DATA.kiim,...DATA.tagam,...DATA.tulga,...DATA.dunie];let score=0,combo=0,time=60,cur;
+ const A=[...DATA.salt,...DATA.adet,...DATA.yrym,...DATA.kiim,...DATA.tagam,...DATA.tulga,...DATA.dunie];let score=0,combo=0,time=a.T(60),cur;
  const hud=()=>a.status(`⭐ <b>${score}</b> · 🔥 ×${1+Math.floor(combo/3)} · ${mgTime(time)}`);
  const draw=()=>{const x=sample(A,1)[0];const tr=Math.random()<.5;const d=tr?x.d:sample(A.filter(y=>y!==x&&y.d!==x.d),1)[0].d;cur={tr};
   a.body.innerHTML=`<div class="sw"><div class="swc" id="swc"><span class="sh-num" style="color:#8a5310;background:#fff3cf">Шын ба?</span><h3>«${esc(x.n)}»</h3><p>${esc(d)}</p></div><div class="swb"><button class="no">✖ Жалған</button><button class="yes">✔ Шын</button></div></div>`;
@@ -2519,7 +2565,7 @@ MG.whoami={title:'Шығарманы тап',icon:'🕵️',reward:'ұпай = �
 
 /* 7. Сезім жылдамдығы */
 MG.emorush={title:'Сезімді таны',icon:'💛',reward:'ұпайдың жартысы Ділдә',k:.5,rules:'Экранда сөйлем немесе сипаттама шығады — ол қандай сезім? Төмендегі эмоциялардың бірін тез бас! Қате — 3 секунд айып. 45 секунд.',play(a){
- const E=DATA.emotions;const P=E.flatMap(e=>[{t:'«'+e.ph+'»',w:e.w},{t:e.d,w:e.w}]);let score=0,combo=0,time=45,cur;
+ const E=DATA.emotions;const P=E.flatMap(e=>[{t:'«'+e.ph+'»',w:e.w},{t:e.d,w:e.w}]);let score=0,combo=0,time=a.T(45),cur;
  const hud=()=>a.status(`⭐ <b>${score}</b> · 🔥 ×${1+Math.floor(combo/4)} · ${mgTime(time)}`);
  a.body.innerHTML=`<div class="er"><div class="erq" id="erq"></div><div class="erg">${E.map(e=>`<button data-w="${e.w}"><span>${e.e}</span>${e.w}</button>`).join('')}</div></div>`;
  const next=()=>{cur=sample(P.filter(x=>!cur||x.t!==cur.t),1)[0];const q=a.body.querySelector('#erq');q.textContent=cur.t;q.classList.remove('pulse');void q.offsetWidth;q.classList.add('pulse')};
@@ -2549,17 +2595,17 @@ MG.wheel={title:'Тақырып дөңгелегі',icon:'🎡',reward:'ұпай
 
 /* 10. Қатені соқ */
 MG.whack={title:'Қатені соқ!',icon:'🔨',reward:'ұпайдың жартысы Ділдә',k:.5,rules:'Ойықтардан сөздер шығып тұрады. Тек ҚАТЕ жазылған сөздерді бас! Дұрыс сөзді басып қалсаң — ұпай кетеді. 45 секунд.',play(a){
- const SP=DATA.spelling.filter(s=>!/\s/.test(s.w));const good=[...SP.map(s=>s.w),...DATA.joint.map(j=>j.w)];let score=0,time=45;
+ const SP=DATA.spelling.filter(s=>!/\s/.test(s.w));const good=[...SP.map(s=>s.w),...DATA.joint.map(j=>j.w)];let score=0,time=a.T(45);
  a.body.innerHTML=`<div class="wk">${Array.from({length:9},(_,i)=>`<div class="hole" data-i="${i}"><button class="mole"></button></div>`).join('')}</div><div class="wkfb" id="wkfb">Тек қате сөзді соқ! 🔨</div>`;
  const hud=()=>a.status(`⭐ <b>${score}</b> · ${mgTime(time)}`);const fb=a.body.querySelector('#wkfb');
  const pop=()=>{const free=[...a.body.querySelectorAll('.hole:not(.up)')];if(!free.length)return;const h=sample(free,1)[0];const bad=Math.random()<.55;let w,cor;if(bad){const s=sample(SP,1)[0];w=s.x[0];cor=s.w}else{w=sample(good,1)[0]}
-  const m=h.querySelector('.mole');m.textContent=w;h.classList.add('up');h.dataset.bad=bad?1:0;const tid=setTimeout(()=>h.classList.remove('up'),1400);
-  m.onclick=()=>{if(!h.classList.contains('up'))return;clearTimeout(tid);h.classList.remove('up');if(bad){score++;beep(true);fb.innerHTML=`✔ Дұрыс! «${esc(w)}» → <b>${esc(cor)}</b>`}else{score=Math.max(0,score-1);beep(false);fb.innerHTML=`✖ «${esc(w)}» — дұрыс жазылған еді!`}hud()}};
- hud();a.every(pop,800);a.every(()=>{time--;hud();if(time<=0)a.end(score,'Емле сақшысы!')},1000)}};
+  const m=h.querySelector('.mole');m.textContent=w;h.classList.add('up');h.classList.toggle('gold',bad&&Math.random()<.18);h.dataset.bad=bad?1:0;const tid=setTimeout(()=>h.classList.remove('up'),a.S(1400));
+  m.onclick=()=>{if(!h.classList.contains('up'))return;clearTimeout(tid);h.classList.remove('up');if(bad){const gold=h.classList.contains('gold');score+=gold?3:1;if(gold)FX.burst(LASTPT.x,LASTPT.y,'#f7d88a',36);beep(true);fb.innerHTML=`✔ Дұрыс! «${esc(w)}» → <b>${esc(cor)}</b>`}else{score=Math.max(0,score-1);beep(false);fb.innerHTML=`✖ «${esc(w)}» — дұрыс жазылған еді!`}hud()}};
+ hud();a.every(pop,a.S(800));a.every(()=>{time--;hud();if(time<=0)a.end(score,'Емле сақшысы!')},1000)}};
 
 /* 11. Кітапханашы */
 MG.librarian={title:'Кітапханашы',icon:'📚',reward:'ұпайдың жартысы Ділдә',k:.5,rules:'Кітаптар келіп жатыр! Әр кітапты өз авторының сөресіне қой. 40 секунд — қанша кітап орналастырасың?',play(a){
- const authors=[...new Set(DATA.works.map(w=>w.a))];let score=0,time=40,sh,book,n=0;
+ const authors=[...new Set(DATA.works.map(w=>w.a))];let score=0,time=a.T(40),sh,book,n=0;
  const hud=()=>a.status(`⭐ <b>${score}</b> · ${mgTime(time)}`);
  const shelves=()=>{sh=sample(authors,4)};
  const next=()=>{if(n%5===0)shelves();n++;book=sample(DATA.works.filter(w=>sh.includes(w.a)),1)[0];
@@ -2589,7 +2635,7 @@ MG.morph={title:'Сөзді бөлшекте',icon:'✂️',reward:'ұпай = �
   a.body.querySelectorAll('.mcut').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;cuts.has(i)?cuts.delete(i):cuts.add(i);b.classList.toggle('on')});
   a.body.querySelector('#mchk').onclick=()=>{const right=new Set();let s=0;parts.slice(0,-1).forEach(p=>{s+=p.length;right.add(s)});const ok=right.size===cuts.size&&[...right].every(x=>cuts.has(x));beep(ok);if(ok)score+=5;
    a.body.querySelector('#mres').innerHTML=(ok?'✔ Дұрыс! ':'✖ Дұрысы: ')+parts.map((p,i)=>`<span class="mp ${i?'q':'t'}">${p}<small>${i?'қосымша':'түбір'}</small></span>`).join('<b>+</b>');a.body.querySelector('#mchk').disabled=true;
-   a.after(()=>{r++;if(r>=6)a.end(score,'Сөз құрамын жақсы білесің!');else draw()},1800)}};
+   a.after(()=>{r++;if(r>=6)a.end(score,score>=20?'Сөз құрамын жақсы білесің!':'Тағы бір жаттығып көр!');else draw()},1800)}};
  draw()}};
 
 /* бөлімдерге қосу */
@@ -2599,6 +2645,111 @@ const MGSEC={soz:'catch',maqal:'puzzle',tirkes:'memory',sheshen:'duel',amanat:'s
 {const _r=render;render=function(){_r();mgMountAll()}}
 /* Ойындар бетінде де көрсету */
 const _games2=VIEWS.games;VIEWS.games=()=>_games2().replace('<div class="h-sec"><h2>🎮 Тіл ойындары</h2></div>',`<div class="h-sec"><h2>🎯 Бөлім ойындары</h2><span class="hint">Әр бөлімнің өз ойыны бар</span></div><div class="mglist">${Object.entries(MGSEC).map(([s,m])=>`<div class="mgl" onclick="secState['${s}']='mg';go('${s}')"><span>${MG[m].icon}</span><div><b>${MG[m].title}</b><small>${SEC[s].n}</small></div><em>🏆 ${((U().mg||{})[m])||0}</em></div>`).join('')}</div><div class="h-sec"><h2>🎮 Тіл ойындары</h2></div>`);
+
+/* =========================================================
+   ОЙЫНДАРДЫ КҮШЕЙТУ: деңгей, жұлдыз, дыбыс, жарқыл, рекорд
+   ========================================================= */
+const MGX={catch:{st:[80,160,260],k:.1},puzzle:{st:[30,60,100]},memory:{st:[40,60,80]},duel:{st:[60,110,160]},swipe:{st:[10,20,32]},whoami:{st:[8,14,20]},emorush:{st:[10,20,32]},dice:{st:[20,35,50]},wheel:{st:[10,20,25]},whack:{st:[8,15,24]},librarian:{st:[8,14,20]},ladder:{st:[3,10,40]},morph:{st:[10,20,30]}};
+Object.keys(MGX).forEach(k=>{if(MGX[k].k)MG[k].k=MGX[k].k});
+/* --- дыбыс --- */
+let SFXON=true;try{SFXON=localStorage.getItem('sarqyt_sfx')!=='0'}catch(e){}
+function sfx(type,n){if(!SFXON)return;try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();const t0=actx.currentTime;
+ const tone=(f,st,d,tp,v)=>{const o=actx.createOscillator(),g=actx.createGain();o.type=tp||'triangle';o.frequency.setValueAtTime(f,t0+st);g.gain.setValueAtTime(0,t0+st);g.gain.linearRampToValueAtTime(v||.09,t0+st+.01);g.gain.exponentialRampToValueAtTime(.0008,t0+st+d);o.connect(g);g.connect(actx.destination);o.start(t0+st);o.stop(t0+st+d+.02)};
+ if(type==='ok'){const b=523*Math.pow(1.06,Math.min(n||0,12));tone(b,0,.18);tone(b*1.25,.06,.2);tone(b*1.5,.12,.26)}
+ else if(type==='bad'){tone(196,0,.22,'sawtooth',.06);tone(147,.08,.28,'sawtooth',.05)}
+ else if(type==='tick'){tone(880,0,.06,'square',.04)}
+ else if(type==='go'){tone(1046,0,.35,'triangle',.1)}
+ else if(type==='pow'){tone(330,0,.1,'square',.06);tone(660,.05,.12,'square',.06);tone(990,.1,.2,'square',.06)}
+ else if(type==='win'){[523,659,784,1046,784,1046].forEach((f,i)=>tone(f,i*.11,.3,'triangle',.09))}
+ else if(type==='star'){tone(1318,0,.25,'sine',.08)}}catch(e){}}
+/* --- бөлшектер --- */
+const FX={c:null,x:null,p:[],run:false,
+ ensure(){if(this.c)return;this.c=document.createElement('canvas');this.c.style.cssText='position:fixed;inset:0;pointer-events:none;z-index:350';document.body.appendChild(this.c);this.x=this.c.getContext('2d');const rs=()=>{this.c.width=innerWidth;this.c.height=innerHeight};rs();addEventListener('resize',rs)},
+ burst(x,y,col,n){this.ensure();for(let i=0;i<(n||22);i++){const a=Math.random()*6.28,s=2+Math.random()*6;this.p.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-2,l:1,c:col||['#f7d88a','#e2a93b','#ffffff','#45b649'][i%4],r:2+Math.random()*4})}if(!this.run)this.loop()},
+ loop(){this.run=true;const x=this.x;x.clearRect(0,0,this.c.width,this.c.height);this.p.forEach(p=>{p.vy+=.25;p.x+=p.vx;p.y+=p.vy;p.l-=.022;x.globalAlpha=Math.max(0,p.l);x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});x.globalAlpha=1;this.p=this.p.filter(p=>p.l>0);if(this.p.length)requestAnimationFrame(()=>this.loop());else{this.run=false;x.clearRect(0,0,this.c.width,this.c.height)}},
+ float(x,y,txt,col){const d=document.createElement('div');d.className='fxf';d.textContent=txt;d.style.left=x+'px';d.style.top=y+'px';d.style.color=col||'#45b649';document.body.appendChild(d);setTimeout(()=>d.remove(),900)}};
+let LASTPT={x:innerWidth/2,y:innerHeight/2};addEventListener('pointerdown',e=>{LASTPT={x:e.clientX,y:e.clientY}},true);
+let MGCUR=null;
+{const _b=beep;beep=function(ok){if(MGCUR&&MGCUR.alive()){MGCUR.react(ok)}else _b(ok)}}
+/* --- мұқаба: деңгей, рекорд кестесі --- */
+const LV=['','Жеңіл','Орташа','Қиын'];
+function mgBoard(id){const list=Object.values(S.users).filter(x=>x.role==='student'&&x.mg&&x.mg[id]).map(x=>({n:x.name,s:x.mg[id]})).sort((a,b)=>b.s-a.s).slice(0,5);
+ return list.length?list.map((x,i)=>`<div class="mgr ${U()&&x.n===U().name?'me':''}"><i>${['🥇','🥈','🥉','4','5'][i]}</i><span>${esc(x.n)}</span><b>${x.s}</b></div>`).join(''):'<p class="mgr0">Әзірге рекорд жоқ — бірінші бол!</p>'}
+mgCover=function(el){const id=el.dataset.mg,g=MG[id],u=U();const best=((u&&u.mg)||{})[id]||0;const stars=((u&&u.mgStars)||{})[id]||0;const lv=+(el.dataset.lv||Math.min(3,stars>=2?3:stars>=1?2:1));el.dataset.lv=lv;
+ el.innerHTML=`<div class="mgcover"><div class="mgi">${pic('mg-'+id+'.png',g.icon,'mgimg')}</div><div class="mgct"><span class="sh-num">Бөлім ойыны</span><h2>${g.title}</h2><p>${g.rules}</p>
+ <div class="mgstars">${[1,2,3].map(i=>`<span class="${i<=stars?'on':''}">★</span>`).join('')}<small>${stars?stars+' жұлдыз жиналды':'Жұлдыз жина: 1★ — Орташа, 2★ — Қиын деңгей ашылады'}</small></div>
+ <div class="mglv">${[1,2,3].map(i=>{const lock=i===2&&stars<1||i===3&&stars<2;return `<button class="${i===lv?'on':''}" ${lock?'disabled title="Алдымен жұлдыз жина"':''} data-l="${i}">${lock?'🔒 ':''}${LV[i]}<small>${['','×1 Ділдә','×1.5 Ділдә','×2 Ділдә'][i]}</small></button>`}).join('')}</div>
+ <div class="mgmeta"><span>🏆 Үздік: <b>${best}</b></span><span>${COIN(16)} ${g.reward}</span><button class="mgsnd" title="Дыбыс">${SFXON?'🔊':'🔇'}</button></div><button class="bg1 mgplay">Ойнау ▶</button></div>
+ <div class="mgtop"><b>🏅 Сынып рекордтары</b>${mgBoard(id)}</div></div>`;
+ el.querySelectorAll('.mglv button').forEach(b=>b.onclick=()=>{el.dataset.lv=b.dataset.l;mgCover(el)});
+ el.querySelector('.mgsnd').onclick=e=>{SFXON=!SFXON;try{localStorage.setItem('sarqyt_sfx',SFXON?'1':'0')}catch(_){}e.target.textContent=SFXON?'🔊':'🔇'};
+ el.querySelector('.mgplay').onclick=()=>mgCount(el,()=>mgPlay(el))};
+function mgCount(el,cb){const ov=document.createElement('div');ov.className='mgcd';el.appendChild(ov);let n=3;const step=()=>{if(!document.body.contains(el))return;if(n>0){ov.innerHTML=`<b>${n}</b>`;sfx('tick');n--;setTimeout(step,650)}else{ov.innerHTML='<b style="font-size:70px">Бастадық!</b>';sfx('go');setTimeout(()=>{ov.remove();cb()},500)}};step()}
+mgPlay=function(el){const id=el.dataset.mg,g=MG[id];const lv=+(el.dataset.lv||1);const run=String(Math.random());el.dataset.run=run;const timers=[];
+ el.innerHTML=`<div class="mgbar"><b>${g.icon} ${g.title} <small>· ${LV[lv]}</small></b><span class="mgcombo"></span><span class="mgst"></span><button class="mgx" title="Тоқтату">✕</button></div><div class="mgbody"></div>`;
+ const body=el.querySelector('.mgbody'),st=el.querySelector('.mgst'),cb=el.querySelector('.mgcombo');let combo=0;
+ const api={body,lv,T:s=>Math.round(s*[0,1.25,1,.8][lv]),S:ms=>Math.round(ms*[0,1.25,1,.78][lv]),alive:()=>document.body.contains(el)&&el.dataset.run===run,status:h=>{st.innerHTML=h},
+  every:(fn,ms)=>{const t=setInterval(()=>{if(!api.alive()){clearInterval(t);return}fn()},ms);timers.push(t);return t},
+  after:(fn,ms)=>{const t=setTimeout(()=>{if(api.alive())fn()},ms);timers.push(t);return t},
+  react:ok=>{if(ok){combo++;sfx('ok',combo);FX.burst(LASTPT.x,LASTPT.y);FX.float(LASTPT.x,LASTPT.y-10,combo>=3?'🔥 ×'+combo:'+'+'✓','#45b649')}else{combo=0;sfx('bad');FX.float(LASTPT.x,LASTPT.y-10,'✖','#e0553f');body.classList.remove('mgshake');void body.offsetWidth;body.classList.add('mgshake')}cb.innerHTML=combo>=3?`🔥 Комбо ×${combo}`:'';cb.classList.toggle('on',combo>=3)},
+  end:(score,msg)=>{timers.forEach(t=>{clearInterval(t);clearTimeout(t)});MGCUR=null;if(!api.alive())return;el.dataset.run='';mgEnd(el,id,Math.max(0,Math.round(score)),msg)}};
+ el.querySelector('.mgx').onclick=()=>{timers.forEach(t=>{clearInterval(t);clearTimeout(t)});MGCUR=null;el.dataset.run='';mgCover(el)};
+ MGCUR=api;g.play(api)};
+mgEnd=function(el,id,score,msg){const g=MG[id],u=U();const lv=+(el.dataset.lv||1);u.mg=u.mg||{};u.mgStars=u.mgStars||{};const prev=u.mg[id]||0;const nb=score>prev;if(nb)u.mg[id]=score;
+ const th=(MGX[id]||{st:[1,2,3]}).st;const stars=score>=th[2]?3:score>=th[1]?2:score>=th[0]?1:0;const ps=u.mgStars[id]||0;if(stars>ps)u.mgStars[id]=stars;
+ const d=Math.min(60,Math.round(score*(g.k||1)*[0,1,1.5,2][lv]));if(u.role==='student'&&d>0)addDilda(d,'mg');else save();
+ const rank=['Тағы жаттық!','Жақсы бастама!','Шебер!','Нағыз зерек!'][stars];
+ el.innerHTML=`<div class="mgend"><div class="mgend-st">${[1,2,3].map(i=>`<span class="${i<=stars?'on':''}" style="animation-delay:${i*.25}s">★</span>`).join('')}</div><h2>${msg||'Ойын аяқталды!'}</h2><p class="mgrank">${rank}</p><div class="mgsc"><div><span>Ұпай</span><b>${score}</b></div><div><span>Үздік</span><b>${Math.max(score,prev)}</b></div><div><span>Ділдә</span><b>+${u.role==='student'?d:0}</b></div></div>${nb&&prev>0?'<p class="mgnew">🎉 Жаңа рекорд!</p>':''}${stars>ps&&stars>=1&&stars<3?`<p class="mgnew">🔓 «${LV[Math.min(3,stars+1)]}» деңгейі ашылды!</p>`:''}<div class="mgbtns"><button class="bg1 mga">Қайта ойнау ↺</button>${stars>=1&&lv<3?`<button class="bg1 mgn" style="background:linear-gradient(180deg,#45b649,#2c8a2f);box-shadow:0 5px 0 #1d5e20">Келесі деңгей ▶</button>`:''}<button class="bg2 mgb">Рекордтар</button></div></div>`;
+ if(stars>=1){sfx('win');[1,2,3].slice(0,stars).forEach(i=>setTimeout(()=>sfx('star'),i*250));confetti()}
+ el.querySelector('.mga').onclick=()=>mgCount(el,()=>mgPlay(el));const nx=el.querySelector('.mgn');if(nx)nx.onclick=()=>{el.dataset.lv=lv+1;mgCount(el,()=>mgPlay(el))};el.querySelector('.mgb').onclick=()=>mgCover(el)};
+
+/* =========================================================
+   «БҮРКІТШІ» — Сөз аулаудың жаңа нұсқасы (canvas)
+   ========================================================= */
+MG.catch.title='Бүркітші: сөз аулау';MG.catch.icon='🦅';
+MG.catch.rules='Сен — қыран бүркітсің! Тышқанмен (не ← → пернелерімен) бүркітті жүргізіп, жоғарыдағы мағынаға сай сөзді ұста. Қате сөз — бір жүрек. Аспаннан бонустар түседі: ⏳ баяулату, ❤ жүрек, ⭐ екі есе ұпай. Әр 5 дұрыс сөз — жаңа деңгей!';
+MG.catch.play=function(a){
+ const W=allWords();a.body.innerHTML=`<div class="eg"><canvas></canvas><div class="egq"></div><div class="eglv"></div></div>`;
+ const box=a.body.querySelector('.eg'),cv=box.querySelector('canvas'),x=cv.getContext('2d'),q=box.querySelector('.egq'),lvb=box.querySelector('.eglv');
+ let Wd=0,H=460,dpr=Math.min(2,devicePixelRatio||1);const rs=()=>{Wd=box.clientWidth;cv.width=Wd*dpr;cv.height=H*dpr;cv.style.height=H+'px';x.setTransform(dpr,0,0,dpr,0,0)};rs();
+ const img=new Image();let imgOk=false;img.onload=()=>imgOk=true;img.src='img/mg-eagle.png';const bg=new Image();let bgOk=false;bg.onload=()=>bgOk=true;bg.src='img/mg-catch-bg.jpg';
+ let score=0,lives=3,level=1,caught=0,target,items=[],px=Wd/2,tx=Wd/2,last=performance.now(),spawnT=0,slow=0,dbl=0,flap=0,shake=0,since=0,timeLeft=a.T(100),pops=[];
+ const base=[0,48,60,74][a.lv];
+ const newT=()=>{target=sample(W,1)[0];q.innerHTML=`🎯 <b>${esc(target.d.length>80?target.d.slice(0,78)+'…':target.d)}</b>`;since=0};
+ const hud=()=>a.status(`⭐ <b>${score}</b> · ${mgHearts(lives)} · 🏔️ ${level}-деңгей · ${mgTime(timeLeft)}${slow>0?' · ⏳':''}${dbl>0?' · ⭐×2':''}`);
+ const banner=t=>{lvb.textContent=t;lvb.classList.remove('on');void lvb.offsetWidth;lvb.classList.add('on')};
+ const spawn=()=>{const r=Math.random();let it;if(r<.07)it={pw:['slow','heart','dbl'][Math.floor(Math.random()*3)]};else{const isT=!items.some(i=>i.w===target)&&(since>=2||Math.random()<.33);const w=isT?target:sample(W.filter(z=>z!==target),1)[0];isT?since=0:since++;it={w}}
+  x.font='800 17px Nunito, sans-serif';it.tw=it.w?x.measureText(it.w.w).width+30:44;it.x=20+it.tw/2+Math.random()*(Wd-40-it.tw);it.y=-30;it.vy=(base+level*7)*(.85+Math.random()*.3);it.wob=Math.random()*6;items.push(it)};
+ const rr=(X,Y,w,h,r)=>{x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+w,Y,X+w,Y+h,r);x.arcTo(X+w,Y+h,X,Y+h,r);x.arcTo(X,Y+h,X,Y,r);x.arcTo(X,Y,X+w,Y,r);x.closePath()};
+ const mtns=[[0,.62,'#3d5a8a'],[.6,.7,'#2c4572'],[.3,.78,'#1f3a5e']];
+ const drawBg=t=>{if(bgOk){const k=Math.max(Wd/bg.width,H/bg.height),bw=bg.width*k,bh=bg.height*k;x.drawImage(bg,(Wd-bw)/2,(H-bh)/2,bw,bh)}else{const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0f2558');g.addColorStop(.55,'#3a6fc4');g.addColorStop(.56,'#f2c46a');g.addColorStop(1,'#7aa24a');x.fillStyle=g;x.fillRect(0,0,Wd,H);
+  mtns.forEach(([o,hgt,c],k)=>{x.fillStyle=c;x.beginPath();x.moveTo(0,H);for(let i=0;i<=12;i++){const X=i/12*Wd;const Y=H*hgt-((i+o*10)%3===0?90:40)+Math.sin(i*1.7+o*5)*25;x.lineTo(X,Y)}x.lineTo(Wd,H);x.fill()});
+  x.fillStyle='rgba(255,255,255,.75)';for(let i=0;i<4;i++){const cx=((t/40*(i+1)*.3)+i*260)%(Wd+200)-100,cy=50+i*38;x.beginPath();x.ellipse(cx,cy,60,14,0,0,7);x.ellipse(cx+30,cy-8,36,12,0,0,7);x.fill()}
+  x.fillStyle='#6b8f3e';x.fillRect(0,H-26,Wd,26)}};
+ const drawEagle=(X,Y)=>{x.save();x.translate(X,Y);if(imgOk){x.drawImage(img,-55,-50,110,100)}else{const f=Math.sin(flap)*14;x.fillStyle='#7a4a1c';x.beginPath();x.moveTo(0,-6);x.quadraticCurveTo(-40,-20-f,-62,4-f);x.quadraticCurveTo(-30,4,0,14);x.quadraticCurveTo(30,4,62,4-f);x.quadraticCurveTo(40,-20-f,0,-6);x.fill();x.fillStyle='#e2a93b';x.beginPath();x.moveTo(-60,4-f);x.lineTo(-48,10-f);x.lineTo(-40,2-f);x.fill();x.beginPath();x.moveTo(60,4-f);x.lineTo(48,10-f);x.lineTo(40,2-f);x.fill();x.fillStyle='#5a3412';x.beginPath();x.ellipse(0,8,14,22,0,0,7);x.fill();x.fillStyle='#fff3e0';x.beginPath();x.arc(0,-12,11,0,7);x.fill();x.fillStyle='#f2a900';x.beginPath();x.moveTo(-4,-8);x.lineTo(4,-8);x.lineTo(0,2);x.fill();x.fillStyle='#111';x.beginPath();x.arc(-4,-14,2,0,7);x.arc(4,-14,2,0,7);x.fill()}x.restore()};
+ const key={};const kd=e=>{if(!a.alive()){removeEventListener('keydown',kd);removeEventListener('keyup',ku);return}key[e.key]=1;if(e.key==='ArrowLeft'||e.key==='ArrowRight')e.preventDefault()},ku=e=>{key[e.key]=0};addEventListener('keydown',kd);addEventListener('keyup',ku);
+ cv.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();tx=e.clientX-r.left});cv.addEventListener('pointerdown',e=>{const r=cv.getBoundingClientRect();tx=e.clientX-r.left});
+ const hit=(it,X,Y)=>{const sx=cv.getBoundingClientRect();LASTPT={x:sx.left+it.x,y:sx.top+it.y};
+  if(it.pw){sfx('pow');FX.burst(LASTPT.x,LASTPT.y,'#7dd3fc',26);if(it.pw==='slow'){slow=6;banner('⏳ Уақыт баяулады!')}if(it.pw==='heart'){lives=Math.min(3,lives+1);banner('❤ Жүрек қосылды!')}if(it.pw==='dbl'){dbl=8;banner('⭐ Екі есе ұпай!')}return}
+  if(it.w===target){const pts=(10+Math.min(20,score>0?Math.floor(caught/3)*2:0))*(dbl>0?2:1);score+=pts;caught++;beep(true);pops.push({x:it.x,y:it.y,t:`+${pts}`,l:1});if(U().role==='student')U().learned[it.w.w]=U().learned[it.w.w]||today();
+   if(caught%5===0){level++;banner(`🏔️ ${level}-деңгей! Жылдамырақ!`)}newT()}else{lives--;shake=12;beep(false);pops.push({x:it.x,y:it.y,t:'✖ '+it.w.w,l:1,bad:1});if(lives<=0){end('Жүрек таусылды')}}};
+ const end=m=>{removeEventListener('keydown',kd);removeEventListener('keyup',ku);a.end(score,m==='time'?`Уақыт бітті! ${caught} сөз ұстадың`:`${caught} сөз ұстадың!`)};
+ newT();hud();banner('🦅 Ұш, қыраным!');
+ a.every(()=>{timeLeft--;hud();if(timeLeft<=0)end('time')},1000);
+ const loop=t=>{if(!a.alive())return;let dt=Math.min(.05,(t-last)/1000);last=t;if(box.clientWidth!==Wd)rs();
+  if(key.ArrowLeft)tx=Math.max(40,tx-520*dt);if(key.ArrowRight)tx=Math.min(Wd-40,tx+520*dt);px+=(tx-px)*Math.min(1,dt*10);flap+=dt*12;
+  slow=Math.max(0,slow-dt);dbl=Math.max(0,dbl-dt);const sp=slow>0?.45:1;
+  spawnT-=dt;if(spawnT<=0){spawn();spawnT=Math.max(.55,1.25-level*.08)*[0,1.2,1,.85][a.lv]}
+  const EY=H-70;items.forEach(it=>{it.y+=it.vy*dt*sp;it.wob+=dt*2});items=items.filter(it=>{if(Math.abs(it.x-px)<(it.tw/2+40)&&Math.abs(it.y-EY)<34){hit(it);return false}if(it.y>H+20){if(it.w===target){newT()}return false}return true});
+  x.save();if(shake>0){x.translate((Math.random()-.5)*shake,(Math.random()-.5)*shake);shake*=.85;if(shake<.5)shake=0}
+  drawBg(t);
+  items.forEach(it=>{const X=it.x+Math.sin(it.wob)*4;if(it.pw){x.font='30px serif';x.textAlign='center';x.fillText({slow:'⏳',heart:'❤️',dbl:'⭐'}[it.pw],X,it.y+10);x.strokeStyle='rgba(125,211,252,.8)';x.lineWidth=3;x.beginPath();x.arc(X,it.y,24,0,7);x.stroke();return}
+   const isT=it.w===target;x.shadowColor=isT&&a.lv===1?'rgba(247,216,138,.9)':'rgba(0,0,0,.3)';x.shadowBlur=isT&&a.lv===1?18:8;const g=x.createLinearGradient(0,it.y-18,0,it.y+18);g.addColorStop(0,'#fffaf0');g.addColorStop(1,'#f2d58a');x.fillStyle=g;rr(X-it.tw/2,it.y-18,it.tw,36,18);x.fill();x.shadowBlur=0;x.strokeStyle='#a8730f';x.lineWidth=2;x.stroke();x.fillStyle='#0c1f4a';x.font='800 17px Nunito, sans-serif';x.textAlign='center';x.fillText(it.w.w,X,it.y+6)});
+  drawEagle(px,H-70);
+  pops.forEach(p=>{p.y-=dt*50;p.l-=dt*1.2;x.globalAlpha=Math.max(0,p.l);x.fillStyle=p.bad?'#ff6b5b':'#7dff9a';x.font='900 22px Nunito, sans-serif';x.textAlign='center';x.fillText(p.t,p.x,p.y)});x.globalAlpha=1;pops=pops.filter(p=>p.l>0);
+  x.restore();requestAnimationFrame(loop)};requestAnimationFrame(loop)};
+
+function duelBolt(b,toAi){const fx=b.querySelector('.fx');if(!fx)return;const d=document.createElement('div');d.className='bolt '+(toAi?'r':'l');d.textContent=toAi?'✨📜':'💢';fx.appendChild(d);setTimeout(()=>d.remove(),700)}
 
 render();
 </script>
