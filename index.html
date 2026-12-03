@@ -1427,6 +1427,12 @@ body{background:#fff!important;color:#3c3c3c;font-family:'Nunito',system-ui,sans
 
 .rn-spd{position:absolute;right:16px;bottom:24px;background:rgba(0,0,0,.45);color:#fff;font-weight:900;border-radius:12px;padding:6px 10px;z-index:3;font-size:13px}
 .rn-ld{flex-direction:column;gap:10px;background:linear-gradient(180deg,#9fd8ff,#d9f0c4)}.rn-ld span{font-size:64px;animation:ghF 1s ease-in-out infinite}
+
+.rn-lanes{position:absolute;left:50%;transform:translateX(-50%);top:104px;width:min(760px,calc(100% - 24px));display:grid;grid-template-columns:repeat(3,1fr);gap:8px;z-index:3}
+.rn-ln{background:rgba(255,248,230,.94);border:3px solid #c9851f;border-radius:14px;padding:6px 8px;font-weight:900;font-size:14px;line-height:1.2;text-align:center;color:#3a2400;box-shadow:0 4px 0 rgba(0,0,0,.15);transition:.15s;display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px}
+.rn-ln i{font-style:normal;font-size:11px;color:#c9851f;flex:none}
+.rn-ln.on{background:#fff3b0;border-color:var(--c);transform:translateY(-3px) scale(1.04);box-shadow:0 6px 0 var(--d)}
+@media (max-width:700px){.rn-lanes{top:96px;gap:5px}.rn-ln{font-size:11px;padding:4px 5px;min-height:40px}.rn-ln i{display:none}}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 </head>
@@ -4885,7 +4891,7 @@ async function lgRunner(node){const m=document.getElementById('lgMain');m.innerH
    ========================================================= */
 const RNW=2*Math.PI/90;function rnNoise(x,z){return Math.sin(x*.21+z*RNW*2)*.6+Math.sin(x*.07-z*RNW*3+1.3)*1.1+Math.sin(x*.5+z*RNW*7)*.18}
 function rnH(x,z){const ax=Math.abs(x);const t=Math.min(1,Math.max(0,(ax-5.2)/26));const s=t*t*(3-2*t);return s*(2.4+rnNoise(x,z)*2.2+ax*.12)-.02}
-lgRunner=async function(node){const m=document.getElementById('lgMain');m.innerHTML=`<div class="rn"><canvas id="rnC"></canvas><div class="rn-q" id="rnQ"><small>Дайындал…</small></div><div class="rn-hit" id="rnHit"></div><div class="rn-spd" id="rnSpd"></div><div class="rn-ctl"><button data-a="l">◀</button><button data-a="j">▲</button><button data-a="r">▶</button></div><div class="rn-ld" id="rnLd"><span>🏇</span>3D дала құрылып жатыр…</div></div>`;
+lgRunner=async function(node){const m=document.getElementById('lgMain');m.innerHTML=`<div class="rn"><canvas id="rnC"></canvas><div class="rn-q" id="rnQ"><small>Дайындал…</small></div><div class="rn-lanes" id="rnLanes"></div><div class="rn-hit" id="rnHit"></div><div class="rn-spd" id="rnSpd"></div><div class="rn-ctl"><button data-a="l">◀</button><button data-a="j">▲</button><button data-a="r">▶</button></div><div class="rn-ld" id="rnLd"><span>🏇</span>3D дала құрылып жатыр…</div></div>`;
  try{await loadThree()}catch(e){m.querySelector('#rnLd').textContent='3D жүктелмеді — интернетті тексер';return}let horseOK=true;try{await loadGLTF()}catch(e){horseOK=false}
  if(!LG||LG.eng!=='runner')return;const tok=LG;const T=THREE;const pool=lgPool(node,8);const NQ=pool.length;
  const L=h=>new T.Color(h).convertSRGBToLinear();const sT=t=>{t.encoding=T.sRGBEncoding;return t};
@@ -4956,8 +4962,8 @@ lgRunner=async function(node){const m=document.getElementById('lgMain');m.innerH
  if(horseOK){try{const s=atob(HORSE_B64G);const u8=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u8[i]=s.charCodeAt(i);
   await new Promise(res=>new T.GLTFLoader().parse(u8.buffer,'',gl=>{const h=gl.scene.children[0];h.material=h.material.clone();h.material.color=L('#8a5230');if('roughness' in h.material){h.material.roughness=.55;h.material.metalness=.05}h.scale.setScalar(1.7/183);h.rotation.y=Math.PI;h.castShadow=true;player.add(h);mixer=new T.AnimationMixer(h);mixer.clipAction(gl.animations[0]).play();res()},e=>{console.error(e);res()}))}catch(e){console.error(e)}}
  if(!LG||LG!==tok){try{R.dispose()}catch(e){}return}
- if(mixer){owl.g.position.set(0,1.55,.15);owl.g.rotation.y=Math.PI;const tq=sT(canvasTex(256,128,(x,w,h)=>{x.fillStyle='#1f3f86';x.fillRect(0,0,w,h);x.fillStyle='#b8322a';x.fillRect(10,10,w-20,h-20);for(let i=0;i<5;i++)orn(x,28+i*50,h/2,.55,'#f7d88a');x.strokeStyle='#e7b54d';x.lineWidth=6;x.strokeRect(10,10,w-20,h-20)}));
-  const tok2=new T.Mesh(new T.BoxGeometry(.95,.05,.75),new T.MeshStandardMaterial({map:tq,roughness:.9}));tok2.position.set(0,1.3,.1);tok2.castShadow=true;player.add(tok2)}else{owl.g.position.y=.55;owl.g.rotation.y=Math.PI}
+ let rider=null;if(mixer){owl.g.visible=false;rider=buildRider(T,L,sT);rider.scale.setScalar(.8);rider.position.set(0,1.4,.12);player.add(rider);const tq=sT(canvasTex(256,128,(x,w,h)=>{x.fillStyle='#1f3f86';x.fillRect(0,0,w,h);x.fillStyle='#b8322a';x.fillRect(10,10,w-20,h-20);for(let i=0;i<5;i++)orn(x,28+i*50,h/2,.55,'#f7d88a');x.strokeStyle='#e7b54d';x.lineWidth=6;x.strokeRect(10,10,w-20,h-20)}));
+  const tok2=new T.Mesh(new T.BoxGeometry(.62,.04,.62),new T.MeshStandardMaterial({map:tq,roughness:.9}));tok2.position.set(0,1.27,.12);[-1,1].forEach(sd=>{const fl=new T.Mesh(new T.PlaneGeometry(.5,.34),new T.MeshStandardMaterial({map:tq,roughness:.9,side:T.DoubleSide}));fl.position.set(sd*.3,1.12,.12);fl.rotation.set(0,Math.PI/2,sd*.18);player.add(fl)});tok2.castShadow=true;player.add(tok2)}else{owl.g.position.y=.55;owl.g.rotation.y=Math.PI}
  /* шаң */
  const dustT=sT(canvasTex(64,64,(x,w,h)=>{const g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'rgba(220,190,140,.9)');g.addColorStop(1,'rgba(220,190,140,0)');x.fillStyle=g;x.fillRect(0,0,w,h)}));
  const dust=[];for(let i=0;i<26;i++){const sp=new T.Sprite(new T.SpriteMaterial({map:dustT,transparent:true,depthWrite:false,opacity:0}));sp.scale.setScalar(.5);S.add(sp);dust.push({sp,life:0,vx:0,vy:0,vz:0})}let dustI=0;
@@ -4978,13 +4984,14 @@ lgRunner=async function(node){const m=document.getElementById('lgMain');m.innerH
  const rockM=new T.MeshStandardMaterial({color:L('#8e8a84'),roughness:.85,flatShading:true});
  const items=[];const LX=l=>l*2.5;let lane=0,px=0,py=0,vy=0,speed=12,hearts=5,score=0,right=0,qn=0,inv=0,stumble=0,shakeT=0,lastSpawn=-60,fov=58;
  const spawnGate=z=>{if(qn>=NQ)return;const q=pool[qn];const opts=shuffle(shuffle(q.options.filter(o=>o!==q.answer)).slice(0,2).concat([q.answer]));const g=new T.Group();const boards=[];
-  opts.forEach((o,i)=>{const X=LX(i-1);const bm=new T.MeshStandardMaterial({map:signTex(o),roughness:.6,emissive:L('#000000')});const b=new T.Mesh(new T.PlaneGeometry(2.3,1.35),bm);b.position.set(X,3.35,.08);g.add(b);boards.push(b)});
+  opts.forEach((o,i)=>{const X=LX(i-1);const bm=new T.MeshStandardMaterial({map:signTex(o),roughness:.6,emissive:L('#000000'),fog:false});const b=new T.Mesh(new T.PlaneGeometry(2.45,1.45),bm);b.position.set(X,3.4,.08);g.add(b);boards.push(b)});
   [-3.75,-1.25,1.25,3.75].forEach(X=>{const p=new T.Mesh(new T.CylinderGeometry(.11,.13,4.4,10),postM);p.position.set(X,2.2,0);p.castShadow=true;g.add(p);[.5,4.2].forEach(y=>{const r=new T.Mesh(new T.TorusGeometry(.14,.04,6,16),goldM);r.rotation.x=Math.PI/2;r.position.set(X,y,0);g.add(r)});const cap=new T.Mesh(new T.SphereGeometry(.17,12,8),goldM);cap.position.set(X,4.55,0);g.add(cap)});
   const beam=new T.Mesh(new T.BoxGeometry(7.9,.32,.22),[postM,postM,postM,postM,new T.MeshStandardMaterial({map:beamT,roughness:.6}),postM]);beam.position.set(0,4.3,0);beam.castShadow=true;g.add(beam);
   g.position.z=z;S.add(g);items.push({type:'gate',obj:g,z,q,opts,boards,idx:qn});qn++};
  const spawnRock=(z,l)=>{const g=new T.Group();const r=new T.Mesh(new T.DodecahedronGeometry(.6,1),rockM);r.scale.set(1,.75,.9);r.position.y=.35;r.rotation.set(Math.random(),Math.random(),0);r.castShadow=true;g.add(r);const r2=new T.Mesh(new T.DodecahedronGeometry(.28,0),rockM);r2.position.set(.5,.15,.2);g.add(r2);g.position.set(LX(l),0,z);S.add(g);items.push({type:'rock',obj:g,z,lane:l})};
  const spawnCoins=(z,l)=>{for(let i=0;i<5;i++){const c=new T.Mesh(coinG,[coinSide,coinFace,coinFace]);c.rotation.x=Math.PI/2;const y=.95+Math.sin(i/4*Math.PI)*.9;c.position.set(LX(l),y,z-i*2);c.castShadow=true;S.add(c);items.push({type:'coin',obj:c,z:z-i*2,lane:l,y})}};
- const Q=document.getElementById('rnQ');const showQ=it=>{Q.innerHTML=`<small>${it.idx+1}/${NQ} · ${esc(it.q.kind||'Сұрақ')}</small><b>${esc(it.q.prompt)}</b><span>Дұрыс жауап жазылған қақпадан өт!</span>`;Q.classList.remove('on');void Q.offsetWidth;Q.classList.add('on')};
+ const Q=document.getElementById('rnQ');const lanesEl=document.getElementById('rnLanes');let lastLane=null;const showLanes=it=>{if(!lanesEl)return;lanesEl.innerHTML=it?it.opts.map((o,k)=>`<div class="rn-ln" data-l="${k-1}"><i>${['◀','▲','▶'][k]}</i>${esc(o)}</div>`).join(''):'';lastLane=null};
+ const showQ=it=>{showLanes(it);Q.innerHTML=`<small>${it.idx+1}/${NQ} · ${esc(it.q.kind||'Сұрақ')}</small><b>${esc(it.q.prompt)}</b><span>Дұрыс жауап жазылған қақпадан өт!</span>`;Q.classList.remove('on');void Q.offsetWidth;Q.classList.add('on')};
  const flash=(t,ok)=>{const h=document.getElementById('rnHit');if(!h)return;h.innerHTML=t;h.className='rn-hit on '+(ok?'ok':'bad');clearTimeout(h._t);h._t=setTimeout(()=>h.className='rn-hit',1500)};
  const hud=()=>{lgHud(`❤ ${hearts} · ${COIN(16)} ${score}`);lgProg(right/NQ)};
  spawnGate(-70);showQ(items[items.length-1]);spawnRock(-36,Math.floor(Math.random()*3)-1);spawnCoins(-22,Math.floor(Math.random()*3)-1);lastSpawn=-70;
@@ -5008,7 +5015,7 @@ lgRunner=async function(node){const m=document.getElementById('lgMain');m.innerH
   /* аспан түсі: сұрақ өткен сайын кешке қарай */
   const k=Math.min(1,right/Math.max(1,NQ)*.85);skyU.top.value.copy(skyA.top).lerp(skyB.top,k);skyU.hor.value.copy(skyA.hor).lerp(skyB.hor,k);S.fog.color.copy(skyA.fog).lerp(skyB.fog,k);sun.color.copy(skyA.sun).lerp(skyB.sun,k);
   px+=(LX(lane)-px)*Math.min(1,dt*11);vy-=25*dt;py=Math.max(0,py+vy*dt);if(py===0){if(vy<-2)puff(px,.2,0,5,1);vy=Math.max(0,vy)}
-  player.position.set(px,py+.02,0);player.rotation.z=(LX(lane)-px)*-.07;player.rotation.y=(LX(lane)-px)*-.05;if(mixer)mixer.update(dt*sp/10);else owl.g.position.y=.55+Math.abs(Math.sin(now/120))*.25;
+  player.position.set(px,py+.02,0);if(lane!==lastLane&&lanesEl){lastLane=lane;lanesEl.querySelectorAll('.rn-ln').forEach(e=>e.classList.toggle('on',+e.dataset.l===lane))}player.rotation.z=(LX(lane)-px)*-.07;player.rotation.y=(LX(lane)-px)*-.05;if(mixer)mixer.update(dt*sp/10);if(rider)riderAnim(rider,tt,sp,py>.05);else owl.g.position.y=.55+Math.abs(Math.sin(now/120))*.25;
   if(inv>0){inv-=dt;player.visible=Math.floor(inv*12)%2===0}else player.visible=true;
   if(py===0&&Math.random()<sp*dt*1.2)puff(px,.15,.2,1);
   dust.forEach(d=>{if(d.life<=0)return;d.life-=dt*1.6;d.sp.position.x+=d.vx*dt;d.sp.position.y+=d.vy*dt;d.sp.position.z+=d.vz*dt+sp*dt*.6;d.sp.material.opacity=Math.max(0,d.life)*.55;d.sp.scale.setScalar((1.4-d.life)*d.big*1.1+.3)});
@@ -5021,7 +5028,7 @@ lgRunner=async function(node){const m=document.getElementById('lgMain');m.innerH
      it.boards.forEach((b,k2)=>{b.material.map=signTex(it.opts[k2],k2===ci?'#c9f7a6':(k2===pl+1?'#ffc1c1':'#eeeeee'));if(k2===ci){b.material.emissive=L('#2f8a00');b.material.emissiveIntensity=1;b.userData.lit=1}b.material.needsUpdate=true});it.glow=1.2;
      if(ok){right++;score+=5;speed+=.7;beep(true);flash('✔ Дұрыс! +5','ok');FX.burst(innerWidth/2,innerHeight*.45,null,36);fov=66}
      else{hearts--;lgMistake(node,it.q,chosen);beep(false);flash('✖ Дұрыс жауап: <b>'+esc(it.q.answer)+'</b>',false);inv=1.2;shakeT=.45;if(hearts<=0)finish(true)}
-     hud();const nx=items.filter(x=>x.type==='gate'&&x!==it&&x.z<0).sort((a,b)=>b.z-a.z)[0];if(nx)showQ(nx);else if(qn>=NQ)Q.innerHTML='<b>🏁 Мәреге аз қалды!</b>'}
+     hud();const nx=items.filter(x=>x.type==='gate'&&x!==it&&x.z<0).sort((a,b)=>b.z-a.z)[0];if(nx)showQ(nx);else if(qn>=NQ){Q.innerHTML='<b>🏁 Мәреге аз қалды!</b>';showLanes(null)}}
     if(it.type==='rock'&&it.lane===lane&&py<.75&&inv<=0){hearts--;stumble=.9;inv=1.4;shakeT=.5;beep(false);puff(LX(it.lane),.3,.3,8,1);flash('💥 Тасқа сүріндің! −❤',false);hud();if(hearts<=0)finish(true)}
     if(it.type==='coin'&&it.lane===lane&&Math.abs(py+.95-it.y)<1.2){score+=1;S.remove(it.obj);items.splice(i,1);sfx&&sfx('star');hud();continue}}
    if(it.z>16){S.remove(it.obj);items.splice(i,1);if(it.type==='gate'&&it.idx===NQ-1&&!finished)finish(false)}}
@@ -5034,6 +5041,58 @@ lgRunner=async function(node){const m=document.getElementById('lgMain');m.innerH
  const size=()=>{const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix()};size();addEventListener('resize',size);
  hud();raf=requestAnimationFrame(loop);
  LG.cleanup.push(()=>{alive=false;cancelAnimationFrame(raf);removeEventListener('keydown',kd);removeEventListener('resize',size);try{R.dispose();R.forceContextLoss()}catch(e){}})};
+
+/* ==== Сөз жорығы: салт атты жігіт ==== */
+function buildRider(T,L,sT){const g=new T.Group();
+ const skin=new T.MeshStandardMaterial({color:L('#e0a979'),roughness:.6});const hair=new T.MeshStandardMaterial({color:L('#1e1410'),roughness:.7});
+ const chT=sT(canvasTex(512,512,(x,w,h)=>{const gr=x.createLinearGradient(0,0,w,0);gr.addColorStop(0,'#0f2a6e');gr.addColorStop(.5,'#1d46a8');gr.addColorStop(1,'#0f2a6e');x.fillStyle=gr;x.fillRect(0,0,w,h);
+  for(let i=0;i<2600;i++){x.fillStyle=`rgba(255,255,255,${Math.random()*.04})`;x.fillRect(Math.random()*w,Math.random()*h,1,3)}
+  x.fillStyle='#e7b54d';x.fillRect(0,h-46,w,6);x.fillRect(0,h-14,w,5);for(let i=0;i<10;i++)orn(x,i*52+26,h-28,.42,'#f7d88a');
+  x.fillRect(w/2-3,0,6,h-46);for(let k=0;k<4;k++){orn(x,w/2,90+k*95,.9,'#f7d88a')}
+  x.strokeStyle='#e7b54d';x.lineWidth=4;x.beginPath();x.moveTo(0,10);x.lineTo(w,10);x.stroke()}));
+ const chapan=new T.MeshStandardMaterial({map:chT,roughness:.75,side:T.DoubleSide});const trou=new T.MeshStandardMaterial({color:L('#3a2a22'),roughness:.8});
+ const boot=new T.MeshStandardMaterial({color:L('#1a1410'),roughness:.35,metalness:.1});const gold=new T.MeshStandardMaterial({color:L('#e7b54d'),metalness:.8,roughness:.3});
+ const furM=new T.MeshStandardMaterial({color:L('#6b4428'),roughness:1});const hatM=new T.MeshStandardMaterial({color:L('#b8322a'),roughness:.6});const beltM=new T.MeshStandardMaterial({color:L('#5a3418'),roughness:.6});
+ const cyl=(r1,r2,h,m,seg)=>new T.Mesh(new T.CylinderGeometry(r1,r2,h,seg||14),m);const sph=(r,m)=>new T.Mesh(new T.SphereGeometry(r,20,14),m);
+ const body=new T.Group();g.add(body);
+ // жамбас
+ const hip=sph(.2,trou);hip.scale.set(1.25,.7,1);body.add(hip);
+ // кеуде (шапан)
+ const torso=new T.Group();torso.position.y=.06;body.add(torso);
+ const tg=new T.CylinderGeometry(.19,.23,.52,20,4,true);const tor=new T.Mesh(tg,chapan);tor.position.y=.28;tor.scale.z=.78;torso.add(tor);
+ const sh=sph(.21,chapan);sh.scale.set(1.15,.55,.85);sh.position.y=.53;torso.add(sh);
+ // шапан етегі
+ const skG=new T.CylinderGeometry(.24,.42,.42,24,6,true);skG.translate(0,-.21,0);const skirt=new T.Mesh(skG,chapan);skirt.position.y=.06;skirt.scale.z=.85;torso.add(skirt);skirt.userData.base=Float32Array.from(skG.attributes.position.array);
+ const belt=cyl(.215,.215,.07,beltM,24);belt.position.y=.08;belt.scale.z=.8;torso.add(belt);for(let i=0;i<8;i++){const a=i/8*Math.PI*2;const st=sph(.018,gold);st.position.set(Math.cos(a)*.215,.08,Math.sin(a)*.215*.8);torso.add(st)}
+ const buck=new T.Mesh(new T.BoxGeometry(.09,.07,.02),gold);buck.position.set(0,.08,-.175);torso.add(buck);
+ // мойын мен бас
+ const neck=cyl(.06,.07,.1,skin);neck.position.y=.63;torso.add(neck);
+ const head=new T.Group();head.position.y=.78;torso.add(head);
+ const hd=sph(.13,skin);hd.scale.set(.95,1.08,1);head.add(hd);
+ const hr=sph(.135,hair);hr.scale.set(.98,.9,1.02);hr.position.set(0,.03,.02);head.add(hr);
+ [-1,1].forEach(s=>{const e=sph(.03,skin);e.scale.set(.6,1,.8);e.position.set(s*.125,0,0);head.add(e)});
+ [-1,1].forEach(s=>{const ey=sph(.016,new T.MeshStandardMaterial({color:L('#1a1a1a'),roughness:.2}));ey.position.set(s*.045,.01,-.118);head.add(ey);const br=new T.Mesh(new T.BoxGeometry(.05,.01,.01),hair);br.position.set(s*.046,.045,-.12);br.rotation.z=s*-.15;head.add(br)});
+ const nose=sph(.022,skin);nose.scale.set(.8,1,1.2);nose.position.set(0,-.02,-.13);head.add(nose);
+ const mus=new T.Mesh(new T.TorusGeometry(.035,.008,6,12,Math.PI),hair);mus.position.set(0,-.06,-.12);mus.rotation.z=Math.PI;head.add(mus);
+ // бөрік
+ const fur=new T.Mesh(new T.TorusGeometry(.13,.055,10,24),furM);fur.rotation.x=Math.PI/2;fur.position.y=.1;head.add(fur);
+ const dome=new T.Mesh(new T.SphereGeometry(.125,20,10,0,Math.PI*2,0,Math.PI/2),hatM);dome.scale.y=1.2;dome.position.y=.11;head.add(dome);
+ const tip=sph(.025,gold);tip.position.y=.27;head.add(tip);const ow=new T.Mesh(new T.ConeGeometry(.02,.22,6),new T.MeshStandardMaterial({color:L('#f4f0e6'),roughness:.9}));ow.position.set(0,.36,.02);ow.rotation.x=.3;head.add(ow);
+ // қолдар (шылбыр ұстаған)
+ const arms=[];[-1,1].forEach(s=>{const a=new T.Group();a.position.set(s*.23,.5,0);torso.add(a);const up=cyl(.055,.05,.28,chapan);up.position.y=-.13;a.add(up);a.rotation.set(.75,0,s*.18);
+  const fa=new T.Group();fa.position.y=-.27;a.add(fa);const lo=cyl(.05,.045,.26,chapan);lo.position.y=-.12;fa.add(lo);fa.rotation.x=.85;const cuff=cyl(.052,.052,.04,gold);cuff.position.y=-.23;fa.add(cuff);
+  const hand=sph(.045,skin);hand.position.y=-.28;fa.add(hand);arms.push(a)});
+ // аяқтар
+ [-1,1].forEach(s=>{const th=new T.Group();th.position.set(s*.16,-.02,0);body.add(th);th.rotation.set(.8,0,s*.42);const t1=cyl(.075,.065,.36,trou);t1.position.y=-.18;th.add(t1);
+  const sh2=new T.Group();sh2.position.y=-.35;th.add(sh2);sh2.rotation.x=-1.15;const b1=cyl(.06,.055,.34,boot);b1.position.y=-.16;sh2.add(b1);const ft=new T.Mesh(new T.BoxGeometry(.09,.06,.18),boot);ft.position.set(0,-.34,-.05);sh2.add(ft);
+  const stir=new T.Mesh(new T.TorusGeometry(.06,.012,6,14),gold);stir.position.set(0,-.36,-.02);stir.rotation.y=Math.PI/2;sh2.add(stir)});
+ // қамшы
+ const qm=cyl(.012,.012,.42,new T.MeshStandardMaterial({color:L('#3a2414')}),6);qm.position.set(0,-.38,.02);qm.rotation.x=.4;arms[1].children[1].add(qm);
+ g.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});
+ g.userData={body,torso,head,skirt,arms};return g}
+function riderAnim(r,t,sp,air){const u=r.userData;const ph=t*sp*.95;u.body.position.y=Math.abs(Math.sin(ph))*.05*(air?0:1);u.torso.rotation.x=-.32-(air?.25:0)+Math.sin(ph*2)*.03;u.head.rotation.x=.28+Math.sin(ph*2)*.02;
+ u.arms.forEach((a,i)=>{a.rotation.x=.75+Math.sin(ph*2+i)*.05});
+ const p=u.skirt.geometry.attributes.position,b=u.skirt.userData.base;for(let i=0;i<p.count;i++){const y=b[i*3+1];const k=Math.max(0,-y)/.42;p.setZ(i,b[i*3+2]+k*k*(.08+Math.sin(ph*2+b[i*3]*6)*.03))}p.needsUpdate=true}
 
 render();
 </script>
