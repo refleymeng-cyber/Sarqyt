@@ -987,8 +987,9 @@ body{background:#fff!important;color:#3c3c3c;font-family:'Nunito',system-ui,sans
  .du-prof{flex-direction:column;text-align:center}.du-banner .du-shopowl{width:120px!important;height:120px!important}}
 
 /* кіріспе фоны */
+.dl-fi{display:flex;justify-content:center;align-items:center;height:96px;font-size:48px}.dl-fi img{width:96px;height:96px;object-fit:contain}
 .du-land{max-width:none!important;padding:0!important;background:#fff}
-.dl-sky{position:relative;overflow:hidden;min-height:640px;background:radial-gradient(900px 500px at 28% 58%,rgba(255,200,60,.35),transparent 60%),linear-gradient(180deg,#0a1a4f 0%,#16348f 45%,#2a6fd6 80%,#5fb7ff 100%)}
+.dl-sky{position:relative;overflow:hidden;min-height:640px;background:url('img/land-bg.jpg') center bottom/cover no-repeat,radial-gradient(900px 500px at 28% 58%,rgba(255,200,60,.35),transparent 60%),linear-gradient(180deg,#0a1a4f 0%,#16348f 45%,#2a6fd6 80%,#5fb7ff 100%)}
 .dl-stars{position:absolute;inset:0;background-image:radial-gradient(3px 3px at 47% 18%,#fff,transparent),radial-gradient(2.5px 2.5px at 30% 6%,#fff,transparent),radial-gradient(3px 3px at 78% 34%,#ffe9a8,transparent),radial-gradient(2px 2px at 8% 14%,#fff,transparent),radial-gradient(1.5px 1.5px at 22% 30%,#fff,transparent),radial-gradient(2px 2px at 38% 9%,#ffe9a8,transparent),radial-gradient(1.5px 1.5px at 55% 22%,#fff,transparent),radial-gradient(2px 2px at 70% 12%,#fff,transparent),radial-gradient(1.5px 1.5px at 84% 28%,#ffe9a8,transparent),radial-gradient(2px 2px at 93% 8%,#fff,transparent),radial-gradient(1.5px 1.5px at 63% 40%,#fff,transparent),radial-gradient(1.5px 1.5px at 14% 46%,#fff,transparent);animation:dlTw 4s ease-in-out infinite alternate}
 @keyframes dlTw{to{opacity:.45}}
 .dl-let{position:absolute;font:900 44px 'Nunito',sans-serif;color:rgba(255,214,90,.16);animation:dlFl 9s ease-in-out infinite;pointer-events:none}
@@ -1012,6 +1013,39 @@ body{background:#fff!important;color:#3c3c3c;font-family:'Nunito',system-ui,sans
 .du-feats b{color:var(--fc)}
 @media (max-width:900px){.dl-sky{min-height:0}.du-lt h1{font-size:28px!important}.dl-let{font-size:30px}.du-lowl{height:320px!important}.du-lowl::before{width:240px;height:240px}.du-lowl{margin-top:74px}.du-lowl .owl-bub{top:-66px!important;left:8%!important;right:8%!important;width:auto!important}}
 .du-land .du-logo b{display:inline!important}
+
+/* ==== Оқу жолы v2 ==== */
+.du-main{background:linear-gradient(180deg,#f3f8ff,#fbfdff)}
+.lp-top{position:sticky;top:0;z-index:6;display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border:2px solid #e5e5e5;border-radius:18px;padding:10px 16px;margin-bottom:18px}
+.lp-top b{display:block;font-size:16px;font-weight:900}.lp-top small{color:#888;font-weight:800}
+.lp-bar{flex:1;height:14px;background:#e5e5e5;border-radius:99px;overflow:hidden}.lp-bar i{display:block;height:100%;background:linear-gradient(90deg,#58cc02,#89e219);border-radius:99px}
+.du-path.lp{gap:26px}
+.lp-u{position:relative;border-radius:28px;overflow:clip;padding:14px 14px 40px;background:linear-gradient(180deg,var(--s1),var(--s2));box-shadow:0 6px 0 rgba(0,0,0,.06),0 18px 40px rgba(20,40,90,.08)}
+.lp-u::before{content:'';position:absolute;left:-40px;top:150px;width:220px;height:60px;border-radius:60px;background:rgba(255,255,255,.55);box-shadow:330px 120px 0 -6px rgba(255,255,255,.45),120px 420px 0 -10px rgba(255,255,255,.4),420px 640px 0 -4px rgba(255,255,255,.4);filter:blur(1px);pointer-events:none;z-index:0}
+.lp-bg{position:absolute;inset:0;background:var(--bgi) center/cover no-repeat;pointer-events:none}
+.lp-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,0) 40%,rgba(255,255,255,.15))}
+.lp-hills{position:absolute;left:0;right:0;bottom:0;width:100%;height:140px;pointer-events:none}
+.lp-uh{position:sticky;top:76px;z-index:5;background:var(--c)!important;box-shadow:0 5px 0 var(--d)!important;border-radius:20px!important;gap:14px!important;justify-content:flex-start!important}
+.lp-uh>div{flex:1;min-width:0}
+.lp-ue{flex:none;width:56px;height:56px;border-radius:16px;background:rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center;font-size:32px;overflow:hidden}
+.lp-uic{width:100%;height:100%;display:flex;align-items:center;justify-content:center}.lp-uic img{width:100%;height:100%;object-fit:cover}
+.lp-ub{height:8px;background:rgba(0,0,0,.18);border-radius:99px;margin-top:7px;overflow:hidden;max-width:220px}.lp-ub i{display:block;height:100%;background:#fff;border-radius:99px}
+.lp-nodes{position:relative;z-index:1;gap:52px!important;padding-top:86px!important;padding-bottom:30px!important}
+.lp-road{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
+.lp .du-nw{z-index:1}
+.lp .du-node{width:78px;height:72px;background:radial-gradient(circle at 35% 28%,rgba(255,255,255,.55),transparent 38%),var(--c);border:4px solid rgba(255,255,255,.9);box-shadow:0 7px 0 var(--d),0 12px 18px rgba(0,0,0,.18)}
+.lp .du-node.done.t-lesson{background:radial-gradient(circle at 35% 28%,rgba(255,255,255,.6),transparent 38%),#ffc800;box-shadow:0 7px 0 #e0a000,0 12px 18px rgba(0,0,0,.18)}
+.lp .du-node.lock{background:radial-gradient(circle at 35% 28%,rgba(255,255,255,.7),transparent 38%),#dfe3ea;box-shadow:0 7px 0 #b6bcc6,0 10px 14px rgba(0,0,0,.1);border-color:#fff}
+.lp .du-node.t-chest{border:none}
+.lp-lbl{margin-top:12px;background:rgba(255,255,255,.88);border-radius:10px;padding:3px 10px;font-size:12px;font-weight:900;color:#4b4b4b;max-width:150px;text-align:center;line-height:1.2;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+.du-node.lock~.lp-lbl{color:#9aa3ad}
+.lp .du-art{top:120px;z-index:1}
+.lp .du-arti{filter:drop-shadow(0 10px 12px rgba(0,0,0,.18))}
+.lp .du-ring{inset:-14px;border-color:rgba(255,255,255,.7);border-top-color:var(--c);border-right-color:var(--c)}
+.lp-end{display:flex;flex-direction:column;align-items:center;gap:4px;background:linear-gradient(180deg,#fff8dc,#fff);border:2px solid #ffe08a!important;border-radius:24px!important}
+.lp-end b{font-size:20px;color:#3c3c3c}.lp-end p{margin:0}
+.lp-fin{width:110px;height:110px;font-size:64px;display:flex;align-items:center;justify-content:center}.lp-fin img{width:100%;height:100%;object-fit:contain}
+@media (max-width:900px){.lp-uh button{font-size:0!important;padding:8px 10px!important}.lp-uh button::first-letter{font-size:20px}.lp-uh h2{font-size:18px!important}.lp-top{top:58px}.lp-uh{top:128px}.lp-u{border-radius:22px;padding:10px 8px 30px}.lp .du-nw{transform:none!important}.lp-nodes .du-nw:nth-child(4n+2){transform:translateX(-46px)!important}.lp-nodes .du-nw:nth-child(4n){transform:translateX(46px)!important}}
 </style>
 </head>
 <body>
@@ -3101,7 +3135,7 @@ function duLanding(){const L='ӘҒҚҢӨҰҮҺІ'.split('');
  <svg class="dl-hills" viewBox="0 0 1440 220" preserveAspectRatio="none"><path d="M0 120 C200 60 380 150 600 100 C820 50 1000 140 1200 90 C1320 60 1400 80 1440 70 V220 H0Z" fill="#2fa84f"/><path d="M0 160 C240 110 420 190 700 150 C960 115 1150 190 1440 140 V220 H0Z" fill="#58cc02"/></svg>
  <div class="dl-in"><header><span class="du-logo">${LOGO}<b>САРҚЫТ</b></span><button class="du-lng" onclick="openLogin()">ПРОФИЛЬГЕ КІРУ</button></header>
  <main><div class="du-lowl" id="landOwl"></div><div class="du-lt"><h1>Қазақ тілін <em>ойнап</em> үйрен — тегін, қызықты, тиімді!</h1><p>«Ата-бабадан қалған асыл сөз – ұрпаққа берілген сарқыт»</p><button class="bg1 du-big" onclick="openLogin('student')">БАСТАУ</button><button class="bg2 du-big" onclick="openLogin()">МЕНДЕ ПРОФИЛЬ БАР</button><button class="du-tl" onclick="openLogin('teacher')">🧑‍🏫 Мұғалім ретінде кіру</button></div></main></div></div>
- <section class="du-feats">${[['🎮','Ойын арқылы','Әр сабақ — қысқа ойын: жүрек, серия, жұлдыз.','#58cc02'],['💎','Ұлттық қазына','Сөз, мақал, тіркес, шешендік, салт-дәстүр.','#1cb0f6'],['🏇','3D ойындар','Асық, тоғызқұмалақ, бәйге, садақ ату, домбыра.','#ff9600'],['📊','Мұғалім кабинеті','Сынып нәтижесі мен даму динамикасы.','#ce82ff']].map(f=>`<div style="--fc:${f[3]}"><span>${f[0]}</span><b>${f[1]}</b><p>${f[2]}</p></div>`).join('')}</section></div>`}
+ <section class="du-feats">${[['🎮','Ойын арқылы','Әр сабақ — қысқа ойын: жүрек, серия, жұлдыз.','#58cc02','f-game'],['💎','Ұлттық қазына','Сөз, мақал, тіркес, шешендік, салт-дәстүр.','#1cb0f6','f-qazyna'],['🏇','3D ойындар','Асық, тоғызқұмалақ, бәйге, садақ ату, домбыра.','#ff9600','f-3d'],['📊','Мұғалім кабинеті','Сынып нәтижесі мен даму динамикасы.','#ce82ff','f-teacher']].map(f=>`<div style="--fc:${f[3]}"><span class="dl-fi">${pic(f[4]+'.png',f[0])}</span><b>${f[1]}</b><p>${f[2]}</p></div>`).join('')}</section></div>`}
 
 /* --- қабық --- */
 const DUNAV=[['home','🏠','ОҚУ'],['emle','🔤','ЕМЛЕ'],['games','🎮','ОЙЫНДАР'],['leaders','🛡️','ЛИГА'],['quests','🎯','ТАПСЫРМАЛАР'],['shop','🛍️','ДҮКЕН'],['me','🦉','ПРОФИЛЬ'],['more','⋯','ТАҒЫ']];
@@ -3122,6 +3156,28 @@ refreshTop=function(){};
 /* сабақ соңында 3D үкі */
 {const _el=endLesson;endLesson=function(failed){_el(failed);const e=document.querySelector('.l-end');if(!e)return;const big=e.querySelector('.big');if(big){big.outerHTML='<div class="du-owlend" id="endOwl"></div>'}mountOwl(document.getElementById('endOwl'),{mood:failed?'sad':'happy'})}}
 {const _ol=openLogin;openLogin=function(role){_ol(role);const lg=document.querySelector('.login-m [style*="width:64px"]');if(lg){lg.outerHTML='<div class="du-lmowl" id="lmOwl"></div>';mountOwl(document.getElementById('lmOwl'),{mood:'wave'})}}}
+
+/* ==== ОҚУ ЖОЛЫ v2: әр тарауға өз көрінісі ==== */
+const UTH={u1:['Таңғы дала','#9fdcff','#e9f9ff','#7ed957','#4caf2a','🌄'],u2:['Ақшам шамшырағы','#c9a6ff','#f4ebff','#9b6ad6','#7a4bb8','📜'],u3:['Тау көлі','#8ee6d2','#e8fff9','#3fbf9a','#24997a','🏔️'],u4:['Айтыс алаңы','#ffc98a','#fff4e3','#f0a040','#d8812a','🎙️'],u5:['Ауыл кеші','#8fd0ff','#eaf7ff','#4aa3e0','#2b84c4','⛺'],u6:['Абай кітапханасы','#ffb0a8','#fff0ee','#e86a62','#c94b43','📚'],u7:['Гүлді жайлау','#ffc2e6','#fff0f8','#f08ccc','#d46aae','🌸'],u8:['Әріптер қаласы','#a9c4ff','#eef3ff','#5b86e0','#3c66c4','🔤'],u9:['Бәйге даласы','#ffe27a','#fffbe6','#e8be2c','#c99f12','🏇'],u10:['Жұлдызды түн','#7f6be0','#d8d0ff','#6a52c8','#4d38a8','🪕']};
+VIEWS.home=()=>{const u=U();const cur=duCur();const free=u.role==='teacher';let gi=0;const done=PATHK.filter(k=>u.completed[k]).length;
+ return `<div class="lp-top"><div><b>Сенің жолың</b><small>${done} / ${PATHK.length} қадам өтілді</small></div><div class="lp-bar"><i style="width:${100*done/PATHK.length}%"></i></div></div>
+ <div class="du-path lp">${DU.map((un,ui)=>{const th=UTH[un.id]||UTH.u1;
+  const nodes=un.steps.map((s,i)=>{const idx=gi++;const dn=!!u.completed[s.k];const isCur=idx===cur;const lock=!free&&idx>cur;const off=OFF[i%8]*1.15;
+   return `<div class="du-nw" style="transform:translateX(${off}px)"><button class="du-node t-${s.t} ${dn?'done':''} ${isCur?'cur':''} ${lock?'lock':''}" style="--c:${un.col};--d:${un.dk}" onclick="duPop(this,'${s.k}',${ui},${i},${lock},${dn})">${isCur?'<span class="du-ring"></span>':''}<span class="du-ni">${duNodeIcon(s,dn,isCur,lock)}</span>${dn&&s.t==='lesson'&&u.completed[s.k]===3?'<i class="du-crown">👑</i>':''}</button>${isCur?`<div class="du-start" style="color:${un.col}">БАСТАУ</div>`:''}<span class="lp-lbl">${esc(s.n)}</span></div>`}).join('');
+  const ud=un.steps.filter(s=>u.completed[s.k]).length;const pr=Math.round(100*ud/un.steps.length);
+  return `<section class="du-unit lp-u" style="--c:${un.col};--d:${un.dk};--s1:${th[1]};--s2:${th[2]};--h1:${th[3]};--h2:${th[4]};--bgi:url('img/unit-${un.id}.jpg')">
+   <div class="lp-bg"></div><svg class="lp-hills" viewBox="0 0 600 160" preserveAspectRatio="none"><path d="M0 70 C120 20 220 100 330 60 C440 20 520 80 600 50 V160 H0Z" fill="var(--h1)" opacity=".55"/><path d="M0 110 C150 70 260 140 400 100 C500 75 560 110 600 95 V160 H0Z" fill="var(--h2)" opacity=".55"/></svg>
+   <header class="du-uh lp-uh"><span class="lp-ue">${pic('unit-'+un.id+'-icon.png',th[5],'lp-uic')}</span><div><small>${ui+1}-ТАРАУ · ${th[0]}</small><h2>${un.t}</h2><div class="lp-ub"><i style="width:${pr}%"></i></div></div><button onclick="go('${un.sec}')">📖 НҰСҚАУЛЫҚ</button></header>
+   <div class="du-nodes lp-nodes"><svg class="lp-road"></svg>${nodes}<div class="du-art ${ui%2?'l':'r'}">${pic((SECART[un.sec]||['','✨'])[0],(SECART[un.sec]||['','✨'])[1],'du-arti')}</div></div></section>`}).join('')}
+  <div class="du-end lp-end">${pic('unit-finish.png','🏁','lp-fin')}<b>Жолдың соңы!</b><p>Барлық тарауды аяқтағанда Үкі ата саған алтын тәж береді 👑</p></div></div>`};
+function lpRoads(){document.querySelectorAll('.lp-nodes').forEach(box=>{const svg=box.querySelector('.lp-road');if(!svg)return;const r0=box.getBoundingClientRect();
+ const pts=[...box.querySelectorAll('.du-node')].map(n=>{const r=n.getBoundingClientRect();return [r.left+r.width/2-r0.left,r.top+r.height/2-r0.top]});if(pts.length<2)return;
+ svg.setAttribute('viewBox',`0 0 ${r0.width} ${r0.height}`);svg.setAttribute('width',r0.width);svg.setAttribute('height',r0.height);
+ let d=`M${pts[0][0]} ${pts[0][1]}`;for(let i=1;i<pts.length;i++){const a=pts[i-1],b=pts[i],my=(a[1]+b[1])/2;d+=` C${a[0]} ${my} ${b[0]} ${my} ${b[0]} ${b[1]}`}
+ const curEl=box.querySelector('.du-node.cur');const doneN=[...box.querySelectorAll('.du-node')].findIndex(n=>!n.classList.contains('done'));
+ svg.innerHTML=`<path d="${d}" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="22" stroke-linecap="round"/><path d="${d}" fill="none" stroke="rgba(0,0,0,.08)" stroke-width="22" stroke-linecap="round" transform="translate(0,4)"/><path d="${d}" fill="none" stroke="var(--c)" stroke-opacity=".35" stroke-width="6" stroke-dasharray="2 14" stroke-linecap="round"/>`})}
+{const _ah=AFTER.home;AFTER.home=r=>{if(_ah)_ah(r);requestAnimationFrame(lpRoads);setTimeout(lpRoads,400)}}
+addEventListener('resize',()=>{if((route().split('/')[0]||'home')==='home')lpRoads()});
 
 render();
 </script>
