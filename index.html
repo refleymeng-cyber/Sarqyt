@@ -1274,6 +1274,51 @@ body{background:#fff!important;color:#3c3c3c;font-family:'Nunito',system-ui,sans
 .mc.flip .mf{display:none!important}.mc.flip .mb{display:flex!important;animation:mcF .3s}
 @keyframes mcF{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .mc .mf{animation:none}
+
+/* ==== Оң жақ панель v2 ==== */
+.du-rail{background:linear-gradient(180deg,#f3f7ff,#eef3fb);border-left:1px solid #e3e9f3;padding:18px 18px 30px!important;gap:14px!important}
+.rr-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.rr-st{border-radius:16px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;gap:0;color:#fff;box-shadow:0 4px 0 rgba(0,0,0,.15)}
+.rr-st span{font-size:20px;line-height:1}.rr-st b{font-size:20px;font-weight:900;line-height:1.2}.rr-st small{font-size:11px;font-weight:800;opacity:.9}
+.rr-st.s1{background:linear-gradient(135deg,#ff9600,#ff5e00)}.rr-st.s2{background:linear-gradient(135deg,#ffc800,#e39b00)}.rr-st.s3{background:linear-gradient(135deg,#1cb0f6,#2b6fd6)}
+.rr-st img{width:22px;height:22px}
+.rr-owl{position:relative;border-radius:22px;overflow:hidden;background:linear-gradient(180deg,rgba(8,20,64,.25),rgba(8,20,64,.85)),url('img/land-bg.jpg') 30% 30%/cover;box-shadow:0 6px 0 #0a1640,0 14px 28px rgba(10,25,70,.25);padding-bottom:12px}
+.rr-owl .du-owl3d{height:230px}
+.rr-owl .owl-bub{font-size:13px}
+.rr-lv{padding:0 14px;color:#fff}
+.rr-lvt{display:flex;justify-content:space-between;font-weight:900;font-size:13px;margin-bottom:5px}.rr-lvt span{color:#ffd84d}
+.rr-bar{position:relative;height:12px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}
+.rr-bar i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,#ffd84d,#ff9600)}
+.rr-go{margin:12px 14px 0;width:calc(100% - 28px);display:flex;align-items:center;gap:10px;border:none;border-radius:16px;background:#58cc02;box-shadow:0 4px 0 #46a302;color:#fff;padding:10px 12px;cursor:pointer;text-align:left;font-family:inherit}
+.rr-go:active{transform:translateY(3px);box-shadow:none}
+.rr-go span{font-size:24px;width:38px;height:38px;border-radius:12px;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center}
+.rr-go div{flex:1;min-width:0}.rr-go small{display:block;font-size:11px;font-weight:800;opacity:.9}.rr-go b{display:block;font-size:15px;font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rr-go em{font-style:normal;font-size:16px}
+.rr-card{background:#fff;border-radius:20px;padding:14px 16px;box-shadow:0 4px 0 #e1e6ef,0 10px 22px rgba(30,50,90,.06);border:1px solid #eaeef5}
+.rr-h{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.rr-h>div{flex:1;min-width:0}.rr-h h3{margin:0;font-size:16px;font-weight:900;color:#2b2b2b}.rr-h small{color:#8a94a3;font-weight:800;font-size:12px}
+.rr-h a{color:#1cb0f6;font-weight:900;font-size:12px;text-decoration:none;white-space:nowrap}
+.rr-hi{width:42px;height:42px;flex:none;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 3px 8px rgba(0,0,0,.15)}
+.rr-hi img{width:100%;height:100%;object-fit:cover}.rr-hi .pic{width:100%;height:100%}
+.rr-hi .pic.nf::after{font-size:24px!important}
+.rr-lg{border-top:4px solid var(--lc)}
+.rr-lr{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:12px;font-weight:800;font-size:14px}
+.rr-lr i{font-style:normal;width:22px;text-align:center;color:#8a94a3}.rr-lr b{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rr-lr em{font-style:normal;color:#8a94a3;font-size:13px}
+.rr-lr .du-av{width:28px;height:28px;font-size:13px}
+.rr-lr.me{background:#ddf4ff;color:#1477b8}
+.rr-qi{display:flex;align-items:center;gap:10px;padding:7px 0}
+.rr-qi>div{flex:1;min-width:0}.rr-qi b{display:block;font-size:13px;font-weight:800;margin-bottom:4px;color:#3c3c3c}
+.rr-qic{width:34px;height:34px;flex:none;border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:20px}.rr-qic img{width:100%;height:100%;object-fit:cover}.rr-qic .pic{width:100%;height:100%}
+.rr-bar.q{background:#eef1f6;height:16px}.rr-bar.q em{position:absolute;inset:0;font-style:normal;font-size:11px;font-weight:900;color:#7a8494;display:flex;align-items:center;justify-content:center}
+.rr-rw{font-weight:900;font-size:12px;color:#e39b00;background:#fff6d6;border-radius:8px;padding:3px 7px}
+.rr-qi.dn b{text-decoration:line-through;color:#9aa3ad}.rr-qi.dn .rr-bar i{background:linear-gradient(90deg,#58cc02,#89e219)}.rr-qi.dn .rr-rw{background:none}
+.rr-word{background:linear-gradient(135deg,#eef7ff,#f6efff);border-radius:14px;padding:10px 12px}
+.rr-word b{font-size:22px;font-weight:900;color:#2b6fd6}.rr-word p{margin:2px 0 0;color:#5a6474;font-weight:700;font-size:13px}
+.rr-prov{margin-top:8px;font-size:13px;font-style:italic;color:#6b5a47;font-weight:700}
+.du-rail .du-foot{color:#a8b2c2}
+
+.du-rail>*{flex-shrink:0}
+
+.rr-owl .du-owl3d{margin-top:54px;height:210px!important}.rr-owl .owl-bub{top:-46px!important;left:10px;right:10px}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 </head>
@@ -4507,6 +4552,22 @@ function lxSay(t){const b=document.querySelector('.lx-owl .owl-bub');if(!b)retur
  const boxes=e.querySelector('.boxes');if(boxes&&!sp)boxes.insertAdjacentHTML('beforeend',`<div class="box" style="border-color:#ff9600"><div class="t" style="background:#ff9600">Комбо</div><div class="v">🔥 ${mc}</div></div>`);
  if(bon&&!sp)e.querySelector('h2').insertAdjacentHTML('afterend',`<p class="lx-bonus">Бонус: +${bon} Ділдә (комбо мен найзағай)</p>`);
  if(node&&!sp&&node!=='review'&&NODES[node]){const btns=e.querySelectorAll('button');const last=btns[btns.length-1];if(last)last.insertAdjacentHTML('beforebegin',`<button class="btn ghost lx-again" onclick="const n='${node}';closeLesson();startLesson(n)">↻ ҚАЙТА ОЙНАУ ${st<3?'· ★ жина':''}</button>`)}}}
+
+/* ==== ОҢ ЖАҚ ПАНЕЛЬ v2 ==== */
+duRail=function(page){const u=U();const st=u.role==='student';const d=st?dailyState():{claimed:[]};const wk=weekKey();const lb=leaderboard(wk);const dp=dailyPick();
+ const lvl=levelOf(u),xp=(u.total||0)%150;const L0=leagueOf(u);const myPos=lb.findIndex(x=>x.id===u.id);
+ const cur=duCur();let nx=null;if(cur<PATHK.length){for(const un of DU){const s=un.steps.find(s=>s.k===PATHK[cur]);if(s){nx={s,un};break}}}
+ const QI=['unit-u6-icon.png','coin.png','unit-u1-icon.png'],QE=['⚡','💰','☀️'];
+ return `<div class="rr-stats"><div class="rr-st s1" title="Күн сериясы"><span>🔥</span><b>${u.streak||0}</b><small>күн</small></div><div class="rr-st s2" title="Ділдә">${COIN(22)}<b>${u.dilda||0}</b><small>Ділдә</small></div><div class="rr-st s3" title="Деңгей"><span>⭐</span><b>${lvl}</b><small>деңгей</small></div></div>
+ ${page==='home'?`<div class="rr-owl"><div class="du-owl3d" id="railOwl"></div><div class="rr-lv"><div class="rr-lvt"><b>${lvl}-деңгей</b><span>${xp} / 150 XP</span></div><div class="rr-bar"><i style="width:${xp/150*100}%"></i></div></div>
+   ${nx&&st?`<button class="rr-go" onclick="duGo(DU.find(x=>x.id==='${nx.un.id}').steps.find(s=>s.k==='${nx.s.k}'),DU.find(x=>x.id==='${nx.un.id}'))"><span>${nx.s.e}</span><div><small>Келесі қадам</small><b>${esc(nx.s.n)}</b></div><em>▶</em></button>`:''}</div>`:''}
+ ${u.role==='teacher'?`<div class="rr-card rr-t"><div class="rr-h"><span class="rr-hi">${pic('unit-u6-icon.png','🧑‍🏫')}</span><h3>Мұғалім кабинеті</h3></div><p>Сынып ашып, тапсырма беріп, нәтижені бақылаңыз.</p><button class="bg1 du-w" onclick="go('teacher')">КАБИНЕТКЕ КІРУ</button></div>`:''}
+ <div class="rr-card rr-lg" style="--lc:${L0[2]}"><div class="rr-h"><span class="rr-hi">${pic('unit-u9-icon.png','🛡️')}</span><div><h3>${L0[0]} лигасы</h3><small>Апталық дода</small></div><a href="#leaders">БАРЛЫҒЫ ›</a></div>
+  ${lb.length?lb.slice(0,3).map((x,i)=>`<div class="rr-lr ${x.id===u.id?'me':''}"><i>${['🥇','🥈','🥉'][i]}</i><span class="du-av" style="background:${['#ffc800','#a8b2bd','#cd7f32'][i]}">${esc((x.name||'?')[0])}</span><b>${esc(x.name)}</b><em>${x.w} Д</em></div>`).join('')+(myPos>2?`<div class="rr-lr me"><i>${myPos+1}</i><span class="du-av">${esc(u.name[0])}</span><b>Сен</b><em>${lb[myPos].w} Д</em></div>`:''):'<p class="du-mut">Сабақ өтіп, додаға қосыл!</p>'}</div>
+ ${st?`<div class="rr-card rr-q"><div class="rr-h"><span class="rr-hi">${pic('unit-u7-icon.png','🎯')}</span><div><h3>Бүгінгі тапсырмалар</h3><small>${d.claimed.length} / ${QUESTS.length} орындалды</small></div><a href="#quests">›</a></div>
+  ${QUESTS.map((q,j)=>{const p=Math.min(questProg(q),q.goal);const dn=d.claimed.includes(q.id);return `<div class="rr-qi ${dn?'dn':''}"><span class="rr-qic">${pic(QI[j],QE[j])}</span><div><b>${q.n}</b><div class="rr-bar q"><i style="width:${100*p/q.goal}%"></i><em>${p} / ${q.goal}</em></div></div><span class="rr-rw">${dn?'✅':`+${q.r}`}</span></div>`}).join('')}</div>`:''}
+ <div class="rr-card rr-w"><div class="rr-h"><span class="rr-hi">${pic('unit-u1-icon.png','💎')}</span><div><h3>Күннің сөзі</h3><small>${new Date().getDate()} ${['қаңтар','ақпан','наурыз','сәуір','мамыр','маусым','шілде','тамыз','қыркүйек','қазан','қараша','желтоқсан'][new Date().getMonth()]}</small></div><a href="#daily">›</a></div><div class="rr-word"><b>${esc(dp.w.w)}</b><p>${esc(dp.w.d)}</p></div><div class="rr-prov">📜 ${esc(dp.p.a+' '+dp.p.b)}</div></div>
+ <div class="du-foot">САРҚЫТ · «Ата-бабадан қалған асыл сөз – ұрпаққа берілген сарқыт»</div>`};
 
 render();
 </script>
