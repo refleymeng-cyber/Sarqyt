@@ -1184,6 +1184,96 @@ body{background:#fff!important;color:#3c3c3c;font-family:'Nunito',system-ui,sans
 .du-center:has(.ulyhost){max-width:none!important;padding:0 0 80px!important}
 .du-main:has(.ulyhost){padding:0!important}
 .ulyhost{display:block;min-height:600px}
+
+/* ==== Сабақ 2.0 ==== */
+.lesson.lx{background:linear-gradient(180deg,rgba(255,255,255,.82),rgba(255,255,255,.93) 40%,rgba(255,255,255,.97)),var(--bgi) center/cover no-repeat,var(--s1,#eef6ff)!important}
+.lesson.lx .l-top{position:relative}
+.lesson.lx .l-bar{height:18px;background:rgba(0,0,0,.08)}
+.lesson.lx .l-bar i{background:linear-gradient(90deg,var(--c),#ffd84d)!important;box-shadow:inset 0 -4px 0 rgba(0,0,0,.12)}
+.lx-combo{display:flex;align-items:center;gap:4px;font-weight:900;font-size:18px;color:#b9b9b9;padding:4px 10px;border-radius:12px;transition:.2s;filter:grayscale(1)}
+.lx-combo.on{color:#ff7a00;background:#fff3e0;filter:none;box-shadow:0 3px 0 #ffd0a0}
+.lx-combo.bump{animation:lxBump .45s}
+@keyframes lxBump{40%{transform:scale(1.35) rotate(-6deg)}}
+.lx-card{background:rgba(255,255,255,.96);border:2px solid #eceff4;border-radius:26px;padding:18px 22px 24px;box-shadow:0 6px 0 #e3e7ee,0 18px 40px rgba(30,50,90,.1);animation:lxIn .35s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes lxIn{from{opacity:0;transform:translateY(18px) scale(.97)}}
+.lx-card .l-kind{display:flex;flex-wrap:wrap;gap:8px;align-items:center;text-transform:none;letter-spacing:0;margin:0 0 10px}
+.lx-chip{background:var(--c);color:#fff;border-radius:99px;padding:5px 12px;font-size:13px;font-weight:900;box-shadow:0 3px 0 var(--d)}
+.lx-sub2{color:#8a94a3;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.6px}
+.lx-card .l-q{font-size:24px}
+.lx-card .opts .opt{animation:lxOpt .35s both;animation-delay:var(--d,0s);transition:transform .12s,box-shadow .12s}
+@keyframes lxOpt{from{opacity:0;transform:translateX(-14px)}}
+.lx-card .opt:hover{transform:translateY(-2px)}
+.lx-card .opt .k{background:var(--c);color:#fff;border:none}
+/* шарлар */
+.bz{position:relative;height:340px;border-radius:20px;background:radial-gradient(circle at 50% 120%,rgba(28,176,246,.18),transparent 60%);overflow:hidden}
+.bub{position:absolute;bottom:10px;width:22%;aspect-ratio:1;border-radius:50%!important;display:flex!important;align-items:center;justify-content:center;text-align:center!important;padding:12px!important;font-size:15px!important;font-weight:900!important;color:#fff!important;border:none!important;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.75),transparent 28%),var(--bc)!important;box-shadow:inset 0 -8px 0 rgba(0,0,0,.15),0 10px 20px rgba(0,0,0,.15)!important;animation:bRise 6.5s ease-in-out infinite,bSway 3s ease-in-out infinite!important;line-height:1.2}
+@keyframes bRise{0%{transform:translateY(0)}50%{transform:translateY(-170px)}100%{transform:translateY(0)}}
+@keyframes bSway{50%{margin-left:14px}}
+.bub.pop{animation:bPop .35s forwards!important}
+@keyframes bPop{to{transform:scale(1.5);opacity:0}}
+.bub.good{animation-play-state:paused!important;outline:5px solid #58cc02}
+.bub.bad{animation-play-state:paused!important;outline:5px solid #ff4b4b;opacity:1!important;transform:none}
+/* сандықтар */
+.chz{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.chs{flex-direction:column!important;text-align:center!important;gap:6px!important;padding:12px!important;background:linear-gradient(180deg,#fff8e6,#fff)!important;border-color:#f3dca6!important}
+.chi{width:84px;height:74px;display:flex;align-items:center;justify-content:center;font-size:52px;transition:transform .3s}
+.chi img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 6px rgba(0,0,0,.15))}
+.chs:hover .chi{transform:rotate(-6deg) scale(1.08)}
+.chs.open .chi{animation:chOpen .5s}
+@keyframes chOpen{30%{transform:scale(1.25) rotate(8deg)}60%{transform:scale(.9) rotate(-6deg)}}
+.chs b{font-size:16px}
+/* шын-жалған */
+.tf-card{border-radius:20px;padding:20px;text-align:center;background:linear-gradient(135deg,#fff7e0,#ffe9b8);border:2px dashed #f0b93a;margin-bottom:14px;animation:tfIn .5s}
+@keyframes tfIn{from{transform:rotateX(70deg);opacity:0}}
+.tf-card small{display:block;color:#a06b00;font-weight:900;letter-spacing:.6px;text-transform:uppercase;font-size:12px}
+.tf-card b{display:block;font-size:22px;margin-top:6px;color:#3c3c3c}
+.tf-b{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tf-b .opt{justify-content:center!important;font-size:20px!important;font-weight:900!important;padding:18px!important;color:#fff!important;border:none!important}
+.tf-b .tfy{background:#58cc02!important;box-shadow:0 5px 0 #46a302!important}
+.tf-b .tfn{background:#ff4b4b!important;box-shadow:0 5px 0 #d33131!important}
+.tf-b .opt.good{outline:5px solid #ffd84d}.tf-b .opt.bad{opacity:.55}
+/* бос орын */
+.gslot{display:inline-block;min-width:110px;padding:2px 14px;border-bottom:4px dashed var(--c);color:var(--c);text-align:center;border-radius:8px;background:rgba(0,0,0,.03);transition:.25s}
+.gslot.fill{border-bottom-style:solid;background:#fff3c4;color:#3c3c3c;animation:lxBump .4s}
+.gchips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.gch{border-radius:99px!important;padding:12px 18px!important;font-weight:900!important;background:#fff!important;border:2px solid #e5e5e5!important;border-bottom-width:5px!important}
+.gch.gone{opacity:.3;transform:scale(.9)}
+/* найзағай */
+.fl-bar{position:relative;height:28px;border-radius:99px;background:#fff1d6;overflow:hidden;margin-bottom:12px;border:2px solid #ffd27a}
+.fl-bar i{position:absolute;left:0;top:0;bottom:0;width:100%;background:linear-gradient(90deg,#ffb400,#ff6a00);transition:width .1s linear}
+.fl-bar span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;color:#5a3000}
+.v-flash .l-q{animation:flQ 1.6s ease-in-out infinite}
+@keyframes flQ{50%{text-shadow:0 0 14px rgba(255,180,0,.55)}}
+/* жұп-жұп */
+.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;perspective:900px}
+.mc{position:relative;height:96px;border:none;background:none;cursor:pointer;transform-style:preserve-3d;transition:transform .45s;padding:0}
+.mc span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border-radius:16px;backface-visibility:hidden;padding:8px;font-weight:900;font-size:13px;line-height:1.2;text-align:center}
+.mf{background:linear-gradient(135deg,var(--c),var(--d));color:#fff;font-size:30px!important;box-shadow:0 5px 0 rgba(0,0,0,.18)}
+.mb{background:#fff;border:2px solid #e5e5e5;transform:rotateY(180deg);color:#3c3c3c}.mb.r{background:#f4f9ff}
+.mc.flip{transform:rotateY(180deg)}
+.mc.ok .mb{background:#d7ffb8;border-color:#58cc02;animation:lxBump .4s}
+/* Үкі */
+.lx-owl{position:fixed;left:18px;bottom:110px;width:170px;height:190px;z-index:120;pointer-events:none}
+.lx-owl .du-owl3d{height:100%;pointer-events:auto}
+.lx-owl .owl-bub{top:-46px;left:-4px;right:-60px;font-size:13px}
+.lx-bon{display:inline-block;background:#fff3e0;color:#ff7a00;border-radius:10px;padding:2px 8px;font-size:14px;margin-left:6px}
+/* соңы */
+.lx-stars{display:flex;justify-content:center;gap:10px;margin:4px 0 6px}
+.lx-stars span{font-size:56px;color:#e2e6ec;text-shadow:0 4px 0 #cfd5de;opacity:0;animation:stIn .5s forwards}
+.lx-stars span.on{color:#ffc800;text-shadow:0 4px 0 #e0a000}
+@keyframes stIn{0%{opacity:0;transform:scale(.2) rotate(-40deg)}70%{transform:scale(1.3)}100%{opacity:1;transform:none}}
+.lx-bonus{color:#ff7a00;font-weight:900;margin:2px 0 8px}
+.lx-again{margin-right:8px}
+.lesson.lx .l-end{background:rgba(255,255,255,.95);border-radius:26px;padding:20px;box-shadow:0 18px 40px rgba(30,50,90,.12)}
+@media (max-width:1100px){.lx-owl{width:110px;height:120px;left:6px;bottom:100px}.lx-owl .owl-bub{display:none}}
+@media (max-width:700px){.lx-owl{display:none}.bz{height:300px}.bub{font-size:12px!important;padding:6px!important}.mem{grid-template-columns:repeat(2,1fr)}.mc{height:76px}.lx-card{padding:14px 14px 18px;border-radius:20px}.lx-card .l-q{font-size:20px}}
+
+.mc{transform:none!important;transform-style:flat!important}
+.mc span{backface-visibility:visible!important}
+.mb{transform:none!important;display:none!important}
+.mc.flip .mf{display:none!important}.mc.flip .mb{display:flex!important;animation:mcF .3s}
+@keyframes mcF{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.mc .mf{animation:none}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 </head>
@@ -4339,6 +4429,84 @@ AFTER.ulydala=()=>{const host=document.getElementById('ulyHost');if(!host)return
  ACT3.push(()=>{CTL.alive=false;CTL.rs.forEach(r=>{try{r.dispose();r.forceContextLoss()}catch(e){}})});
  ulyRun(root,CTL).catch(err=>{console.error(err);const m=root.getElementById('loadmsg');if(m)m.textContent='3D жүктелмеді: '+err.message});
 };
+
+/* =========================================================
+   САБАҚ 2.0 — алуан түрлі тапсырмалар, комбо, Үкі ата
+   ========================================================= */
+const LXV={plain:['🎯','Дұрыс жауапты таңда'],bubble:['🫧','Шарды жар!'],tf:['⚖️','Шын ба, жалған ба?'],chest:['🎁','Сандықты аш'],gap:['🧩','Бос орынға қой'],flash:['⚡','Найзағай сұрақ'],memory:['🃏','Жұп-жұп аш'],match:['🔗','Сәйкестендір'],build:['🧱','Сөйлем құрастыр'],letters:['🔤','Әріптерден құра'],type:['⌨️','Өзің жаз']};
+const LPRAISE=['Керемет!','Жарайсың!','Бәрекелді!','Тамаша!','Дәл таптың!','Мықты!'];
+function lxUnit(node){return DU.find(u=>u.steps.some(s=>s.k===node))||DU[0]}
+function remixQs(qs){let last='';const out=[];
+ qs.forEach((q0,i)=>{const q=Object.assign({},q0);delete q.view;
+  if(q.type==='choice'){const gap=/_{3,}|\.\.\.\s*$|…\s*$/.test(q.prompt);const longOpt=q.options.some(o=>String(o).length>38);const midOpt=q.options.some(o=>String(o).length>22);
+   let pool=['plain','tf','chest','flash','bubble'];if(gap)pool=pool.concat(['gap','gap']);if(longOpt)pool=pool.filter(v=>v!=='bubble'&&v!=='chest');if(midOpt)pool=pool.filter(v=>v!=='bubble');
+   pool=pool.filter(v=>v!==last);let v=pool[Math.floor(Math.random()*pool.length)];if(i===0&&v==='tf')v='plain';
+   if(v==='tf'){const wrong=q.options.filter(o=>o!==q.answer);const sc=Math.random()<.5;const shown=sc?q.answer:wrong[Math.floor(Math.random()*wrong.length)];
+    Object.assign(q,{view:'tf',shown,options:['Шын','Жалған'],answer:sc?'Шын':'Жалған',tip:(q.tip?q.tip+' · ':'')+'Дұрыс жауап: '+q.answer})}
+   else q.view=v;last=v}
+  else if(q.type==='match'){if(q.pairs.length<=5&&Math.random()<.55)q.view='memory';last=q.view||'match'}
+  else last=q.type;
+  out.push(q)});return out}
+function lxSay(t){const b=document.querySelector('.lx-owl .owl-bub');if(!b)return;b.textContent=t;b.classList.remove('on');void b.offsetWidth;b.classList.add('on')}
+{const _r=renderQ;renderQ=function(){
+ if(L&&!L.lx){L.lx=1;L.combo=0;L.maxCombo=0;L.bonus=0;if(!L.speed&&L.node!=='review')L.qs=remixQs(L.qs);
+  const un=lxUnit(L.node);const th=(typeof UTH!=='undefined'&&UTH[un.id])||['','#bfe9ff','#fff'];L.un=un;
+  const lay=document.getElementById('layer');const ls=document.getElementById('lesson');
+  if(ls){ls.classList.add('lx');ls.style.setProperty('--c',un.col);ls.style.setProperty('--d',un.dk);ls.style.setProperty('--s1',th[1]);ls.style.setProperty('--bgi',`url('img/unit-${un.id}.jpg')`)}
+  if(lay&&!L.speed){const o=document.createElement('div');o.className='lx-owl';o.innerHTML='<div class="du-owl3d"></div>';lay.appendChild(o);L.owl=mountOwl(o.querySelector('.du-owl3d'),{bubble:true,hello:'Бастадық! Әр дұрыс жауап — комбо 🔥'})}}
+ if(L&&L.flashT){clearInterval(L.flashT);L.flashT=null}
+ _r();if(!L)return;const q=L.qs[L.i];if(!q)return;
+ const box=document.getElementById('lesson');const lin=box.querySelector('.l-in');if(!lin)return;
+ const view=q.view||(q.type==='choice'?'plain':q.type);const lv=LXV[view]||LXV.plain;
+ const kind=lin.querySelector('.l-kind');if(kind)kind.innerHTML=`<span class="lx-chip">${lv[0]} ${esc(lv[1])}</span>${q.kind&&q.kind!==lv[1]?`<span class="lx-sub2">${esc(q.kind)}</span>`:''}`;
+ lin.classList.add('lx-card','v-'+view);
+ const top=box.querySelector('.l-top');if(top&&!L.speed){top.insertAdjacentHTML('beforeend',`<div class="lx-combo ${L.combo>=2?'on':''}">🔥 <b>${L.combo}</b></div>`)}
+ const chk=document.getElementById('chk');const auto=()=>{if(chk)chk.style.visibility='hidden'};
+ const opts=lin.querySelector('.opts');
+ const pickOpt=(b,i)=>{if(L.state!=='ask')return;L.sel=q.options[i];b.classList.add('sel');setTimeout(()=>checkQ(),view==='chest'?520:120)};
+ if(view==='bubble'&&opts){auto();const cols=['#1cb0f6','#ce82ff','#ff9600','#58cc02'];
+  opts.outerHTML=`<div class="bz">${q.options.map((o,i)=>`<button class="opt bub" data-o="${i}" style="--bc:${cols[i%4]};left:${2+i*24.5}%;animation-delay:${-i*1.1}s,${-i*.7}s">${esc(o)}</button>`).join('')}</div>`;
+  lin.querySelectorAll('.bub').forEach(b=>b.onclick=()=>{if(L.state!=='ask')return;const r=b.getBoundingClientRect();FX.burst(r.left+r.width/2,r.top+r.height/2,getComputedStyle(b).getPropertyValue('--bc'),18);b.classList.add('pop');pickOpt(b,+b.dataset.o)})}
+ if(view==='chest'&&opts){auto();opts.outerHTML=`<div class="chz">${q.options.map((o,i)=>`<button class="opt chs" data-o="${i}"><span class="chi">${pic('chest.png','🎁')}</span><b>${esc(o)}</b></button>`).join('')}</div>`;
+  lin.querySelectorAll('.chs').forEach(b=>b.onclick=()=>{if(L.state!=='ask')return;b.classList.add('open');pickOpt(b,+b.dataset.o)})}
+ if(view==='tf'&&opts){auto();opts.outerHTML=`<div class="tfz"><div class="tf-card"><small>Ұсынылған жауап</small><b>${esc(q.shown)}</b></div><div class="tf-b"><button class="opt tfy" data-o="${q.options.indexOf('Шын')}">✔ Шын</button><button class="opt tfn" data-o="${q.options.indexOf('Жалған')}">✖ Жалған</button></div></div>`;
+  lin.querySelectorAll('.tf-b .opt').forEach(b=>b.onclick=()=>pickOpt(b,+b.dataset.o))}
+ if(view==='gap'&&opts){auto();const h=lin.querySelector('.l-q');const slot='<span class="gslot" id="gslot">?</span>';
+  if(h){h.innerHTML=/_{3,}/.test(q.prompt)?esc(q.prompt).replace(/_{3,}/,slot):esc(q.prompt).replace(/(\.\.\.|…)\s*$/,' '+slot)}
+  opts.outerHTML=`<div class="gchips">${q.options.map((o,i)=>`<button class="opt gch" data-o="${i}">${esc(o)}</button>`).join('')}</div>`;
+  lin.querySelectorAll('.gch').forEach(b=>b.onclick=()=>{if(L.state!=='ask')return;const s=document.getElementById('gslot');if(s){s.textContent=b.textContent;s.classList.add('fill')}b.classList.add('gone');pickOpt(b,+b.dataset.o)})}
+ if(view==='flash'&&opts){L.flashOk=true;L.flashLeft=12;lin.insertAdjacentHTML('afterbegin',`<div class="fl-bar"><i id="flb"></i><span id="fls">⚡ 12 c · бонус +3</span></div>`);
+  L.flashT=setInterval(()=>{if(!L||L.state!=='ask'){clearInterval(L&&L.flashT);return}L.flashLeft-=.1;const b=document.getElementById('flb'),t=document.getElementById('fls');if(b)b.style.width=Math.max(0,L.flashLeft/12*100)+'%';if(t)t.textContent=L.flashLeft>0?`⚡ ${Math.ceil(L.flashLeft)} c · бонус +3`:'Уақыт бітті — бонуссыз жауап бер';if(L.flashLeft<=0){L.flashOk=false;clearInterval(L.flashT);L.flashT=null}},100)}
+ if(view==='memory'){auto();const m=lin.querySelector('.match');const cards=shuffle(q.pairs.flatMap((p,i)=>[{t:p[0],p:i,s:0},{t:p[1],p:i,s:1}]));
+  m.outerHTML=`<div class="mem" style="--n:${cards.length>8?4:4}">${cards.map((c,k)=>`<button class="mc" data-p="${c.p}" data-k="${k}"><span class="mf">❔</span><span class="mb ${c.s?'r':''}">${esc(c.t)}</span></button>`).join('')}</div>`;
+  let open=[],done=0,lock=false;
+  lin.querySelectorAll('.mc').forEach(b=>b.onclick=()=>{if(lock||L.state!=='ask'||b.classList.contains('flip'))return;b.classList.add('flip');open.push(b);
+   if(open.length===2){lock=true;const[a,c]=open;if(a.dataset.p===c.dataset.p){setTimeout(()=>{a.classList.add('ok');c.classList.add('ok');const r=c.getBoundingClientRect();FX.burst(r.left+r.width/2,r.top+r.height/2,null,14);sfx&&sfx('ok');open=[];lock=false;done++;if(done===q.pairs.length){L.sel='__match__';setTimeout(checkQ,350)}},350)}
+    else setTimeout(()=>{a.classList.remove('flip');c.classList.remove('flip');open=[];lock=false},900)}})}
+ if(view==='plain'||view==='flash')lin.querySelectorAll('.opts .opt').forEach((b,i)=>b.style.setProperty('--d',i*0.06+'s'));
+};}
+{const _c=checkQ;checkQ=function(){const was=L&&L.state;_c();if(!L||was!=='ask'||L.state!=='shown')return;
+ if(L.flashT){clearInterval(L.flashT);L.flashT=null}
+ const f=document.getElementById('lfoot');const ok=f?f.classList.contains('ok'):(L.qs[L.i]&&L.sel===L.qs[L.i].answer);
+ if(L.speed)return;
+ if(ok){L.combo++;L.maxCombo=Math.max(L.maxCombo,L.combo);let extra=0,msg='';
+  const q=L.qs[L.i];if(q&&q.view==='flash'&&L.flashOk){extra+=3;msg='⚡ Жылдам! +3'}
+  if(L.combo>=3){extra+=Math.min(5,L.combo-1);msg=(msg?msg+' · ':'')+`🔥 ${L.combo} комбо! +${Math.min(5,L.combo-1)}`}
+  if(extra){L.earned+=extra;L.bonus+=extra;FX.float(LASTPT.x,LASTPT.y-30,msg,'#ff9600')}
+  FX.burst(LASTPT.x,LASTPT.y,null,L.combo>=3?34:18);
+  if(L.owl){L.owl.happy();lxSay(L.combo>=3?`${L.combo} қатарынан! 🔥`:LPRAISE[Math.floor(Math.random()*LPRAISE.length)])}
+  if(f&&msg){const h=f.querySelector('h3');if(h)h.insertAdjacentHTML('beforeend',` <span class="lx-bon">${msg}</span>`)}}
+ else{if(L.combo>=3)FX.float(innerWidth/2,innerHeight/2,'Комбо үзілді 💔','#ff4b4b');L.combo=0;if(L.owl){L.owl.sad();lxSay(['Ештеңе етпейді, келесіде!','Абайла, тағы байқап көр!','Қатеден үйренеміз!'][Math.floor(Math.random()*3)])}}
+ const cb=document.querySelector('.lx-combo');if(cb){cb.querySelector('b').textContent=L.combo;cb.classList.toggle('on',L.combo>=2);cb.classList.remove('bump');void cb.offsetWidth;if(ok)cb.classList.add('bump')}};}
+{const _cl=closeLesson;closeLesson=function(){if(L&&L.flashT)clearInterval(L.flashT);document.querySelectorAll('.lx-owl').forEach(o=>o.remove());_cl()}}
+{const _e=endLesson;endLesson=function(failed){if(L&&L.flashT){clearInterval(L.flashT);L.flashT=null}document.querySelectorAll('.lx-owl').forEach(o=>o.remove());const node=L&&L.node,mc=L&&L.maxCombo||0,bon=L&&L.bonus||0,sp=L&&L.speed;
+ const total=L?(L.speed?(L.correct+L.wrong):L.qs.length):1;const acc=L?Math.round(100*L.correct/Math.max(1,total)):0;
+ _e(failed);const e=document.querySelector('.l-end');if(!e)return;const ls=document.getElementById('lesson');if(ls&&L&&L.un){ls.classList.add('lx');ls.style.setProperty('--c',L.un.col);ls.style.setProperty('--d',L.un.dk);ls.style.setProperty('--bgi',`url('img/unit-${L.un.id}.jpg')`)}
+ const st=failed?0:acc>=90?3:acc>=70?2:1;const h2=e.querySelector('h2');
+ if(h2&&!sp)h2.insertAdjacentHTML('beforebegin',`<div class="lx-stars">${[1,2,3].map(i=>`<span class="${i<=st?'on':''}" style="animation-delay:${.3+i*.35}s">★</span>`).join('')}</div>`);
+ const boxes=e.querySelector('.boxes');if(boxes&&!sp)boxes.insertAdjacentHTML('beforeend',`<div class="box" style="border-color:#ff9600"><div class="t" style="background:#ff9600">Комбо</div><div class="v">🔥 ${mc}</div></div>`);
+ if(bon&&!sp)e.querySelector('h2').insertAdjacentHTML('afterend',`<p class="lx-bonus">Бонус: +${bon} Ділдә (комбо мен найзағай)</p>`);
+ if(node&&!sp&&node!=='review'&&NODES[node]){const btns=e.querySelectorAll('button');const last=btns[btns.length-1];if(last)last.insertAdjacentHTML('beforebegin',`<button class="btn ghost lx-again" onclick="const n='${node}';closeLesson();startLesson(n)">↻ ҚАЙТА ОЙНАУ ${st<3?'· ★ жина':''}</button>`)}}}
 
 render();
 </script>
