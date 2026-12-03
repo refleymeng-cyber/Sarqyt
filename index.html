@@ -1064,6 +1064,67 @@ body{background:#fff!important;color:#3c3c3c;font-family:'Nunito',system-ui,sans
 .dl-let{color:rgba(255,214,90,.12)!important}
 .dl-in{padding-bottom:60px!important}
 .lp-ue{background:#fff!important;padding:0!important;border:3px solid rgba(255,255,255,.9)}
+
+/* ==== Сол жақ мәзір v2 ==== */
+.du-side{background:linear-gradient(180deg,rgba(8,20,64,.92),rgba(18,44,120,.9)),url('img/land-bg.jpg') 30% center/cover!important;border-right:none!important;box-shadow:6px 0 24px rgba(10,25,70,.18);padding:22px 12px!important}
+.du-side .du-logo b{color:#ffc800!important;text-shadow:0 2px 0 rgba(0,0,0,.25)}
+.du-side .du-logo svg{background:rgba(255,255,255,.1)!important;border:1px solid rgba(255,200,0,.35)}
+.du-side nav{gap:4px!important}
+.du-side nav a{color:#dbe6ff!important;border:2px solid transparent!important;border-radius:16px!important;padding:8px 12px!important;gap:14px!important;font-size:14px!important;letter-spacing:.8px;transition:background .15s,transform .15s}
+.du-side nav a:hover{background:rgba(255,255,255,.08)!important;transform:translateX(3px)}
+.du-side nav a.on{background:linear-gradient(180deg,#ffd84d,#ffb400)!important;border-color:#fff3b0!important;color:#3a2400!important;box-shadow:0 4px 0 #c98a00,0 8px 18px rgba(255,180,0,.3)}
+.nv-i{width:42px!important;height:42px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px!important}
+.nv-ic{width:42px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:12px;overflow:hidden;box-shadow:0 3px 8px rgba(0,0,0,.3);background:rgba(255,255,255,.1)}
+.nv-ic img{width:100%;height:100%;object-fit:cover}
+.nv-ic.nf::after{font-size:24px!important}
+.du-side nav a.on .nv-ic{box-shadow:0 0 0 2px #fff,0 3px 8px rgba(0,0,0,.25)}
+.du-me{background:rgba(255,255,255,.1)!important;border:1px solid rgba(255,255,255,.2)!important;color:#fff}
+.du-me b{color:#fff}.du-me small{color:#b8c8f0!important}
+@media (max-width:1150px){.du-side nav a{justify-content:center!important;padding:8px!important}}
+@media (max-width:900px){
+ .du-mtop{background:linear-gradient(90deg,#0b1d55,#1a3a9a)!important;border-bottom:none!important;color:#fff}
+ .du-mtop span{color:#fff}
+ .du-bnav{background:linear-gradient(180deg,#12307f,#0b1d55)!important;border-top:none!important;box-shadow:0 -6px 18px rgba(10,25,70,.25)}
+ .du-bnav a{padding:5px!important;border-radius:14px!important}
+ .du-bnav a .nv-i,.du-bnav a .nv-ic{width:40px;height:40px}
+ .du-bnav a.on{background:linear-gradient(180deg,#ffd84d,#ffb400)!important;border-color:#fff3b0!important}}
+/* ==== Басты бет: карточкалар бөлімі ==== */
+.du-feats{max-width:none!important;margin:0!important;padding:56px max(22px,calc(50% - 550px)) 70px!important;background:radial-gradient(700px 300px at 15% 0%,rgba(255,200,0,.18),transparent 70%),linear-gradient(180deg,#1d4a1a 0%,#0f2a4f 35%,#0b1d55 100%);position:relative;gap:20px!important}
+.du-feats::before{content:'Неге САРҚЫТ?';position:absolute;top:14px;left:0;right:0;text-align:center;color:#ffc800;font:900 22px 'Nunito',sans-serif;letter-spacing:1px}
+.du-feats{padding-top:70px!important}
+.du-feats div{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.18)!important;border-bottom:5px solid var(--fc)!important;border-radius:22px!important;backdrop-filter:blur(6px);box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.du-feats div:hover{transform:translateY(-6px)!important;background:rgba(255,255,255,.13)!important}
+.du-feats b{color:var(--fc)!important;font-size:19px!important}
+.du-feats p{color:#d6e2ff!important}
+.du-land{background:#0b1d55!important}
+.dl-sky{min-height:600px}
+
+/* ==== Беттер v2 ==== */
+.du-main{background:linear-gradient(180deg,rgba(240,246,255,.94),rgba(250,252,255,.97)),url('img/land-bg.jpg') center top/cover fixed!important}
+.du-banner{position:relative;overflow:hidden;background:linear-gradient(120deg,var(--c),var(--d))!important;border-radius:24px!important;padding:26px 28px!important;box-shadow:0 6px 0 var(--d),0 16px 30px rgba(20,40,90,.15)!important}
+.du-banner::after{content:'';position:absolute;inset:0;background:url('img/land-bg.jpg') center/cover;opacity:.16;mix-blend-mode:overlay;pointer-events:none}
+.du-banner>*{position:relative;z-index:1}
+.du-bi{flex:none}
+.du-bimg{width:120px;height:120px;display:block;border-radius:26px;overflow:hidden;border:4px solid rgba(255,255,255,.85);box-shadow:0 10px 24px rgba(0,0,0,.25);transform:rotate(-4deg)}
+.du-bimg img{width:100%;height:100%;object-fit:cover}
+.du-h2{display:flex;align-items:center;gap:10px}
+.du-h2::before{content:'';width:8px;height:26px;border-radius:6px;background:linear-gradient(180deg,#ffd84d,#ffb400)}
+.du-card,.du-item,.du-fit,.du-bd,.du-mi,.du-lbr{background:#fff}
+.du-card{box-shadow:0 4px 0 #e5e5e5}
+.du-item{border:2px solid #e8edf5!important;border-radius:18px;padding:14px 16px!important;margin-bottom:10px;box-shadow:0 4px 0 #e8edf5}
+.du-mi{transition:transform .15s}.du-mi:hover{transform:translateY(-3px)}
+.du-lhead{position:relative;background:linear-gradient(120deg,#0b1d55,#1f4fb0);border-radius:24px;color:#fff;padding:24px 20px!important;border:none!important;box-shadow:0 6px 0 #0a1640;overflow:hidden}
+.du-lhead::after{content:'';position:absolute;inset:0;background:url('img/unit-u9.jpg') center 30%/cover;opacity:.22;pointer-events:none}
+.du-lhead>*{position:relative;z-index:1}
+.du-lhead h1{color:#ffc800!important}.du-lhead p{color:#d6e2ff!important}
+.du-lhimg{display:flex;justify-content:center;margin-bottom:10px}.du-lhimg .du-bimg{width:96px;height:96px;transform:none}
+.du-shields span{filter:grayscale(1) brightness(1.6);opacity:.5}
+.du-lb{background:#fff;border:2px solid #e5e5e5;border-radius:20px;padding:8px;margin-top:14px}
+.du-prof{background:linear-gradient(120deg,#0b1d55,#1f4fb0);border-radius:24px;padding:22px!important;color:#fff;border:none!important;box-shadow:0 6px 0 #0a1640}
+.du-prof h1{color:#fff!important}.du-prof p{color:#cfe0ff!important}
+.du-pst div{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2)!important}.du-pst b{color:#fff}.du-pst small{color:#b8c8f0!important}
+.du-profowl{background:radial-gradient(circle,rgba(255,213,74,.5),transparent 70%)!important}
+@media (max-width:900px){.du-bimg{width:84px;height:84px}.du-main{background-attachment:scroll!important}}
 </style>
 </head>
 <body>
@@ -1752,7 +1813,7 @@ function render(){stop3D();const root=document.getElementById('root');const u=U(
   </aside>
   <main class="mainx"><div class="panel"><div class="page" id="page"></div></div></main>
  </div>
- <nav class="bottomnav">${[['home','🏠','Басты'],['qazyna','💎','Қазына'],['komek','📖','Білім'],['games','🎮','Ойын'],['dilda','🏆','Жетістік']].concat(u&&u.role==='teacher'?[['teacher','🧑‍🏫','Мұғалім']]:[['me','🧭','Менің']]).map(n=>`<a href="#${n[0]}" class="${page===n[0]?'on':''}"><span>${n[1]}</span>${n[2]}</a>`).join('')}</nav>
+ <nav class="bottomnav">${[['home','🏠','Басты'],['qazyna','💎','Қазына'],['komek','📖','Білім'],['games','🎮','Ойын'],['dilda','🏆','Жетістік']].concat(u&&u.role==='teacher'?[['teacher','🧑‍🏫','Мұғалім']]:[['me','🧭','Менің']]).map(n=>`<a href="#${n[0]}" class="${page===n[0]?'on':''}"><span class="nv-i">${navIco(n)}</span>${n[2]}</a>`).join('')}</nav>
  </div>`;
  const P=document.getElementById('page');const f=VIEWS[page]||VIEWS.home;P.innerHTML=upgradeBanner(page,f(r));if(AFTER[page])AFTER[page](r);reveal()}
 
@@ -2629,7 +2690,7 @@ const _home=VIEWS.home;VIEWS.home=()=>{const h=_home();const u=U();const i=h.ind
  const k=DATA.know[dayNum()%DATA.know.length];
  const add=`<div class="h-sec"><h2>🏇 3D ұлттық ойындар</h2><a href="#games" onclick="return !!U()||needLogin()" style="font-weight:800">Барлық ойындар →</a></div>
  <div class="gm3">${GAMES3D.map(g=>`<div class="gm" onclick="go('${g.id}')">${pic(g.img,g.e,'gmi')}<div class="gmb"><h3>${g.e} ${g.n}</h3><p>${g.d}</p></div></div>`).join('')}</div>
- <div class="nums">${nums.map(n=>`<div><b data-n="${n[0]}">${n[0]}</b><span>${n[1]}</span></div>`).join('')}</div>
+ <div class="nums">${nums.map(n=>`<div><b data-n="${n[0]}">${n[0]}</b><span class="nv-i">${navIco(n)}</span></div>`).join('')}</div>
  <div class="row4" style="grid-template-columns:1.3fr 1fr"><div class="c4 know"><h3>💡 Білесің бе?</h3><p class="kn" id="kn">${esc(k)}</p><button class="bg2" style="margin-top:10px" onclick="nextKnow()">Келесі дерек ↻</button></div>
  <div class="c4"><h3>⚔️ Апта көшбасшылары</h3>${lb.length?lb.map((x,j)=>`<div class="lb"><div class="pos">${j+1}</div><b style="flex:1">${esc(x.n)}</b><span style="font-weight:900;color:#a8730f">${COIN(16)} ${x.w}</span></div>`).join(''):'<p class="muted" style="font-weight:700">Әзірге ешкім жоқ — бірінші бол!</p>'}</div></div>`;
  return i>0?h.slice(0,i)+add+h.slice(i):h+add};
@@ -3090,7 +3151,7 @@ function duPop(btn,k,ui,i,lock,done){document.querySelectorAll('.du-pop').forEac
  const d=document.createElement('div');d.className='du-pop'+(lock?' lock':'');d.style.setProperty('--c',un.col);d.style.setProperty('--d',un.dk);
  let btxt=lock?'ЖАБЫҚ':s.t==='chest'?(done?'АШЫЛДЫ':'АШУ +20'):s.t==='mg'?(done?'ҚАЙТА ОЙНАУ':'ОЙНАУ'):s.t==='page'?'АШУ':(done?'ҚАЙТАЛАУ +XP':'БАСТАУ +XP');
  const sub=s.t==='lesson'?`${un.t} · ${i+1}-сабақ`:s.t==='rev'?'Тараудағы барлық тақырыптан 12 сұрақ':s.t==='mg'?'Бөлім ойыны: деңгей, жұлдыз, рекорд':s.t==='chest'?'Ішінде Ділдә бар!':'';
- d.innerHTML=`<b>${esc(s.n)}</b><small>${lock?'Алдымен алдыңғы сабақтарды аяқта!':esc(sub)}</small><button ${lock||(s.t==='chest'&&done)?'disabled':''}>${btxt}</button>`;w.appendChild(d);
+ d.innerHTML=`<b>${esc(s.n)}</b><small>${lock?'Алдымен алдыңғы сабақтарды аяқта!':esc(sub)}</small><button ${lock||(s.t==='chest'&&done)?'disabled':''}>${btxt}</button>`;w.appendChild(d);document.querySelectorAll('.du-nw').forEach(x=>x.style.zIndex='');w.style.zIndex=30;
  d.querySelector('button').onclick=e=>{e.stopPropagation();d.remove();duGo(s,un)};
  setTimeout(()=>document.addEventListener('click',function h(ev){if(!d.contains(ev.target)&&ev.target!==btn&&!btn.contains(ev.target)){d.remove();document.removeEventListener('click',h)}}),0)}
 function duGo(s,un){const u=U();
@@ -3116,12 +3177,12 @@ function duRail(page){const u=U();const st=u.role==='student';const d=st?dailySt
 const LEAGUES=[['Қола',0,'#cd7f32'],['Күміс',300,'#a8b2bd'],['Алтын',800,'#f2c230'],['Сапфир',1500,'#1cb0f6'],['Рубин',2500,'#ff4b4b'],['Алмас',4000,'#ce82ff']];
 const leagueOf=u=>{let L=LEAGUES[0];LEAGUES.forEach(l=>{if((u.total||0)>=l[1])L=l});return L};
 VIEWS.leaders=()=>{const u=U();const L=leagueOf(u);const wk=weekKey();const lb=leaderboard(wk);const ld=new Date();const left=7-((ld.getDay()+6)%7);
- return `<div class="du-lhead"><div class="du-shields">${LEAGUES.map(l=>`<span class="${l===L?'on':''}" style="--lc:${l[2]}">🛡️</span>`).join('')}</div><h1>${L[0]} лигасы</h1><p>Апта аяқталуына ${left} күн қалды · Алғашқы 3 орын келесі лигаға өтеді</p></div>
+ return `<div class="du-lhead"><div class="du-lhimg">${pic('unit-u9-icon.png','🏆','du-bimg')}</div><div class="du-shields">${LEAGUES.map(l=>`<span class="${l===L?'on':''}" style="--lc:${l[2]}">🛡️</span>`).join('')}</div><h1>${L[0]} лигасы</h1><p>Апта аяқталуына ${left} күн қалды · Алғашқы 3 орын келесі лигаға өтеді</p></div>
  <div class="du-lb">${lb.length?lb.map((x,i)=>`<div class="du-lbr ${x.id===u.id?'me':''} ${i<3?'up':''}"><i>${i<3?['🥇','🥈','🥉'][i]:i+1}</i><span class="du-av">${esc((x.name||'?')[0])}</span><b>${esc(x.name)}</b><em>${x.w} Ділдә</em></div>${i===2&&lb.length>3?'<div class="du-zone">⬆ ЖОҒАРЫЛАУ АЙМАҒЫ</div>':''}`).join(''):'<p class="du-mut" style="text-align:center">Әзірге ешкім жоқ — бірінші сабақты өтіп, лиганы баста!</p>'}</div>`};
 
 /* --- тапсырмалар --- */
 VIEWS.quests=()=>{const u=U();const d=u.role==='student'?dailyState():{claimed:[]};const tot=u.history.filter(h=>h.why==='quest').length;
- return `<div class="du-banner" style="--c:#ff9600;--d:#cc7800"><div><h1>Тапсырмалар</h1><p>Күнделікті тапсырмаларды орындап, Ділдә мен марапат ал!</p></div><div class="du-bi">🎯</div></div>
+ return `<div class="du-banner" style="--c:#ff9600;--d:#cc7800"><div><h1>Тапсырмалар</h1><p>Күнделікті тапсырмаларды орындап, Ділдә мен марапат ал!</p></div><div class="du-bi">${pic('unit-u7-icon.png','🎯','du-bimg')}</div></div>
  <h2 class="du-h2">Күнделікті тапсырмалар</h2><div class="du-card">${QUESTS.map((q,j)=>{const p=Math.min(questProg(q),q.goal);return `<div class="du-q big"><span>${['⚡','💰','☀️'][j]}</span><div><b>${q.n}</b><div class="du-bar"><i style="width:${100*p/q.goal}%"></i><em>${p} / ${q.goal}</em></div></div><span>${d.claimed.includes(q.id)?'✅':pic('chest.png','🎁','du-qc')}</span></div>`}).join('')}</div>
  <h2 class="du-h2">Айлық сынақ</h2><div class="du-card du-month"><div><b>30 тапсырма орында</b><div class="du-bar"><i style="width:${Math.min(100,tot/30*100)}%;background:#ce82ff"></i><em>${Math.min(tot,30)} / 30</em></div></div><span>🏅</span></div>
  <h2 class="du-h2">Жетістік белгілері</h2><div class="du-badges">${BADGES.map(b=>`<div class="du-bd ${u.badges.includes(b.id)?'on':''}"><span>${b.e}</span><b>${b.n}</b><small>${b.d}</small></div>`).join('')}</div>`};
@@ -3138,7 +3199,7 @@ function duBuy(k,p){const u=U();if(u.role!=='student'){toast('Дүкен оқу�
 function duFit(t,v,p){const u=U();u.owlOwned=u.owlOwned||['cap','navy'];if(!u.owlOwned.includes(v)){if(u.role!=='student'){toast('Дүкен оқушыларға арналған');return}if(u.dilda<p){toast('Ділдә жетпейді — сабақ өтіп жина!');return}u.dilda-=p;u.owlOwned.push(v);sfx('win');confetti()}u.owl=Object.assign(owlOutfit(),{[t]:v});save();render()}
 
 /* --- тағы --- */
-VIEWS.more=()=>`<div class="du-banner" style="--c:#8a5cf6;--d:#6b43cf"><div><h1>Барлық бөлім</h1><p>Платформаның 20 бөлімі бір жерде.</p></div><div class="du-bi">🧭</div></div>
+VIEWS.more=()=>`<div class="du-banner" style="--c:#8a5cf6;--d:#6b43cf"><div><h1>Барлық бөлім</h1><p>Платформаның 20 бөлімі бір жерде.</p></div><div class="du-bi">${pic('unit-u1-icon.png','🧭','du-bimg')}</div></div>
  ${SECTIONS.map(g=>`<h2 class="du-h2">${g.g}</h2><div class="du-more">${g.items.map(s=>`<a href="#${s.id==='path'?'home':s.id}" class="du-mi"><span>${s.e}</span><div><b>${s.n}</b><small>${s.d}</small></div></a>`).join('')}</div>`).join('')}
  <h2 class="du-h2">Қосымша</h2><div class="du-more"><a href="#dombyra" class="du-mi"><span>🪕</span><div><b>Домбыра 3D</b><small>3D зертхана</small></div></a><a href="#games" class="du-mi"><span>🏇</span><div><b>3D ұлттық ойындар</b><small>Асық, тоғызқұмалақ, бәйге, садақ</small></div></a><a href="#shop" class="du-mi"><span>🛍️</span><div><b>Дүкен</b><small>Үкі атаның киімдері</small></div></a></div>`;
 
@@ -3163,10 +3224,10 @@ render=function(){stop3D();document.querySelectorAll('.du-mgm').forEach(m=>m.rem
  let page=route().split('/')[0]||'home';const r=route().split('/');if(page==='path')page='home';
  const rail=RAILP.includes(page);const isSec=!!SEC[page]&&page!=='path';const secOf=Object.values(UMETA).find(m=>m.sec===page)||DU.find(d=>d.sec===page);
  const nav=DUNAV.concat(u.role==='teacher'?[['teacher','🧑‍🏫','МҰҒАЛІМ']]:[]);
- root.innerHTML=`<div class="du ${rail?'rail':'norail'}"><aside class="du-side"><a class="du-logo" href="#home">${LOGO}<b>САРҚЫТ</b></a><nav>${nav.map(n=>`<a href="#${n[0]}" class="${page===n[0]?'on':''}"><span>${n[1]}</span>${n[2]}</a>`).join('')}</nav><div class="du-me" onclick="userMenu()"><span class="du-av">${esc((u.name[0]||'?').toUpperCase())}</span><div><b>${esc(u.name)}</b><small>${u.role==='teacher'?'Мұғалім':u.grade+'-сынып · ауыстыру'}</small></div></div></aside>
+ root.innerHTML=`<div class="du ${rail?'rail':'norail'}"><aside class="du-side"><a class="du-logo" href="#home">${LOGO}<b>САРҚЫТ</b></a><nav>${nav.map(n=>`<a href="#${n[0]}" class="${page===n[0]?'on':''}"><span class="nv-i">${navIco(n)}</span>${n[2]}</a>`).join('')}</nav><div class="du-me" onclick="userMenu()"><span class="du-av">${esc((u.name[0]||'?').toUpperCase())}</span><div><b>${esc(u.name)}</b><small>${u.role==='teacher'?'Мұғалім':u.grade+'-сынып · ауыстыру'}</small></div></div></aside>
  <main class="du-main"><div class="du-mtop"><a class="du-logo" href="#home">${LOGO.replace(/id="lg"/,'id="lgm"').replace(/#lg\)/g,'#lgm)')}</a><span>🔥 ${u.streak||0}</span><span>${COIN(18)} ${u.dilda||0}</span><span onclick="userMenu()" class="du-av">${esc((u.name[0]||'?').toUpperCase())}</span></div>
  <div class="du-center" id="page" ${secOf?`style="--uc:${secOf.col};--ud:${secOf.dk}"`:''}></div></main>${rail?`<aside class="du-rail">${duRail(page)}</aside>`:''}</div>
- <nav class="du-bnav">${nav.filter(n=>['home','games','leaders','quests','shop','me'].includes(n[0])).map(n=>`<a href="#${n[0]}" class="${page===n[0]?'on':''}"><span>${n[1]}</span></a>`).join('')}</nav>`;
+ <nav class="du-bnav">${nav.filter(n=>['home','games','leaders','quests','shop','me'].includes(n[0])).map(n=>`<a href="#${n[0]}" class="${page===n[0]?'on':''}"><span class="nv-i">${navIco(n)}</span></a>`).join('')}</nav>`;
  const P=document.getElementById('page');const f=VIEWS[page]||VIEWS.home;P.innerHTML=upgradeBanner(page,f(r));if(AFTER[page])AFTER[page](r);
  try{reveal()}catch(e){}try{mgMountAll()}catch(e){}if(rail&&page==='home')mountOwl(document.getElementById('railOwl'),{bubble:true,hello:u.role==='student'?`Сәлем, ${u.name.split(' ')[0]}! ${duCur()<PATHK.length?'Келесі сабақ күтіп тұр!':'Сен бәрін аяқтадың!'}`:'Сәлеметсіз бе, ұстаз!'});
  if(page==='home'){const c=document.querySelector('.du-node.cur');if(c&&!render._sc){render._sc=1;setTimeout(()=>c.scrollIntoView({block:'center',behavior:'smooth'}),200)}}};
@@ -3196,6 +3257,10 @@ function lpRoads(){document.querySelectorAll('.lp-nodes').forEach(box=>{const sv
  svg.innerHTML=`<path d="${d}" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="22" stroke-linecap="round"/><path d="${d}" fill="none" stroke="rgba(0,0,0,.08)" stroke-width="22" stroke-linecap="round" transform="translate(0,4)"/><path d="${d}" fill="none" stroke="var(--c)" stroke-opacity=".35" stroke-width="6" stroke-dasharray="2 14" stroke-linecap="round"/>`})}
 {const _ah=AFTER.home;AFTER.home=r=>{if(_ah)_ah(r);requestAnimationFrame(lpRoads);setTimeout(lpRoads,400)}}
 addEventListener('resize',()=>{if((route().split('/')[0]||'home')==='home')lpRoads()});
+
+/* ==== навигация белгішелері ==== */
+const NAVIMG={home:'unit-u5-icon.png',emle:'unit-u8-icon.png',games:'unit-u10-icon.png',leaders:'unit-u9-icon.png',quests:'unit-u7-icon.png',shop:'coin.png',me:'owl.png',more:'unit-u1-icon.png',teacher:'unit-u6-icon.png'};
+function navIco(n){return NAVIMG[n[0]]?pic(NAVIMG[n[0]],n[1],'nv-ic'):n[1]}
 
 render();
 </script>
