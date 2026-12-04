@@ -5194,7 +5194,7 @@ const LIB=[{"g": 5, "t": "Менің атым Қожа", "a": "Бердібек 
 const LIBK={'әңгіме':'📗','повесть':'📘','роман':'📕','роман-эпопея':'📚','поэма':'📜','жыр':'🪶','эпос':'🏺','дастан':'📜','өлеңдер':'✒️','өлең':'✒️','толғау':'🪕','айтыс':'🎙️','драма':'🎭','хикмет':'🕌','қара сөз':'🖋️','аңыз':'🌙'};
 const LIBC=[['#7a2a1d','#c0562a'],['#1d3f7a','#2b6fd6'],['#1f6b3a','#36a35a'],['#5a2a7a','#9a4fd0'],['#7a5a12','#d4a017'],['#0f5f6b','#14a3b8'],['#8e1d4a','#d64a7f'],['#3a3a3a','#6b6b6b']];
 function libEmbed(u){u=u.replace(/\.+$/,'');const sc=u.match(/scribd\.com\/(?:document|presentation|doc)\/(\d+)/);if(sc)return 'https://www.scribd.com/embeds/'+sc[1]+'/content?start_page=1&view_mode=scroll';
- if(/\.pdf($|\?)/i.test(u))return 'https://docs.google.com/viewer?embedded=true&url='+encodeURIComponent(u);return u}
+ if(/\.pdf($|\?)/i.test(u))return u+'#view=FitH';return u}
 function libHost(u){try{return new URL(u).hostname.replace(/^www\.|^ru\.|^online\./,'')}catch(e){return ''}}
 VIEWS.kitap=()=>{const u=U();const gs=[...new Set(LIB.map(b=>b.g))];let g=+(secState.kitapG||0);if(!gs.includes(g))g=gs.includes(+u.grade)?+u.grade:gs[0];const q=(secState.kitapQ||'').toLowerCase();
  const read=u.readBooks||[];const list=LIB.map((b,i)=>Object.assign({i},b)).filter(b=>q?(b.t+' '+b.a).toLowerCase().includes(q):b.g===g);
@@ -5205,7 +5205,8 @@ VIEWS.kitap=()=>{const u=U();const gs=[...new Set(LIB.map(b=>b.g))];let g=+(secS
  <div class="lb-grid">${list.map(b=>{const c=LIBC[b.i%LIBC.length];const r=read.includes(b.t);return `<article class="lb-b ${r?'rd':''}" onclick="libOpen(${b.i})"><div class="lb-cov" style="--a:${c[0]};--b:${c[1]}"><span class="lb-ic">${LIBK[b.k]||'📖'}</span><b>${esc(b.t)}</b>${b.a?`<small>${esc(b.a)}</small>`:''}<i class="lb-orn"></i>${r?'<em class="lb-ok">✓ Оқылды</em>':''}</div><div class="lb-meta"><span class="lb-k">${esc(b.k)}</span>${q?`<span class="lb-k g">${b.g}-сынып</span>`:''}<span class="lb-h">${libInside(b.u)?'📖 сайт ішінде':'↗ '+esc(libHost(b.u))}</span></div><button class="lb-go">📖 ОҚУ ↗</button></article>`}).join('')||'<p class="du-mut">Ештеңе табылмады.</p>'}</div>
  <h2 class="du-h2">Басқа электронды кітапханалар</h2><div class="du-more">${[['📱','Kitap.kz','Қазақ әдебиеті, аудиокітаптар','https://kitap.kz'],['🏛️','Kazneb.kz','Ұлттық электронды кітапхана','https://kazneb.kz'],['📗','Adebiportal.kz','Әдебиет порталы','https://adebiportal.kz']].map(x=>`<a class="du-mi" target="_blank" rel="noopener" href="${x[3]}"><span>${x[0]}</span><div><b>${x[1]} ↗</b><small>${x[2]}</small></div></a>`).join('')}</div>`};
 AFTER.kitap=()=>{const s=document.getElementById('lbS');if(!s)return;let t;s.oninput=()=>{clearTimeout(t);t=setTimeout(()=>{secState.kitapQ=s.value.trim();render();const n=document.getElementById('lbS');if(n){n.focus();n.setSelectionRange(n.value.length,n.value.length)}},350)}};
-function libInside(u){return /scribd\.com\/(document|presentation|doc)\/|flipbuilder\.com|pubhtml5\.com|\.pdf\.?$/i.test(u)}
+const LIBMOB=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+function libInside(u){if(LIBMOB&&/\.pdf\.?$/i.test(u))return false;return /scribd\.com\/(document|presentation|doc)\/|flipbuilder\.com|pubhtml5\.com|\.pdf\.?$/i.test(u)}
 function libOpen(i){const b=LIB[i];if(!b)return;if(!libInside(b.u)){window.open(b.u,'_blank','noopener');toast('📖 «'+b.t+'» жаңа бетте ашылды. Оқып болған соң «✓ Оқылды» бас!');libMarkAsk(i);return}const lay=document.getElementById('layer');const src=libEmbed(b.u);const u=U();const r=(u.readBooks||[]).includes(b.t);
  lay.innerHTML=`<div class="rd" id="rdw"><div class="rd-top"><button class="l-x" onclick="libClose()">✕</button><div class="rd-t"><b>${LIBK[b.k]||'📖'} ${esc(b.t)}</b><small>${b.a?esc(b.a)+' · ':''}${b.g}-сынып · ${esc(b.k)}</small></div>
   <button class="rd-b ${r?'on':''}" id="rdDone" onclick="libDone(${i})">${r?'✓ Оқылды':'✓ Оқып болдым'}</button><button class="rd-b" onclick="libFull()" title="Толық экран">⛶</button><a class="rd-b" href="${esc(b.u)}" target="_blank" rel="noopener" title="Жаңа бетте ашу">↗</a></div>
@@ -5231,14 +5232,14 @@ function libCard(b,read,q){const c=LIBC[b.i%LIBC.length];const r=read.includes(b
  const i=h.indexOf('<div class="lb-grid">');const j=h.indexOf('<h2 class="du-h2">Басқа электронды кітапханалар');return i>0&&j>i?h.slice(0,i)+grid+h.slice(j):h}}
 libOpen=function(i){const b=LIB[i];if(!b)return;if(!libInside(b.u)){window.open(b.u,'_blank','noopener');toast('📖 «'+b.t+'» жаңа бетте ашылды. Оқып болған соң «✓ Оқылды» бас!');libMarkAsk(i);return}
  const lay=document.getElementById('layer');const src=libEmbed(b.u);const u=U();const r=(u.readBooks||[]).includes(b.t);const c=LIBC[i%LIBC.length];
- const same=LIB.map((x,k)=>Object.assign({k},x)).filter(x=>x.g===b.g&&libInside(x.u));const pos=same.findIndex(x=>x.k===i);const nx=same[(pos+1)%same.length];
+ const same=LIB.map((x,n)=>Object.assign({},x,{n})).filter(x=>x.g===b.g&&libInside(x.u));const pos=same.findIndex(x=>x.n===i);const nx=same[(pos+1)%same.length];
  lay.innerHTML=`<div class="rz" id="rdw" style="--a:${c[0]};--b:${c[1]}"><aside class="rz-side"><button class="rz-x" onclick="libClose()">← Кітапханаға</button>
   <div class="rz-cov"><span>${LIBK[b.k]||'📖'}</span><b>${esc(b.t)}</b>${b.a?`<small>${esc(b.a)}</small>`:''}<i class="lb-orn"></i></div>
   <div class="rz-info"><span>${b.g}-сынып</span><span>${esc(b.k)}</span></div>
   <div class="rz-timer"><small>Оқу уақыты</small><b id="rzT">00:00</b></div>
   <button class="rz-done ${r?'on':''}" id="rdDone" onclick="libDone(${i})">${r?'✓ Оқылды':'✓ Оқып болдым · +10'}</button>
   <div class="rz-row"><button onclick="libFull()">⛶ Толық экран</button><a href="${esc(b.u)}" target="_blank" rel="noopener">↗ Жаңа бетте</a></div>
-  ${same.length>1?`<button class="rz-next" onclick="libOpen(${nx.k})"><small>Келесі кітап</small><b>${esc(nx.t)} ›</b></button>`:''}
+  ${same.length>1?`<button class="rz-next" onclick="libOpen(${nx.n})"><small>Келесі кітап</small><b>${esc(nx.t)} ›</b></button>`:''}
   <p class="rz-tip">💡 Кітап ашылмаса, «↗ Жаңа бетте» батырмасын бас.</p></aside>
   <main class="rz-main"><div class="rz-mtop"><button onclick="libClose()">✕</button><b>${esc(b.t)}</b><button id="rdDone2" onclick="libDone(${i})">${r?'✓':'✓ Оқыдым'}</button></div><div class="rz-book"><div class="rz-ld"><span>📖</span>Кітап ашылып жатыр…</div><iframe id="rdF" src="${esc(src)}" allow="fullscreen"></iframe><i class="rz-edge"></i></div></main></div>`;
  const f=document.getElementById('rdF');f.onload=()=>{const l=document.querySelector('.rz-ld');if(l)l.style.opacity=0};
