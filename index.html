@@ -1497,6 +1497,37 @@ body{background:#fff!important;color:#3c3c3c;font-family:'Nunito',system-ui,sans
 .rz-edge{position:absolute;left:0;top:0;bottom:0;width:18px;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.18),transparent)}
 .rz-ld{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font-weight:900;color:#8a5a2a;transition:opacity .4s}.rz-ld span{font-size:64px;animation:ghF 1.2s ease-in-out infinite}
 @media (max-width:860px){.rz{padding:0;gap:0}.rz-side{display:none}.rz-mtop{display:flex;align-items:center;gap:10px;padding:10px 12px;background:linear-gradient(90deg,#3a1a06,#6b3410);color:#fff}.rz-mtop b{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rz-mtop button{border:none;background:rgba(255,255,255,.15);color:#fff;border-radius:10px;padding:7px 10px;font:900 13px 'Nunito',sans-serif}.rz-book{border-radius:0;box-shadow:none}}
+
+/* ==== Кітап сияқты ашылу ==== */
+.rz{align-items:center;justify-content:center;padding:22px}
+.rz-open{position:relative;display:flex;width:min(1400px,100%);height:100%;padding:14px 16px;border-radius:18px;background:linear-gradient(135deg,var(--a),var(--b));box-shadow:inset 0 0 0 3px rgba(255,216,77,.55),inset 0 0 40px rgba(0,0,0,.35),0 40px 80px rgba(0,0,0,.6);animation:rzIn .6s cubic-bezier(.2,.9,.3,1.1)}
+@keyframes rzIn{from{transform:scale(.85) translateY(30px);opacity:0}}
+.rz-open::before{content:'';position:absolute;inset:6px;border-radius:14px;border:2px dashed rgba(255,216,77,.35);pointer-events:none}
+.rz-side{width:300px!important;background:linear-gradient(90deg,#f6eddb,#fbf5e8 85%,#e9dcc3);color:#4a3020!important;border-radius:10px 0 0 10px;padding:18px 18px 16px;box-shadow:inset -12px 0 18px -10px rgba(0,0,0,.35);z-index:2}
+.rz-side .rz-x{background:#efe2c8;color:#6b4a2a}
+.rz-side .rz-info span{background:#efe2c8;color:#7a5230}
+.rz-side .rz-timer{background:#efe2c8}.rz-side .rz-timer small{color:#7a5230}.rz-side .rz-timer b{color:#b36b00}
+.rz-side .rz-row button,.rz-side .rz-row a{border-color:#d9c6a3;background:#fff;color:#6b4a2a}
+.rz-side .rz-next{border-color:#d4a017;color:#4a3020}.rz-side .rz-next small{color:#a0703a}
+.rz-side .rz-tip{color:#9a7a55}
+.rz-side .rz-cov{transform:none;width:70%;align-self:center;animation:none}
+.rz-main{position:relative;border-radius:0 10px 10px 0;background:#fffaf0;box-shadow:inset 14px 0 20px -12px rgba(0,0,0,.4);z-index:2;perspective:2200px}
+.rz-book{border-radius:0 10px 10px 0!important;box-shadow:none!important;margin:10px 10px 10px 14px;background:#fffdf7}
+.rz-spine{position:absolute;left:316px;top:14px;bottom:14px;width:24px;transform:translateX(-12px);background:linear-gradient(90deg,rgba(0,0,0,0),rgba(0,0,0,.28) 45%,rgba(255,255,255,.25) 55%,rgba(0,0,0,0));z-index:3;pointer-events:none}
+.rz-stack{position:absolute;top:18px;bottom:10px;width:8px;z-index:1;background:repeating-linear-gradient(90deg,#efe6d2 0 1px,#d9ccb0 1px 2px)}.rz-stack.l{left:10px;border-radius:6px 0 0 6px}.rz-stack.r{right:10px;border-radius:0 6px 6px 0}
+.rz-flip{position:absolute;inset:0;z-index:10;transform-origin:left center;transform-style:preserve-3d;transition:transform 1.25s cubic-bezier(.45,.05,.25,1)}
+.rz-flip.go{transform:rotateY(-178deg)}
+.rz-front,.rz-back{position:absolute;inset:0;backface-visibility:hidden;border-radius:0 12px 12px 0}
+.rz-front{background:linear-gradient(135deg,var(--a),var(--b));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:40px;box-shadow:inset 18px 0 24px -8px rgba(0,0,0,.45),inset 0 0 0 4px rgba(255,216,77,.6)}
+.rz-front span{font-size:84px;filter:drop-shadow(0 8px 14px rgba(0,0,0,.4))}.rz-front b{font-size:clamp(26px,3.4vw,46px);font-weight:900;text-shadow:0 3px 8px rgba(0,0,0,.4);line-height:1.15}.rz-front small{font-size:18px;font-weight:800;opacity:.92}
+.rz-fo{position:absolute;left:40px;right:40px;height:34px;border-top:3px solid rgba(255,216,77,.85);border-bottom:3px solid rgba(255,216,77,.85);background:repeating-linear-gradient(90deg,transparent 0 10px,rgba(255,216,77,.55) 10px 15px)}.rz-fo.t{top:40px}.rz-fo.b{bottom:40px}
+.rz-back{transform:rotateY(180deg);background:linear-gradient(270deg,#f6eddb,#fbf5e8);display:flex;align-items:center;justify-content:center;box-shadow:inset -18px 0 24px -10px rgba(0,0,0,.3)}
+.rz-tp{text-align:center;color:#4a3020;display:flex;flex-direction:column;gap:8px;align-items:center;padding:30px}.rz-tp small{color:#a0703a;font-weight:800;letter-spacing:1px;text-transform:uppercase}.rz-tp b{font-size:32px;font-weight:900}.rz-tp em{font-style:normal;font-size:18px;font-weight:700;color:#7a5230}.rz-tp i{width:120px;height:14px;background:repeating-linear-gradient(90deg,#c9851f 0 6px,transparent 6px 10px);margin:10px 0}.rz-tp p{color:#a0703a;font-weight:800;margin:0}
+.rz.opening .rz-side{opacity:0;transform:translateX(30px)}.rz-side{transition:opacity .6s,transform .6s}
+.rz.opening .rz-book iframe{opacity:0}.rz-book iframe{transition:opacity .6s}
+@media (max-width:860px){.rz{padding:0}.rz-open{padding:0;border-radius:0;flex-direction:column}.rz-open::before,.rz-spine,.rz-stack{display:none}.rz-main{border-radius:0}.rz-book{margin:6px!important}.rz-flip{transform-origin:left center}}
+
+.rz-side .rz-cov,.rz-side .rz-cov b,.rz-side .rz-cov small{color:#fff!important}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 </head>
@@ -5214,6 +5245,14 @@ libOpen=function(i){const b=LIB[i];if(!b)return;if(!libInside(b.u)){window.open(
  const t0=Date.now();clearInterval(window._rzT);window._rzT=setInterval(()=>{const e=document.getElementById('rzT');if(!e){clearInterval(window._rzT);return}const s=Math.floor((Date.now()-t0)/1000);e.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},1000);
  document.body.style.overflow='hidden'};
 {const _d=libDone;libDone=function(i){_d(i);const d=document.getElementById('rdDone2');if(d)d.textContent='✓';const d1=document.getElementById('rdDone');if(d1){d1.textContent='✓ Оқылды';d1.classList.add('on')}}}
+
+/* ==== Кітапхана 2.2: кітап сияқты ашылу ==== */
+{const _o=libOpen;libOpen=function(i){_o(i);const b=LIB[i];if(!b||!libInside(b.u))return;const rz=document.getElementById('rdw');if(!rz)return;const side=rz.querySelector('.rz-side'),main=rz.querySelector('.rz-main');
+ const open=document.createElement('div');open.className='rz-open';rz.appendChild(open);open.appendChild(side);open.appendChild(main);
+ open.insertAdjacentHTML('beforeend','<i class="rz-spine"></i><i class="rz-stack l"></i><i class="rz-stack r"></i>');
+ const c=LIBC[i%LIBC.length];const cov=document.createElement('div');cov.className='rz-flip';cov.innerHTML=`<div class="rz-front" style="--a:${c[0]};--b:${c[1]}"><i class="rz-fo t"></i><span>${LIBK[b.k]||'📖'}</span><b>${esc(b.t)}</b>${b.a?`<small>${esc(b.a)}</small>`:''}<i class="rz-fo b"></i></div><div class="rz-back"><div class="rz-tp"><small>${b.g}-сынып · ${esc(b.k)}</small><b>${esc(b.t)}</b>${b.a?`<em>${esc(b.a)}</em>`:''}<i></i><p>САРҚЫТ кітапханасы</p></div></div>`;
+ main.appendChild(cov);rz.classList.add('opening');
+ setTimeout(()=>{sfx&&sfx('tick')},250);setTimeout(()=>{cov.classList.add('go')},450);setTimeout(()=>{rz.classList.remove('opening');rz.classList.add('opened');sfx&&sfx('tick')},1500);setTimeout(()=>{cov.remove()},2300)}}
 
 render();
 </script>
