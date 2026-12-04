@@ -1537,6 +1537,9 @@ body{background:#fff!important;color:#3c3c3c;font-family:'Nunito',system-ui,sans
 .mus-menu button{border:none;background:none;text-align:left;padding:9px 12px;border-radius:10px;font:800 14px "Nunito",sans-serif;cursor:pointer;color:#3c3c3c}.mus-menu button:hover{background:#f4f7fb}.mus-menu button.on{background:#ddf4ff;color:#1477b8}
 
 .mus-cr{display:block;color:#a0a8b5;font-size:11px;font-weight:700;padding:4px 12px 2px}
+
+.mus-fl{position:fixed;right:22px;bottom:22px;z-index:90}.mus-fl .mus-btn{width:52px;height:52px;border-radius:50%;font-size:22px;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+@media (max-width:900px){.mus-fl{bottom:84px;right:14px}}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 </head>
@@ -5360,6 +5363,13 @@ function mFade(to,ms,done){const a=mAudio();clearInterval(MAUD.fade);const from=
 Object.keys(MSTY).forEach(k=>{if(k!=='file')delete MSTY[k]});musStyle=function(){return 'file'};
 musBtn=function(){const v=musEnabled();return `<button class="mus-btn ${v?'':'off'}" title="${v?'Әуенді өшіру':'Әуенді қосу'} · Әуен: Zvukogram.com" onclick="event.stopPropagation();musSetEnabled(!musEnabled())">${v?'🎵':'🔇'}</button>`};
 musSetEnabled=function(v){try{localStorage.setItem('sarqyt_music',v?'1':'0')}catch(e){}document.querySelectorAll('.mus-btn').forEach(b=>{b.classList.toggle('off',!v);b.textContent=v?'🎵':'🔇';b.title=(v?'Әуенді өшіру':'Әуенді қосу')+' · Әуен: Zvukogram.com'});if(v)musStart(true);else musStop()};
+
+/* ==== Ойындар бөлімінде де әуен ==== */
+const MUSPAGES=['games','g-togyz','g-asyk','g-baige','g-sadaq'];
+{const _r=render;render=function(){_r();const pg=(route().split('/')[0]||'home');const lay=document.getElementById('layer');const busy=lay&&lay.innerHTML.trim()!=='';
+ document.querySelectorAll('.mus-fl').forEach(e=>e.remove());
+ if(MUSPAGES.includes(pg)&&U()){document.body.insertAdjacentHTML('beforeend','<div class="mus-fl">'+musBtn()+'</div>');musStart()}
+ else if(!busy&&!document.querySelector('.du-mgm')&&!document.getElementById('lesson'))musStop()}}
 
 render();
 </script>
