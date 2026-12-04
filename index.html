@@ -1469,6 +1469,34 @@ body{background:#fff!important;color:#3c3c3c;font-family:'Nunito',system-ui,sans
 @media (max-width:700px){.lb-hero{flex-direction:column;align-items:flex-start;padding:20px}.lb-shelfart{font-size:36px}.lb-grid{grid-template-columns:repeat(2,1fr);gap:10px}.lb-cov b{font-size:14px}.rd-t small{display:none}.rd-b{padding:6px 8px;font-size:12px}}
 
 .lb-mk{border:2px solid #58cc02;background:#fff;color:#46a302;border-radius:12px;font:900 12px "Nunito",sans-serif;padding:7px;cursor:pointer;animation:lxIn .3s}
+
+/* ==== Кітапхана 2.1 ==== */
+.lb-sec{display:flex;align-items:center;justify-content:space-between;gap:12px;border-radius:18px;padding:12px 16px;margin:18px 0 12px;color:#fff}
+.lb-sec h2{margin:0;font-size:19px;font-weight:900}.lb-sec p{margin:2px 0 0;font-weight:700;font-size:13px;opacity:.9}.lb-sec>span{background:rgba(255,255,255,.22);border-radius:12px;padding:4px 12px;font-weight:900;font-size:18px}
+.lb-sec.ins{background:linear-gradient(90deg,#46a302,#58cc02);box-shadow:0 4px 0 #3a8a02}.lb-sec.ext{background:linear-gradient(90deg,#5f6b7d,#8a94a3);box-shadow:0 4px 0 #4a5462}
+.lb-in{position:absolute;right:8px;top:10px;background:#58cc02;color:#fff;font-size:10px;font-weight:900;border-radius:6px;padding:2px 7px;letter-spacing:.4px;box-shadow:0 2px 0 #3a8a02}
+.lb-b.ins{border-color:#c9f0a8}.lb-b.ins:hover{box-shadow:0 5px 0 #b6e48c,0 16px 30px rgba(70,163,2,.2)}
+.lb-b.ext .lb-cov{filter:saturate(.75)}.lb-b.ext .lb-go{background:#fff;color:#4a5462;border:2px solid #d5dae2;box-shadow:0 4px 0 #d5dae2}
+.rz{position:fixed;inset:0;z-index:150;display:flex;gap:18px;padding:18px;background:radial-gradient(1200px 600px at 20% 0%,rgba(255,200,120,.25),transparent 60%),linear-gradient(135deg,#2a1406,#4a2410 50%,#2a1406)}
+.rz::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.02) 0 2px,transparent 2px 60px);pointer-events:none}
+.rz-side{position:relative;width:260px;flex:none;display:flex;flex-direction:column;gap:12px;color:#fff;overflow:auto}
+.rz-x{align-self:flex-start;border:none;background:rgba(255,255,255,.12);color:#ffe9cf;border-radius:12px;padding:8px 12px;font:900 13px 'Nunito',sans-serif;cursor:pointer}
+.rz-cov{position:relative;aspect-ratio:3/4;border-radius:8px 18px 18px 8px;background:linear-gradient(135deg,var(--a),var(--b));padding:20px 16px 16px 26px;display:flex;flex-direction:column;gap:8px;box-shadow:inset 10px 0 0 rgba(0,0,0,.25),0 18px 30px rgba(0,0,0,.45);transform:perspective(800px) rotateY(8deg);animation:rzC .6s ease-out}
+@keyframes rzC{from{transform:perspective(800px) rotateY(60deg);opacity:0}}
+.rz-cov span{font-size:42px}.rz-cov b{font-size:22px;font-weight:900;line-height:1.2;text-shadow:0 2px 6px rgba(0,0,0,.35)}.rz-cov small{font-weight:800;opacity:.9}
+.rz-info{display:flex;gap:6px}.rz-info span{background:rgba(255,255,255,.12);border-radius:8px;padding:3px 9px;font-weight:800;font-size:12px;color:#ffd9a8}
+.rz-timer{background:rgba(0,0,0,.25);border-radius:14px;padding:8px 12px;display:flex;justify-content:space-between;align-items:center}.rz-timer small{color:#ffd9a8;font-weight:800}.rz-timer b{font-size:22px;font-variant-numeric:tabular-nums;color:#ffd84d}
+.rz-done{border:none;border-radius:14px;background:#58cc02;box-shadow:0 5px 0 #46a302;color:#fff;font:900 15px 'Nunito',sans-serif;padding:12px;cursor:pointer}.rz-done.on{background:#1cb0f6;box-shadow:0 5px 0 #1899d6}
+.rz-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.rz-row button,.rz-row a{border:2px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;border-radius:12px;padding:8px 6px;font:800 12px 'Nunito',sans-serif;cursor:pointer;text-align:center;text-decoration:none}
+.rz-next{border:2px dashed rgba(255,216,77,.6);background:none;color:#fff;border-radius:14px;padding:10px 12px;text-align:left;cursor:pointer;font-family:inherit}.rz-next small{display:block;color:#ffd9a8;font-weight:800;font-size:11px}.rz-next b{font-size:14px}
+.rz-tip{margin:auto 0 0;color:#cfae8a;font-size:12px;font-weight:700}
+.rz-main{position:relative;flex:1;display:flex;flex-direction:column;min-width:0}
+.rz-mtop{display:none}
+.rz-book{position:relative;flex:1;border-radius:6px 16px 16px 6px;background:#fffaf0;box-shadow:0 0 0 6px #e9dcc3,0 0 0 8px #c9a87a,0 30px 60px rgba(0,0,0,.5);overflow:hidden}
+.rz-book iframe{position:absolute;inset:0;width:100%;height:100%;border:none;z-index:1;background:transparent}
+.rz-edge{position:absolute;left:0;top:0;bottom:0;width:18px;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.18),transparent)}
+.rz-ld{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font-weight:900;color:#8a5a2a;transition:opacity .4s}.rz-ld span{font-size:64px;animation:ghF 1.2s ease-in-out infinite}
+@media (max-width:860px){.rz{padding:0;gap:0}.rz-side{display:none}.rz-mtop{display:flex;align-items:center;gap:10px;padding:10px 12px;background:linear-gradient(90deg,#3a1a06,#6b3410);color:#fff}.rz-mtop b{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rz-mtop button{border:none;background:rgba(255,255,255,.15);color:#fff;border-radius:10px;padding:7px 10px;font:900 13px 'Nunito',sans-serif}.rz-book{border-radius:0;box-shadow:none}}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 </head>
@@ -5146,7 +5174,7 @@ VIEWS.kitap=()=>{const u=U();const gs=[...new Set(LIB.map(b=>b.g))];let g=+(secS
  <div class="lb-grid">${list.map(b=>{const c=LIBC[b.i%LIBC.length];const r=read.includes(b.t);return `<article class="lb-b ${r?'rd':''}" onclick="libOpen(${b.i})"><div class="lb-cov" style="--a:${c[0]};--b:${c[1]}"><span class="lb-ic">${LIBK[b.k]||'📖'}</span><b>${esc(b.t)}</b>${b.a?`<small>${esc(b.a)}</small>`:''}<i class="lb-orn"></i>${r?'<em class="lb-ok">✓ Оқылды</em>':''}</div><div class="lb-meta"><span class="lb-k">${esc(b.k)}</span>${q?`<span class="lb-k g">${b.g}-сынып</span>`:''}<span class="lb-h">${libInside(b.u)?'📖 сайт ішінде':'↗ '+esc(libHost(b.u))}</span></div><button class="lb-go">📖 ОҚУ ↗</button></article>`}).join('')||'<p class="du-mut">Ештеңе табылмады.</p>'}</div>
  <h2 class="du-h2">Басқа электронды кітапханалар</h2><div class="du-more">${[['📱','Kitap.kz','Қазақ әдебиеті, аудиокітаптар','https://kitap.kz'],['🏛️','Kazneb.kz','Ұлттық электронды кітапхана','https://kazneb.kz'],['📗','Adebiportal.kz','Әдебиет порталы','https://adebiportal.kz']].map(x=>`<a class="du-mi" target="_blank" rel="noopener" href="${x[3]}"><span>${x[0]}</span><div><b>${x[1]} ↗</b><small>${x[2]}</small></div></a>`).join('')}</div>`};
 AFTER.kitap=()=>{const s=document.getElementById('lbS');if(!s)return;let t;s.oninput=()=>{clearTimeout(t);t=setTimeout(()=>{secState.kitapQ=s.value.trim();render();const n=document.getElementById('lbS');if(n){n.focus();n.setSelectionRange(n.value.length,n.value.length)}},350)}};
-function libInside(u){return false&&/scribd\.com\/(document|presentation|doc)\/|flipbuilder\.com|pubhtml5\.com|\.pdf\.?$/i.test(u)}
+function libInside(u){return /scribd\.com\/(document|presentation|doc)\/|flipbuilder\.com|pubhtml5\.com|\.pdf\.?$/i.test(u)}
 function libOpen(i){const b=LIB[i];if(!b)return;if(!libInside(b.u)){window.open(b.u,'_blank','noopener');toast('📖 «'+b.t+'» жаңа бетте ашылды. Оқып болған соң «✓ Оқылды» бас!');libMarkAsk(i);return}const lay=document.getElementById('layer');const src=libEmbed(b.u);const u=U();const r=(u.readBooks||[]).includes(b.t);
  lay.innerHTML=`<div class="rd" id="rdw"><div class="rd-top"><button class="l-x" onclick="libClose()">✕</button><div class="rd-t"><b>${LIBK[b.k]||'📖'} ${esc(b.t)}</b><small>${b.a?esc(b.a)+' · ':''}${b.g}-сынып · ${esc(b.k)}</small></div>
   <button class="rd-b ${r?'on':''}" id="rdDone" onclick="libDone(${i})">${r?'✓ Оқылды':'✓ Оқып болдым'}</button><button class="rd-b" onclick="libFull()" title="Толық экран">⛶</button><a class="rd-b" href="${esc(b.u)}" target="_blank" rel="noopener" title="Жаңа бетте ашу">↗</a></div>
@@ -5160,6 +5188,32 @@ function libFull(){const e=document.getElementById('rdw');if(!e)return;if(docume
 function libDone(i){const b=LIB[i];const u=U();u.readBooks=u.readBooks||[];if(u.readBooks.includes(b.t))return;u.readBooks.push(b.t);if(u.role==='student')addDilda(10,'book');save();const d=document.getElementById('rdDone');if(d){d.textContent='✓ Оқылды';d.classList.add('on')}confetti();sfx&&sfx('win');toast('📚 Жарайсың! +10 Ділдә')}
 
 DUNAV.splice(3,0,['kitap','📚','КІТАПХАНА']);NAVIMG.kitap='unit-u6-icon.png';NAVIMG.teacher='teacher-laptop.png';
+
+/* ==== Кітапхана 2.1: сайт ішіндегі оқу залы ==== */
+function libCard(b,read,q){const c=LIBC[b.i%LIBC.length];const r=read.includes(b.t);const ins=libInside(b.u);
+ return `<article class="lb-b ${r?'rd':''} ${ins?'ins':'ext'}" onclick="libOpen(${b.i})"><div class="lb-cov" style="--a:${c[0]};--b:${c[1]}"><span class="lb-ic">${LIBK[b.k]||'📖'}</span><b>${esc(b.t)}</b>${b.a?`<small>${esc(b.a)}</small>`:''}<i class="lb-orn"></i>${r?'<em class="lb-ok">✓ Оқылды</em>':''}${ins?'<span class="lb-in">📖 САЙТ ІШІНДЕ</span>':''}</div>
+ <div class="lb-meta"><span class="lb-k">${esc(b.k)}</span>${q?`<span class="lb-k g">${b.g}-сынып</span>`:''}${ins?'':`<span class="lb-h">↗ ${esc(libHost(b.u))}</span>`}</div><button class="lb-go">${ins?'📖 ОҚУ':'↗ СІЛТЕМЕ'}</button></article>`}
+{const _v=VIEWS.kitap;VIEWS.kitap=()=>{const h=_v();const u=U();const gs=[...new Set(LIB.map(b=>b.g))];let g=+(secState.kitapG||0);if(!gs.includes(g))g=gs.includes(+u.grade)?+u.grade:gs[0];const q=(secState.kitapQ||'').toLowerCase();const read=u.readBooks||[];
+ const list=LIB.map((b,i)=>Object.assign({i},b)).filter(b=>q?(b.t+' '+b.a).toLowerCase().includes(q):b.g===g);const ins=list.filter(b=>libInside(b.u)),ext=list.filter(b=>!libInside(b.u));
+ const grid=(ins.length?`<div class="lb-sec ins"><div><h2>📖 Сайттың ішінде оқу</h2><p>Оқу залында ашылады — беттен шықпайсың</p></div><span>${ins.length}</span></div><div class="lb-grid">${ins.map(b=>libCard(b,read,q)).join('')}</div>`:'')+
+  (ext.length?`<div class="lb-sec ext"><div><h2>↗ Сілтемемен ашылатындар</h2><p>Кітап өз сайтында, жаңа бетте ашылады</p></div><span>${ext.length}</span></div><div class="lb-grid">${ext.map(b=>libCard(b,read,q)).join('')}</div>`:'')||'<p class="du-mut">Ештеңе табылмады.</p>';
+ const i=h.indexOf('<div class="lb-grid">');const j=h.indexOf('<h2 class="du-h2">Басқа электронды кітапханалар');return i>0&&j>i?h.slice(0,i)+grid+h.slice(j):h}}
+libOpen=function(i){const b=LIB[i];if(!b)return;if(!libInside(b.u)){window.open(b.u,'_blank','noopener');toast('📖 «'+b.t+'» жаңа бетте ашылды. Оқып болған соң «✓ Оқылды» бас!');libMarkAsk(i);return}
+ const lay=document.getElementById('layer');const src=libEmbed(b.u);const u=U();const r=(u.readBooks||[]).includes(b.t);const c=LIBC[i%LIBC.length];
+ const same=LIB.map((x,k)=>Object.assign({k},x)).filter(x=>x.g===b.g&&libInside(x.u));const pos=same.findIndex(x=>x.k===i);const nx=same[(pos+1)%same.length];
+ lay.innerHTML=`<div class="rz" id="rdw" style="--a:${c[0]};--b:${c[1]}"><aside class="rz-side"><button class="rz-x" onclick="libClose()">← Кітапханаға</button>
+  <div class="rz-cov"><span>${LIBK[b.k]||'📖'}</span><b>${esc(b.t)}</b>${b.a?`<small>${esc(b.a)}</small>`:''}<i class="lb-orn"></i></div>
+  <div class="rz-info"><span>${b.g}-сынып</span><span>${esc(b.k)}</span></div>
+  <div class="rz-timer"><small>Оқу уақыты</small><b id="rzT">00:00</b></div>
+  <button class="rz-done ${r?'on':''}" id="rdDone" onclick="libDone(${i})">${r?'✓ Оқылды':'✓ Оқып болдым · +10'}</button>
+  <div class="rz-row"><button onclick="libFull()">⛶ Толық экран</button><a href="${esc(b.u)}" target="_blank" rel="noopener">↗ Жаңа бетте</a></div>
+  ${same.length>1?`<button class="rz-next" onclick="libOpen(${nx.k})"><small>Келесі кітап</small><b>${esc(nx.t)} ›</b></button>`:''}
+  <p class="rz-tip">💡 Кітап ашылмаса, «↗ Жаңа бетте» батырмасын бас.</p></aside>
+  <main class="rz-main"><div class="rz-mtop"><button onclick="libClose()">✕</button><b>${esc(b.t)}</b><button id="rdDone2" onclick="libDone(${i})">${r?'✓':'✓ Оқыдым'}</button></div><div class="rz-book"><div class="rz-ld"><span>📖</span>Кітап ашылып жатыр…</div><iframe id="rdF" src="${esc(src)}" allow="fullscreen"></iframe><i class="rz-edge"></i></div></main></div>`;
+ const f=document.getElementById('rdF');f.onload=()=>{const l=document.querySelector('.rz-ld');if(l)l.style.opacity=0};
+ const t0=Date.now();clearInterval(window._rzT);window._rzT=setInterval(()=>{const e=document.getElementById('rzT');if(!e){clearInterval(window._rzT);return}const s=Math.floor((Date.now()-t0)/1000);e.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},1000);
+ document.body.style.overflow='hidden'};
+{const _d=libDone;libDone=function(i){_d(i);const d=document.getElementById('rdDone2');if(d)d.textContent='✓';const d1=document.getElementById('rdDone');if(d1){d1.textContent='✓ Оқылды';d1.classList.add('on')}}}
 
 render();
 </script>
