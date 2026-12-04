@@ -5356,6 +5356,11 @@ function mFade(to,ms,done){const a=mAudio();clearInterval(MAUD.fade);const from=
  musStop=function(){if(MAUD.el&&!MAUD.el.paused){MUS.on=false;mFade(0,700,()=>MAUD.el.pause())}_x()}}
 {const _m=musMenu;musMenu=function(btn){_m(btn);const m=btn.parentNode.querySelector('.mus-menu');if(m)m.insertAdjacentHTML('beforeend','<small class="mus-cr">🐎 Әуен: Zvukogram.com</small>')}}
 
+/* ==== тек өз әуені ==== */
+Object.keys(MSTY).forEach(k=>{if(k!=='file')delete MSTY[k]});musStyle=function(){return 'file'};
+musBtn=function(){const v=musEnabled();return `<button class="mus-btn ${v?'':'off'}" title="${v?'Әуенді өшіру':'Әуенді қосу'} · Әуен: Zvukogram.com" onclick="event.stopPropagation();musSetEnabled(!musEnabled())">${v?'🎵':'🔇'}</button>`};
+musSetEnabled=function(v){try{localStorage.setItem('sarqyt_music',v?'1':'0')}catch(e){}document.querySelectorAll('.mus-btn').forEach(b=>{b.classList.toggle('off',!v);b.textContent=v?'🎵':'🔇';b.title=(v?'Әуенді өшіру':'Әуенді қосу')+' · Әуен: Zvukogram.com'});if(v)musStart(true);else musStop()};
+
 render();
 </script>
 </body>
